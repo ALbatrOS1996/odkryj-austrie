@@ -1,0 +1,378 @@
+# Źródła · Estonia
+
+Data dostępu: 2026-11-04. Lista wygenerowana przez build.py.
+
+- <https://www.visittallinn.ee/> (strona instytucji) · pytania: zab-01, zab-03, zab-04, zab-05, zab-07, zab-12, zab-60, geo-38, geo-39, geo-40, geo-42, geo-43, his-06, his-09, his-52, his-54, his-60, kul-05
+- <https://en.wikipedia.org/wiki/Old_Thomas> (wikipedia) · pytania: zab-01
+- <https://whc.unesco.org/en/list/822> (instytucja) · pytania: zab-02
+- <https://en.wikipedia.org/wiki/Tallinn_Old_Town> (wikipedia) · pytania: zab-02
+- <https://en.wikipedia.org/wiki/Fat_Margaret> (wikipedia) · pytania: zab-03
+- <https://en.wikipedia.org/wiki/Kiek_in_de_Kök> (wikipedia) · pytania: zab-04
+- <https://en.wikipedia.org/wiki/St._Olaf's_Church,_Tallinn> (wikipedia) · pytania: zab-05
+- <https://www.riigikogu.ee/> (strona instytucji) · pytania: zab-06, spo-01, spo-02
+- <https://en.wikipedia.org/wiki/Toompea_Castle> (wikipedia) · pytania: zab-06
+- <https://en.wikipedia.org/wiki/Alexander_Nevsky_Cathedral,_Tallinn> (wikipedia) · pytania: zab-07
+- <https://kadriorumuuseum.ekm.ee/> (strona instytucji) · pytania: zab-08
+- <https://en.wikipedia.org/wiki/Kadriorg_Palace> (wikipedia) · pytania: zab-08
+- <https://kumu.ekm.ee/> (strona instytucji) · pytania: zab-09
+- <https://en.wikipedia.org/wiki/Kumu> (wikipedia) · pytania: zab-09
+- <https://www.laulupidu.ee/> (strona instytucji) · pytania: zab-10, his-28, kul-60, spo-18
+- <https://en.wikipedia.org/wiki/Tallinn_Song_Festival_Grounds> (wikipedia) · pytania: zab-10
+- <https://meremuuseum.ee/> (strona instytucji) · pytania: zab-11, his-38, his-65
+- <https://en.wikipedia.org/wiki/Seaplane_Harbour> (wikipedia) · pytania: zab-11
+- <https://en.wikipedia.org/wiki/Pirita_convent> (wikipedia) · pytania: zab-12
+- <https://teletorn.ee/> (strona instytucji) · pytania: zab-13
+- <https://en.wikipedia.org/wiki/Tallinn_TV_Tower> (wikipedia) · pytania: zab-13
+- <https://www.visitestonia.com/> (strona instytucji) · pytania: zab-14, zab-15, zab-16, zab-19, zab-22, zab-23, zab-24, zab-25, zab-26, zab-27, zab-28, zab-29, zab-30, zab-32, zab-33, zab-34, zab-35, zab-39, zab-41, zab-42, zab-48, zab-49, zab-50, zab-51, zab-53, zab-54, zab-55, zab-57, zab-58, zab-59, zab-61, zab-62, zab-63, geo-05, geo-06, geo-07, geo-08, geo-13, geo-14, geo-15, geo-19, geo-20, geo-21, geo-22, geo-23, geo-24, geo-26, geo-27, geo-28, geo-29, geo-30, geo-31, geo-32, geo-33, geo-34, geo-35, geo-36, geo-37, geo-45, geo-46, geo-48, geo-49, geo-50, geo-51, geo-52, geo-53, geo-54, geo-55, geo-56, geo-57, geo-58, geo-59, geo-60, geo-66, his-01, his-02, his-05, his-07, his-11, his-16, his-19, his-20, his-25, his-27, his-29, his-30, his-34, his-36, his-41, his-42, his-45, his-46, his-50, his-64, his-66, kul-01, kul-02, kul-03, kul-04, kul-06, kul-07, kul-08, kul-09, kul-10, kul-11, kul-12, kul-13, kul-14, kul-15, kul-17, kul-18, kul-24, kul-25, kul-26, kul-27, kul-30, kul-31, kul-33, kul-37, kul-38, kul-40, kul-45, kul-49, kul-53, kul-54, kul-55, kul-57, kul-58, kul-63, kul-64, kul-65, spo-20, spo-41, spo-42, spo-44, spo-50, spo-51, spo-61
+- <https://en.wikipedia.org/wiki/Jägala_waterfall> (wikipedia) · pytania: zab-14
+- <https://en.wikipedia.org/wiki/Rummu_quarry> (wikipedia) · pytania: zab-15
+- <https://en.wikipedia.org/wiki/Paldiski> (wikipedia) · pytania: zab-16
+- <https://www.president.ee/> (strona instytucji) · pytania: zab-17, zab-18, his-33, his-47, his-49, kul-32, spo-03, spo-19, spo-54, spo-55, spo-62, spo-63
+- <https://en.wikipedia.org/wiki/Flag_of_Estonia> (wikipedia) · pytania: zab-17, spo-54
+- <https://en.wikipedia.org/wiki/Coat_of_arms_of_Estonia> (wikipedia) · pytania: zab-18
+- <https://en.wikipedia.org/wiki/National_symbols_of_Estonia> (wikipedia) · pytania: zab-19, zab-20
+- <https://www.keskkonnaagentuur.ee/> (strona instytucji) · pytania: zab-20, spo-40
+- <https://www.narvamuuseum.ee/> (strona instytucji) · pytania: zab-21
+- <https://en.wikipedia.org/wiki/Hermann_Castle> (wikipedia) · pytania: zab-21
+- <https://en.wikipedia.org/wiki/Pühtitsa_Convent> (wikipedia) · pytania: zab-22
+- <https://en.wikipedia.org/wiki/Valaste_waterfall> (wikipedia) · pytania: zab-23
+- <https://en.wikipedia.org/wiki/Rakvere> (wikipedia) · pytania: zab-24, geo-32
+- <https://en.wikipedia.org/wiki/Lahemaa_National_Park> (wikipedia) · pytania: zab-25, geo-57
+- <https://en.wikipedia.org/wiki/Käsmu> (wikipedia) · pytania: zab-26
+- <https://en.wikipedia.org/wiki/Sillamäe> (wikipedia) · pytania: zab-27
+- <https://en.wikipedia.org/wiki/Paide> (wikipedia) · pytania: zab-28, geo-33
+- <https://en.wikipedia.org/wiki/A._H._Tammsaare> (wikipedia) · pytania: zab-29
+- <https://en.wikipedia.org/wiki/Rapla> (wikipedia) · pytania: zab-30, geo-37
+- <https://www.saaremaamuuseum.ee/> (strona instytucji) · pytania: zab-31, his-04, his-10, his-59, kul-39
+- <https://en.wikipedia.org/wiki/Kuressaare_Castle> (wikipedia) · pytania: zab-31
+- <https://en.wikipedia.org/wiki/Kaali_crater> (wikipedia) · pytania: zab-32
+- <https://en.wikipedia.org/wiki/Angla> (wikipedia) · pytania: zab-33
+- <https://en.wikipedia.org/wiki/Kõpu_Lighthouse> (wikipedia) · pytania: zab-34
+- <https://en.wikipedia.org/wiki/Hiiu_County> (wikipedia) · pytania: zab-35
+- <https://www.visithaapsalu.com/> (strona instytucji) · pytania: zab-36, zab-37, geo-12, kul-42
+- <https://en.wikipedia.org/wiki/Haapsalu_Castle> (wikipedia) · pytania: zab-36
+- <https://en.wikipedia.org/wiki/Haapsalu> (wikipedia) · pytania: zab-37, geo-12
+- <https://www.visitparnu.com/> (strona instytucji) · pytania: zab-38, geo-09, geo-10, geo-65, his-18
+- <https://en.wikipedia.org/wiki/Tallinn_Gate> (wikipedia) · pytania: zab-38
+- <https://en.wikipedia.org/wiki/Kihnu> (wikipedia) · pytania: zab-39
+- <https://www.soomaa.com/> (strona instytucji) · pytania: zab-40
+- <https://en.wikipedia.org/wiki/Soomaa_National_Park> (wikipedia) · pytania: zab-40, geo-50
+- <https://en.wikipedia.org/wiki/Matsalu_National_Park> (wikipedia) · pytania: zab-41
+- <https://en.wikipedia.org/wiki/Panga_cliff> (wikipedia) · pytania: zab-42
+- <https://ut.ee/> (strona instytucji) · pytania: zab-43, his-17, his-21, his-31, his-43, his-61, kul-35, kul-36
+- <https://en.wikipedia.org/wiki/University_of_Tartu> (wikipedia) · pytania: zab-43
+- <https://visittartu.com/> (strona instytucji) · pytania: zab-44, zab-45, geo-16, geo-17, geo-18, his-12
+- <https://en.wikipedia.org/wiki/Tartu_Town_Hall> (wikipedia) · pytania: zab-44
+- <https://en.wikipedia.org/wiki/Tartu_Art_Museum> (wikipedia) · pytania: zab-45
+- <https://www.erm.ee/> (strona instytucji) · pytania: zab-46, kul-41
+- <https://en.wikipedia.org/wiki/Estonian_National_Museum> (wikipedia) · pytania: zab-46
+- <https://whc.unesco.org/en/list/1187> (instytucja) · pytania: zab-47
+- <https://en.wikipedia.org/wiki/Struve_Geodetic_Arc> (wikipedia) · pytania: zab-47
+- <https://en.wikipedia.org/wiki/Suur_Munamägi> (wikipedia) · pytania: zab-48
+- <https://en.wikipedia.org/wiki/Piusa_caves> (wikipedia) · pytania: zab-49
+- <https://en.wikipedia.org/wiki/Taevaskoja> (wikipedia) · pytania: zab-50
+- <https://en.wikipedia.org/wiki/Otepää> (wikipedia) · pytania: zab-51, geo-21
+- <https://www.valga.ee/> (strona instytucji) · pytania: zab-52
+- <https://en.wikipedia.org/wiki/Valga,_Estonia> (wikipedia) · pytania: zab-52
+- <https://en.wikipedia.org/wiki/Seto_leelo> (wikipedia) · pytania: zab-53
+- <https://en.wikipedia.org/wiki/Smoke_sauna> (wikipedia) · pytania: zab-54
+- <https://en.wikipedia.org/wiki/Rõuge_Suurjärv> (wikipedia) · pytania: zab-55
+- <https://www.folk.ee/> (strona instytucji) · pytania: zab-56
+- <https://en.wikipedia.org/wiki/Viljandi_Folk_Music_Festival> (wikipedia) · pytania: zab-56
+- <https://en.wikipedia.org/wiki/Viljandi_Castle> (wikipedia) · pytania: zab-57
+- <https://en.wikipedia.org/wiki/Spring_(novel)> (wikipedia) · pytania: zab-58
+- <https://en.wikipedia.org/wiki/Old_Believers_in_Estonia> (wikipedia) · pytania: zab-59
+- <https://en.wikipedia.org/wiki/Kalamaja> (wikipedia) · pytania: zab-60
+- <https://en.wikipedia.org/wiki/Muhu> (wikipedia) · pytania: zab-61
+- <https://en.wikipedia.org/wiki/Vilsandi_National_Park> (wikipedia) · pytania: zab-62
+- <https://en.wikipedia.org/wiki/Kohtla-Nõmme> (wikipedia) · pytania: zab-63
+- <https://www.tehvandi.ee/> (strona instytucji) · pytania: zab-64
+- <https://en.wikipedia.org/wiki/Tehvandi_Sports_Center> (wikipedia) · pytania: zab-64
+- <https://www.stat.ee/> (strona instytucji) · pytania: geo-01, geo-03, geo-44, spo-21, spo-22, spo-49, spo-52, spo-56
+- <https://en.wikipedia.org/wiki/Counties_of_Estonia> (wikipedia) · pytania: geo-01
+- <https://www.britannica.com/place/Tallinn> (encyklopedia) · pytania: geo-02
+- <https://en.wikipedia.org/wiki/Tallinn> (wikipedia) · pytania: geo-02, his-09
+- <https://en.wikipedia.org/wiki/Demographics_of_Estonia> (wikipedia) · pytania: geo-03
+- <https://www.britannica.com/place/Estonia> (encyklopedia) · pytania: geo-04, his-08, his-13, his-15, his-23, his-24, his-26, his-32, his-35, his-63
+- <https://en.wikipedia.org/wiki/Geography_of_Estonia> (wikipedia) · pytania: geo-04, geo-44, geo-45
+- <https://en.wikipedia.org/wiki/List_of_islands_of_Estonia> (wikipedia) · pytania: geo-05
+- <https://en.wikipedia.org/wiki/Saaremaa> (wikipedia) · pytania: geo-06, geo-15, kul-40
+- <https://en.wikipedia.org/wiki/Hiiumaa> (wikipedia) · pytania: geo-07
+- <https://en.wikipedia.org/wiki/Kuressaare> (wikipedia) · pytania: geo-08
+- <https://en.wikipedia.org/wiki/Pärnu> (wikipedia) · pytania: geo-09
+- <https://pl.wikipedia.org/wiki/Parnawa> (wikipedia) · pytania: geo-10
+- <https://www.transpordiamet.ee/> (strona instytucji) · pytania: geo-11, geo-63, spo-37, spo-38
+- <https://en.wikipedia.org/wiki/Ice_road> (wikipedia) · pytania: geo-11
+- <https://en.wikipedia.org/wiki/Estonian_Swedes> (wikipedia) · pytania: geo-13
+- <https://en.wikipedia.org/wiki/Sõrve_Peninsula> (wikipedia) · pytania: geo-14
+- <https://en.wikipedia.org/wiki/Tartu> (wikipedia) · pytania: geo-16, geo-64, his-57
+- <https://pl.wikipedia.org/wiki/Tartu> (wikipedia) · pytania: geo-17
+- <https://en.wikipedia.org/wiki/Emajõgi> (wikipedia) · pytania: geo-18
+- <https://en.wikipedia.org/wiki/Võrtsjärv> (wikipedia) · pytania: geo-19
+- <https://en.wikipedia.org/wiki/Lake_Peipus> (wikipedia) · pytania: geo-20
+- <https://en.wikipedia.org/wiki/Setomaa> (wikipedia) · pytania: geo-22
+- <https://en.wikipedia.org/wiki/Võro_language> (wikipedia) · pytania: geo-23
+- <https://en.wikipedia.org/wiki/Mulgimaa> (wikipedia) · pytania: geo-24
+- <https://www.ilmateenistus.ee/> (strona instytucji) · pytania: geo-25, geo-47
+- <https://en.wikipedia.org/wiki/Jõgeva> (wikipedia) · pytania: geo-25, geo-59
+- <https://en.wikipedia.org/wiki/Põlva> (wikipedia) · pytania: geo-26
+- <https://en.wikipedia.org/wiki/Võru> (wikipedia) · pytania: geo-27
+- <https://en.wikipedia.org/wiki/Narva> (wikipedia) · pytania: geo-28
+- <https://en.wikipedia.org/wiki/Oil_shale_in_Estonia> (wikipedia) · pytania: geo-29
+- <https://en.wikipedia.org/wiki/Jõhvi> (wikipedia) · pytania: geo-30
+- <https://en.wikipedia.org/wiki/Narva-Jõesuu> (wikipedia) · pytania: geo-31
+- <https://en.wikipedia.org/wiki/Türi> (wikipedia) · pytania: geo-34
+- <https://en.wikipedia.org/wiki/Kunda> (wikipedia) · pytania: geo-35
+- <https://en.wikipedia.org/wiki/Baltic_Klint> (wikipedia) · pytania: geo-36
+- <https://en.wikipedia.org/wiki/Gulf_of_Finland> (wikipedia) · pytania: geo-38
+- <https://en.wikipedia.org/wiki/Naissaar> (wikipedia) · pytania: geo-39
+- <https://en.wikipedia.org/wiki/Lake_Ülemiste> (wikipedia) · pytania: geo-40
+- <https://www.tallinn.ee/> (strona instytucji) · pytania: geo-41, spo-27
+- <https://en.wikipedia.org/wiki/Lasnamäe> (wikipedia) · pytania: geo-41
+- <https://en.wikipedia.org/wiki/Ülemiste_City> (wikipedia) · pytania: geo-42
+- <https://en.wikipedia.org/wiki/Rotermanni_Quarter> (wikipedia) · pytania: geo-43
+- <https://en.wikipedia.org/wiki/Pärnu_(river)> (wikipedia) · pytania: geo-46
+- <https://en.wikipedia.org/wiki/Climate_of_Estonia> (wikipedia) · pytania: geo-47
+- <https://en.wikipedia.org/wiki/Ontika> (wikipedia) · pytania: geo-48
+- <https://en.wikipedia.org/wiki/Ruhnu> (wikipedia) · pytania: geo-49
+- <https://en.wikipedia.org/wiki/Viljandi> (wikipedia) · pytania: geo-51
+- <https://en.wikipedia.org/wiki/Karula_National_Park> (wikipedia) · pytania: geo-52
+- <https://en.wikipedia.org/wiki/Lake_Pühajärv> (wikipedia) · pytania: geo-53
+- <https://en.wikipedia.org/wiki/Kolkja> (wikipedia) · pytania: geo-54
+- <https://en.wikipedia.org/wiki/Mustvee> (wikipedia) · pytania: geo-55
+- <https://en.wikipedia.org/wiki/Narva_River> (wikipedia) · pytania: geo-56
+- <https://en.wikipedia.org/wiki/Kärdla> (wikipedia) · pytania: geo-58
+- <https://en.wikipedia.org/wiki/Ahja_(river)> (wikipedia) · pytania: geo-60
+- <https://www.tallinn-airport.ee/> (strona instytucji) · pytania: geo-61
+- <https://en.wikipedia.org/wiki/Tallinn_Airport> (wikipedia) · pytania: geo-61
+- <https://www.railbaltica.org/> (strona instytucji) · pytania: geo-62
+- <https://en.wikipedia.org/wiki/Rail_Baltica> (wikipedia) · pytania: geo-62
+- <https://en.wikipedia.org/wiki/Via_Baltica> (wikipedia) · pytania: geo-63
+- <https://elron.ee/> (strona instytucji) · pytania: geo-64, spo-39
+- <https://en.wikipedia.org/wiki/Pärnu_Bay> (wikipedia) · pytania: geo-65
+- <https://en.wikipedia.org/wiki/Kohtla-Järve> (wikipedia) · pytania: geo-66
+- <https://en.wikipedia.org/wiki/Pulli_settlement> (wikipedia) · pytania: his-01
+- <https://en.wikipedia.org/wiki/Kunda_culture> (wikipedia) · pytania: his-02
+- <https://www.britannica.com/biography/Tacitus-Roman-historian> (encyklopedia) · pytania: his-03
+- <https://en.wikipedia.org/wiki/Aesti> (wikipedia) · pytania: his-03
+- <https://en.wikipedia.org/wiki/Salme_ships> (wikipedia) · pytania: his-04
+- <https://en.wikipedia.org/wiki/Lembitu_of_Lehola> (wikipedia) · pytania: his-05
+- <https://en.wikipedia.org/wiki/Battle_of_Lyndanisse> (wikipedia) · pytania: his-06
+- <https://en.wikipedia.org/wiki/St._George's_Night_Uprising> (wikipedia) · pytania: his-07
+- <https://en.wikipedia.org/wiki/Danish_Estonia> (wikipedia) · pytania: his-08
+- <https://en.wikipedia.org/wiki/Bishopric_of_Ösel–Wiek> (wikipedia) · pytania: his-10
+- <https://en.wikipedia.org/wiki/Varbola_Stronghold> (wikipedia) · pytania: his-11
+- <https://en.wikipedia.org/wiki/History_of_Tartu> (wikipedia) · pytania: his-12
+- <https://en.wikipedia.org/wiki/Livonian_Order> (wikipedia) · pytania: his-13
+- <https://www.britannica.com/event/Livonian-War> (encyklopedia) · pytania: his-14
+- <https://en.wikipedia.org/wiki/Livonian_War> (wikipedia) · pytania: his-14
+- <https://en.wikipedia.org/wiki/Swedish_Estonia> (wikipedia) · pytania: his-15, his-24
+- <https://pl.wikipedia.org/wiki/Inflanty> (wikipedia) · pytania: his-16
+- <https://pl.wikipedia.org/wiki/Kolegium_jezuitów_w_Dorpacie> (wikipedia) · pytania: his-17
+- <https://pl.wikipedia.org/wiki/Województwo_parnawskie> (wikipedia) · pytania: his-18
+- <https://pl.wikipedia.org/wiki/Bitwa_pod_Białym_Kamieniem> (wikipedia) · pytania: his-19
+- <https://pl.wikipedia.org/wiki/Rozejm_w_Altmarku> (wikipedia) · pytania: his-20
+- <https://en.wikipedia.org/wiki/Gustavus_Adolphus> (wikipedia) · pytania: his-21
+- <https://www.britannica.com/event/Battle-of-Narva> (encyklopedia) · pytania: his-22
+- <https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)> (wikipedia) · pytania: his-22
+- <https://en.wikipedia.org/wiki/Capitulation_of_Estonia_and_Livonia> (wikipedia) · pytania: his-23
+- <https://en.wikipedia.org/wiki/Estonian_language> (wikipedia) · pytania: his-25, kul-29, kul-30, kul-31, kul-49, spo-61
+- <https://en.wikipedia.org/wiki/History_of_Estonia> (wikipedia) · pytania: his-26, his-32
+- <https://en.wikipedia.org/wiki/Kalevipoeg> (wikipedia) · pytania: his-27, kul-09
+- <https://en.wikipedia.org/wiki/Estonian_Song_Festival> (wikipedia) · pytania: his-28, spo-18
+- <https://en.wikipedia.org/wiki/Lydia_Koidula> (wikipedia) · pytania: his-29
+- <https://en.wikipedia.org/wiki/Mahtra_War> (wikipedia) · pytania: his-30
+- <https://en.wikipedia.org/wiki/Jan_Baudouin_de_Courtenay> (wikipedia) · pytania: his-31
+- <https://en.wikipedia.org/wiki/Estonian_Declaration_of_Independence> (wikipedia) · pytania: his-33
+- <https://en.wikipedia.org/wiki/Treaty_of_Tartu_(Russian–Estonian)> (wikipedia) · pytania: his-34
+- <https://en.wikipedia.org/wiki/Estonian_War_of_Independence> (wikipedia) · pytania: his-35
+- <https://en.wikipedia.org/wiki/Victory_Day_(Estonia)> (wikipedia) · pytania: his-36
+- <https://www.britannica.com/biography/Konstantin-Pats> (encyklopedia) · pytania: his-37
+- <https://en.wikipedia.org/wiki/Konstantin_Päts> (wikipedia) · pytania: his-37
+- <https://en.wikipedia.org/wiki/ORP_Orzeł_(1938)> (wikipedia) · pytania: his-38
+- <https://www.britannica.com/event/German-Soviet-Nonaggression-Pact> (encyklopedia) · pytania: his-39
+- <https://en.wikipedia.org/wiki/Molotov–Ribbentrop_Pact> (wikipedia) · pytania: his-39
+- <https://www.memoriaal.ee/> (strona instytucji) · pytania: his-40, his-44, spo-53
+- <https://en.wikipedia.org/wiki/June_deportation> (wikipedia) · pytania: his-40
+- <https://en.wikipedia.org/wiki/Battle_of_Tannenberg_Line> (wikipedia) · pytania: his-41
+- <https://en.wikipedia.org/wiki/Forest_Brothers> (wikipedia) · pytania: his-42
+- <https://en.wikipedia.org/wiki/Tadeusz_Banachiewicz> (wikipedia) · pytania: his-43
+- <https://en.wikipedia.org/wiki/March_deportation> (wikipedia) · pytania: his-44
+- <https://en.wikipedia.org/wiki/Singing_Revolution> (wikipedia) · pytania: his-45
+- <https://en.wikipedia.org/wiki/Baltic_Way> (wikipedia) · pytania: his-46
+- <https://en.wikipedia.org/wiki/Restoration_of_Independence_Day> (wikipedia) · pytania: his-47, spo-62
+- <https://www.eestipank.ee/> (strona instytucji) · pytania: his-48, his-56, spo-31, spo-32
+- <https://en.wikipedia.org/wiki/Estonian_kroon> (wikipedia) · pytania: his-48
+- <https://en.wikipedia.org/wiki/Lennart_Meri> (wikipedia) · pytania: his-49
+- <https://en.wikipedia.org/wiki/MS_Estonia> (wikipedia) · pytania: his-50
+- <https://www.vm.ee/> (strona instytucji) · pytania: his-51
+- <https://en.wikipedia.org/wiki/2003_Estonian_European_Union_membership_referendum> (wikipedia) · pytania: his-51
+- <https://en.wikipedia.org/wiki/Bronze_Soldier_of_Tallinn> (wikipedia) · pytania: his-52
+- <https://www.valimised.ee/> (strona instytucji) · pytania: his-53
+- <https://en.wikipedia.org/wiki/Electronic_voting_in_Estonia> (wikipedia) · pytania: his-53
+- <https://en.wikipedia.org/wiki/War_of_Independence_Victory_Column> (wikipedia) · pytania: his-54
+- <https://www.valitsus.ee/> (strona instytucji) · pytania: his-55
+- <https://en.wikipedia.org/wiki/Kaja_Kallas> (wikipedia) · pytania: his-55
+- <https://en.wikipedia.org/wiki/Estonia_and_the_euro> (wikipedia) · pytania: his-56
+- <https://tartu2024.ee/> (strona instytucji) · pytania: his-57
+- <https://www.britannica.com/place/Narva> (encyklopedia) · pytania: his-58
+- <https://en.wikipedia.org/wiki/Siege_of_Narva_(1704)> (wikipedia) · pytania: his-58
+- <https://en.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen> (wikipedia) · pytania: his-59
+- <https://en.wikipedia.org/wiki/Adam_Johann_von_Krusenstern> (wikipedia) · pytania: his-60
+- <https://en.wikipedia.org/wiki/Karl_Ernst_von_Baer> (wikipedia) · pytania: his-61
+- <https://www.folklore.ee/> (strona instytucji) · pytania: his-62, kul-51
+- <https://en.wikipedia.org/wiki/Jakob_Hurt> (wikipedia) · pytania: his-62
+- <https://en.wikipedia.org/wiki/Baltic_Germans> (wikipedia) · pytania: his-63
+- <https://en.wikipedia.org/wiki/Johann_Voldemar_Jannsen> (wikipedia) · pytania: his-64
+- <https://en.wikipedia.org/wiki/Soviet_evacuation_of_Tallinn> (wikipedia) · pytania: his-65
+- <https://en.wikipedia.org/wiki/Phosphorite_War> (wikipedia) · pytania: his-66
+- <https://en.wikipedia.org/wiki/Estonian_cuisine> (wikipedia) · pytania: kul-01, kul-03, kul-04, kul-06
+- <https://en.wikipedia.org/wiki/Kama_(food)> (wikipedia) · pytania: kul-02
+- <https://en.wikipedia.org/wiki/Vana_Tallinn> (wikipedia) · pytania: kul-05
+- <https://en.wikipedia.org/wiki/Mulgikapsad> (wikipedia) · pytania: kul-07
+- <https://en.wikipedia.org/wiki/Kvass> (wikipedia) · pytania: kul-08
+- <https://en.wikipedia.org/wiki/Truth_and_Justice> (wikipedia) · pytania: kul-10
+- <https://en.wikipedia.org/wiki/Jaan_Kross> (wikipedia) · pytania: kul-11
+- <https://en.wikipedia.org/wiki/Oskar_Luts> (wikipedia) · pytania: kul-12
+- <https://en.wikipedia.org/wiki/Andrus_Kivirähk> (wikipedia) · pytania: kul-13
+- <https://en.wikipedia.org/wiki/Purge_(novel)> (wikipedia) · pytania: kul-14
+- <https://en.wikipedia.org/wiki/Kristjan_Jaak_Peterson> (wikipedia) · pytania: kul-15
+- <https://www.arvopart.ee/> (strona instytucji) · pytania: kul-16, kul-59
+- <https://en.wikipedia.org/wiki/Arvo_Pärt> (wikipedia) · pytania: kul-16, kul-59
+- <https://en.wikipedia.org/wiki/Veljo_Tormis> (wikipedia) · pytania: kul-17
+- <https://en.wikipedia.org/wiki/Neeme_Järvi> (wikipedia) · pytania: kul-18
+- <https://www.err.ee/> (strona instytucji) · pytania: kul-19, kul-46, kul-47, spo-35
+- <https://en.wikipedia.org/wiki/Tanel_Padar> (wikipedia) · pytania: kul-19
+- <https://www.efis.ee/> (strona instytucji) · pytania: kul-20, kul-21, kul-56
+- <https://en.wikipedia.org/wiki/Tangerines_(film)> (wikipedia) · pytania: kul-20
+- <https://en.wikipedia.org/wiki/The_Fencer_(film)> (wikipedia) · pytania: kul-21
+- <https://www.ekm.ee/> (strona instytucji) · pytania: kul-22, kul-23, kul-43, kul-44
+- <https://en.wikipedia.org/wiki/Konrad_Mägi> (wikipedia) · pytania: kul-22
+- <https://en.wikipedia.org/wiki/Kristjan_Raud> (wikipedia) · pytania: kul-23
+- <https://en.wikipedia.org/wiki/Midsummer> (wikipedia) · pytania: kul-24, spo-51
+- <https://en.wikipedia.org/wiki/Martinmas> (wikipedia) · pytania: kul-25
+- <https://en.wikipedia.org/wiki/Shrove_Tuesday> (wikipedia) · pytania: kul-26
+- <https://en.wikipedia.org/wiki/Sauna> (wikipedia) · pytania: kul-27
+- <https://www.britannica.com/topic/Estonian-language> (encyklopedia) · pytania: kul-28, kul-29
+- <https://en.wikipedia.org/wiki/Estonian_grammar> (wikipedia) · pytania: kul-28
+- <https://en.wikipedia.org/wiki/Mu_isamaa,_mu_õnn_ja_rõõm> (wikipedia) · pytania: kul-32
+- <https://en.wikipedia.org/wiki/Kannel> (wikipedia) · pytania: kul-33
+- <https://jazzkaar.ee/> (strona instytucji) · pytania: kul-34
+- <https://en.wikipedia.org/wiki/Jazzkaar> (wikipedia) · pytania: kul-34
+- <https://en.wikipedia.org/wiki/Ernst_Öpik> (wikipedia) · pytania: kul-35
+- <https://en.wikipedia.org/wiki/Friedrich_Georg_Wilhelm_von_Struve> (wikipedia) · pytania: kul-36
+- <https://en.wikipedia.org/wiki/Skype> (wikipedia) · pytania: kul-37
+- <https://en.wikipedia.org/wiki/Estonian_mythology> (wikipedia) · pytania: kul-38
+- <https://en.wikipedia.org/wiki/Suur_Tõll> (wikipedia) · pytania: kul-39
+- <https://en.wikipedia.org/wiki/Folk_costume> (wikipedia) · pytania: kul-41
+- <https://en.wikipedia.org/wiki/Haapsalu_shawl> (wikipedia) · pytania: kul-42
+- <https://en.wikipedia.org/wiki/Johann_Köler> (wikipedia) · pytania: kul-43
+- <https://en.wikipedia.org/wiki/Eduard_Wiiralt> (wikipedia) · pytania: kul-44
+- <https://en.wikipedia.org/wiki/Kringle> (wikipedia) · pytania: kul-45
+- <https://en.wikipedia.org/wiki/Ruja> (wikipedia) · pytania: kul-46
+- <https://en.wikipedia.org/wiki/Tõnis_Mägi> (wikipedia) · pytania: kul-47
+- <https://ollesummer.ee/> (strona instytucji) · pytania: kul-48
+- <https://en.wikipedia.org/wiki/Õllesummer> (wikipedia) · pytania: kul-48
+- <https://www.nukufilm.ee/> (strona instytucji) · pytania: kul-50
+- <https://en.wikipedia.org/wiki/Nukufilm> (wikipedia) · pytania: kul-50
+- <https://en.wikipedia.org/wiki/Regilaul> (wikipedia) · pytania: kul-51
+- <https://www.epcc.ee/> (strona instytucji) · pytania: kul-52
+- <https://en.wikipedia.org/wiki/Estonian_Philharmonic_Chamber_Choir> (wikipedia) · pytania: kul-52
+- <https://en.wikipedia.org/wiki/Jaan_Kaplinski> (wikipedia) · pytania: kul-53
+- <https://en.wikipedia.org/wiki/Kratt> (wikipedia) · pytania: kul-54
+- <https://en.wikipedia.org/wiki/Kalevala> (wikipedia) · pytania: kul-55
+- <https://en.wikipedia.org/wiki/November_(2017_film)> (wikipedia) · pytania: kul-56
+- <https://en.wikipedia.org/wiki/Wife-carrying> (wikipedia) · pytania: kul-57
+- <https://en.wikipedia.org/wiki/Birch_sap> (wikipedia) · pytania: kul-58
+- <https://en.wikipedia.org/wiki/Mu_isamaa_on_minu_arm> (wikipedia) · pytania: kul-60
+- <https://bolt.eu/> (strona instytucji) · pytania: kul-61
+- <https://en.wikipedia.org/wiki/Bolt_(company)> (wikipedia) · pytania: kul-61
+- <https://wise.com/> (strona instytucji) · pytania: kul-62
+- <https://en.wikipedia.org/wiki/Wise_(company)> (wikipedia) · pytania: kul-62
+- <https://en.wikipedia.org/wiki/Saint_Catherine's_Day> (wikipedia) · pytania: kul-63
+- <https://en.wikipedia.org/wiki/Semla> (wikipedia) · pytania: kul-64
+- <https://en.wikipedia.org/wiki/Juhan_Liiv> (wikipedia) · pytania: kul-65
+- <https://www.alatskiviloss.ee/> (strona instytucji) · pytania: kul-66
+- <https://en.wikipedia.org/wiki/Alatskivi_Castle> (wikipedia) · pytania: kul-66
+- <https://en.wikipedia.org/wiki/Riigikogu> (wikipedia) · pytania: spo-01, spo-02
+- <https://en.wikipedia.org/wiki/President_of_Estonia> (wikipedia) · pytania: spo-03, spo-55
+- <https://www.riigikohus.ee/> (strona instytucji) · pytania: spo-04
+- <https://en.wikipedia.org/wiki/Supreme_Court_of_Estonia> (wikipedia) · pytania: spo-04
+- <https://www.ttja.ee/> (strona instytucji) · pytania: spo-05
+- <https://en.wikipedia.org/wiki/Telephone_numbers_in_Estonia> (wikipedia) · pytania: spo-05
+- <https://www.internet.ee/> (strona instytucji) · pytania: spo-06
+- <https://en.wikipedia.org/wiki/.ee> (wikipedia) · pytania: spo-06
+- <https://www.e-resident.gov.ee/> (strona instytucji) · pytania: spo-07
+- <https://en.wikipedia.org/wiki/E-residency_of_Estonia> (wikipedia) · pytania: spo-07
+- <https://e-estonia.com/> (strona instytucji) · pytania: spo-08, spo-10, spo-66
+- <https://en.wikipedia.org/wiki/X-Road> (wikipedia) · pytania: spo-08
+- <https://www.eesti.ee/> (strona instytucji) · pytania: spo-09
+- <https://en.wikipedia.org/wiki/e-Estonia> (wikipedia) · pytania: spo-09, spo-66
+- <https://en.wikipedia.org/wiki/Estonian_identity_card> (wikipedia) · pytania: spo-10
+- <https://www.wrc.com/> (strona instytucji) · pytania: spo-11
+- <https://en.wikipedia.org/wiki/Ott_Tänak> (wikipedia) · pytania: spo-11
+- <https://www.eok.ee/> (strona instytucji) · pytania: spo-12, spo-13, spo-14, spo-15, spo-17
+- <https://en.wikipedia.org/wiki/Erki_Nool> (wikipedia) · pytania: spo-12
+- <https://en.wikipedia.org/wiki/Gerd_Kanter> (wikipedia) · pytania: spo-13
+- <https://en.wikipedia.org/wiki/Kristina_Šmigun-Vähi> (wikipedia) · pytania: spo-14
+- <https://en.wikipedia.org/wiki/Kelly_Sildaru> (wikipedia) · pytania: spo-15
+- <https://www.wtatennis.com/> (strona instytucji) · pytania: spo-16
+- <https://en.wikipedia.org/wiki/Anett_Kontaveit> (wikipedia) · pytania: spo-16
+- <https://en.wikipedia.org/wiki/Andrus_Veerpalu> (wikipedia) · pytania: spo-17
+- <https://en.wikipedia.org/wiki/Independence_Day_(Estonia)> (wikipedia) · pytania: spo-19
+- <https://en.wikipedia.org/wiki/Public_holidays_in_Estonia> (wikipedia) · pytania: spo-20, spo-53
+- <https://en.wikipedia.org/wiki/Religion_in_Estonia> (wikipedia) · pytania: spo-21
+- <https://en.wikipedia.org/wiki/Russians_in_Estonia> (wikipedia) · pytania: spo-22
+- <https://www.alecoq.ee/> (strona instytucji) · pytania: spo-23
+- <https://en.wikipedia.org/wiki/A._Le_Coq> (wikipedia) · pytania: spo-23
+- <https://www.saku.ee/> (strona instytucji) · pytania: spo-24
+- <https://en.wikipedia.org/wiki/Saku_Brewery> (wikipedia) · pytania: spo-24
+- <https://www.energia.ee/> (strona instytucji) · pytania: spo-25
+- <https://en.wikipedia.org/wiki/Eesti_Energia> (wikipedia) · pytania: spo-25
+- <https://www.tallink.com/> (strona instytucji) · pytania: spo-26, spo-64
+- <https://en.wikipedia.org/wiki/Tallink> (wikipedia) · pytania: spo-26
+- <https://en.wikipedia.org/wiki/Public_transport_in_Tallinn> (wikipedia) · pytania: spo-27
+- <https://www.tooelu.ee/> (strona instytucji) · pytania: spo-28
+- <https://en.wikipedia.org/wiki/Annual_leave> (wikipedia) · pytania: spo-28
+- <https://www.oecd.org/> (strona instytucji) · pytania: spo-29
+- <https://en.wikipedia.org/wiki/Programme_for_International_Student_Assessment> (wikipedia) · pytania: spo-29
+- <https://www.hm.ee/> (strona instytucji) · pytania: spo-30
+- <https://en.wikipedia.org/wiki/Education_in_Estonia> (wikipedia) · pytania: spo-30
+- <https://en.wikipedia.org/wiki/Estonian_euro_coins> (wikipedia) · pytania: spo-31, spo-32
+- <https://www.emta.ee/> (strona instytucji) · pytania: spo-33, spo-34
+- <https://en.wikipedia.org/wiki/Taxation_in_Estonia> (wikipedia) · pytania: spo-33, spo-34
+- <https://en.wikipedia.org/wiki/Eesti_Rahvusringhääling> (wikipedia) · pytania: spo-35
+- <https://www.postimees.ee/> (strona instytucji) · pytania: spo-36
+- <https://en.wikipedia.org/wiki/Postimees> (wikipedia) · pytania: spo-36
+- <https://en.wikipedia.org/wiki/Speed_limits_by_country> (wikipedia) · pytania: spo-37
+- <https://en.wikipedia.org/wiki/Winter_tire> (wikipedia) · pytania: spo-38
+- <https://en.wikipedia.org/wiki/Elron_(rail_transit)> (wikipedia) · pytania: spo-39
+- <https://en.wikipedia.org/wiki/Fauna_of_Estonia> (wikipedia) · pytania: spo-40
+- <https://en.wikipedia.org/wiki/Christmas_in_Estonia> (wikipedia) · pytania: spo-41, spo-42
+- <https://www.ahhaa.ee/> (strona instytucji) · pytania: spo-43
+- <https://en.wikipedia.org/wiki/AHHAA> (wikipedia) · pytania: spo-43
+- <https://en.wikipedia.org/wiki/Jaan_Tallinn> (wikipedia) · pytania: spo-44
+- <https://www.kaitseministeerium.ee/> (strona instytucji) · pytania: spo-45
+- <https://en.wikipedia.org/wiki/Estonian_Defence_Forces> (wikipedia) · pytania: spo-45
+- <https://www.kaitseliit.ee/> (strona instytucji) · pytania: spo-46
+- <https://en.wikipedia.org/wiki/Estonian_Defence_League> (wikipedia) · pytania: spo-46
+- <https://ccdcoe.org/> (strona instytucji) · pytania: spo-47
+- <https://en.wikipedia.org/wiki/CCDCOE> (wikipedia) · pytania: spo-47
+- <https://www.eulisa.europa.eu/> (strona instytucji) · pytania: spo-48
+- <https://en.wikipedia.org/wiki/Eu-LISA> (wikipedia) · pytania: spo-48
+- <https://en.wikipedia.org/wiki/Estonians_in_Finland> (wikipedia) · pytania: spo-49
+- <https://en.wikipedia.org/wiki/Estonia> (wikipedia) · pytania: spo-50
+- <https://en.wikipedia.org/wiki/Languages_of_Estonia> (wikipedia) · pytania: spo-52
+- <https://en.wikipedia.org/wiki/Municipalities_of_Estonia> (wikipedia) · pytania: spo-56
+- <https://poff.ee/> (strona instytucji) · pytania: spo-57
+- <https://en.wikipedia.org/wiki/Tallinn_Black_Nights_Film_Festival> (wikipedia) · pytania: spo-57
+- <https://www.basket.ee/> (strona instytucji) · pytania: spo-58
+- <https://en.wikipedia.org/wiki/BC_Kalev> (wikipedia) · pytania: spo-58
+- <https://www.tartumaraton.ee/> (strona instytucji) · pytania: spo-59
+- <https://en.wikipedia.org/wiki/Tartu_Ski_Marathon> (wikipedia) · pytania: spo-59
+- <https://www.rallyestonia.com/> (strona instytucji) · pytania: spo-60
+- <https://en.wikipedia.org/wiki/Rally_Estonia> (wikipedia) · pytania: spo-60
+- <https://en.wikipedia.org/wiki/Kersti_Kaljulaid> (wikipedia) · pytania: spo-63
+- <https://en.wikipedia.org/wiki/Helsinki–Tallinn_Tunnel> (wikipedia) · pytania: spo-64
+- <https://www.omniva.ee/> (strona instytucji) · pytania: spo-65
+- <https://en.wikipedia.org/wiki/Omniva> (wikipedia) · pytania: spo-65

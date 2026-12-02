@@ -57,6 +57,20 @@ elif CC == 'sk':
     LAT0 = 48.7
     CREDIT = 'Granice krajów: ÚGKK SR, Geoportál ZBGIS, oprac. drakh/slovakia-gps-data, uproszczone.'
     ident = lambda f, rings: IDS[f['properties']['IDN4']]
+elif CC == 'ee':
+    SRC, ENC = 'ee_maakonnad.json', 'utf-8'
+    IDS = {'EE-37': 'har', 'EE-70': 'rap', 'EE-51': 'jar', 'EE-59': 'lvi', 'EE-44': 'ivi', 'EE-39': 'hii', 'EE-74': 'saa', 'EE-57': 'lae',
+           'EE-67': 'par', 'EE-78': 'tar', 'EE-49': 'jog', 'EE-65': 'pol', 'EE-86': 'vor', 'EE-82': 'val', 'EE-84': 'vil'}
+    NAMES = {'har': 'Prowincja Harju', 'rap': 'Prowincja Rapla', 'jar': 'Prowincja Järva', 'lvi': 'Prowincja Lääne-Viru', 'ivi': 'Prowincja Ida-Viru',
+             'hii': 'Prowincja Hiiu', 'saa': 'Prowincja Saare', 'lae': 'Prowincja Lääne', 'par': 'Prowincja Pärnu', 'tar': 'Prowincja Tartu',
+             'jog': 'Prowincja Jõgeva', 'pol': 'Prowincja Põlva', 'vor': 'Prowincja Võru', 'val': 'Prowincja Valga', 'vil': 'Prowincja Viljandi'}
+    # grupy wg NUTS 3: Tallinn z Harju; Środek (Kesk-Eesti) z Kirde-Eesti; Zachód z wyspami; Południe
+    REGION = {'har': 'tallinn', 'rap': 'east', 'jar': 'east', 'lvi': 'east', 'ivi': 'east', 'hii': 'west', 'saa': 'west', 'lae': 'west',
+              'par': 'west', 'tar': 'south', 'jog': 'south', 'pol': 'south', 'vor': 'south', 'val': 'south', 'vil': 'south'}
+    ORDER = ['har', 'rap', 'jar', 'lvi', 'ivi', 'hii', 'saa', 'lae', 'par', 'vil', 'jog', 'tar', 'pol', 'val', 'vor']
+    LAT0 = 58.7
+    CREDIT = 'Granice prowincji: OpenStreetMap (ODbL) przez geoBoundaries, uproszczone.'
+    ident = lambda f, rings: IDS[f['properties']['shapeISO']]
 elif CC == 'si':
     SRC, ENC = 'si_regije.json', 'utf-8'
     IDS = {'SI031': 'pom', 'SI032': 'pod', 'SI033': 'kor', 'SI034': 'sav', 'SI035': 'zas', 'SI036': 'pos', 'SI037': 'jvs', 'SI038': 'pri',
@@ -141,7 +155,7 @@ for f in d['features']:
             pr = [proj(p) for p in ring]
             out = [pr[0]]
             for q in pr[1:]:
-                if math.hypot(q[0] - out[-1][0], q[1] - out[-1][1]) >= {'at': 1.2, 'cz': 3.0, 'nl': 2.0, 'sk': 2.5, 'si': 2.0, 'de': 3.0}.get(CC, 3.0):
+                if math.hypot(q[0] - out[-1][0], q[1] - out[-1][1]) >= {'at': 1.2, 'cz': 3.0, 'nl': 2.0, 'sk': 2.5, 'si': 2.0, 'de': 3.0, 'ee': 2.0}.get(CC, 3.0):
                     out.append(q)
             if len(out) < 4:
                 continue

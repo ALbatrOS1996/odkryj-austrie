@@ -539,6 +539,81 @@
       <path d="M4 40h30M10 32h18" stroke="var(--art-ink)" stroke-width="2" opacity=".35"/>`
   };
 
+  const REGION_ART_EE = {
+    // Tallinn: baszty starego miasta i iglica św. Olafa
+    tallinn: `${sky('var(--art-sky)')}<path d="M54 70V22l6-16 6 16v48z" fill="var(--art-stone)" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M54 22h12" stroke="var(--art-ink)" stroke-width="2"/><path d="M60 6v-4" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M14 70V40h14v30zM86 70V44h16v26z" fill="var(--art-stone)" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M12 40l9-14 9 14zM84 44l10-14 10 14z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M28 70V54h26v16zM66 70V56h20v14z" fill="#F2D7B0" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M28 54l13-8 13 8zM66 56l10-7 10 7z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M19 50v6M94 52v6M58 36h4M58 48h4" stroke="var(--art-ink)" stroke-width="2"/>
+      <rect y="70" width="120" height="20" fill="var(--art-lake)"/><path d="M8 80h20M80 84h26" stroke="#fff" stroke-width="1.4" opacity=".7"/>`,
+    // Wschód: zamek Hermana w Narwie nad rzeką i las
+    east: `${sky('var(--art-sky)')}<path d="M0 66c20-6 40-8 60-8v8H0z" fill="var(--art-green)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M22 60V34h30v26z" fill="var(--art-stone)" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M42 34V14h12v20z" fill="var(--art-stone)" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M40 14h16v-4H40zM20 34h34v-3H20z" fill="var(--art-stone)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M46 22h4M30 44h4M40 44h4" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M74 66 82 44l8 22zM88 66l9-28 9 28zM102 66l8-22 8 22z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <rect y="66" width="120" height="24" fill="var(--art-lake)"/><path d="M10 76h22M64 82h26" stroke="#fff" stroke-width="1.4" opacity=".7"/>`,
+    // Zachód: wiatraki z Saremy nad morzem
+    west: `${sky('var(--art-sky)')}<path d="M0 64c30-10 60-12 120-6v8H0z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M26 62l4-26h12l4 26z" fill="#9A6A3E" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M28 36l8-8 8 8z" fill="#6B4A2B" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M36 32 14 14M36 32l22-18M36 32 16 52M36 32l20 20" stroke="var(--art-ink)" stroke-width="2.4"/>
+      <path d="M76 62l3-18h10l3 18z" fill="#9A6A3E" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <path d="M84 40 70 28M84 40l14-12M84 40 70 52M84 40l14 12" stroke="var(--art-ink)" stroke-width="2"/>
+      <rect y="66" width="120" height="24" fill="var(--art-lake)"/><path d="M8 78h22M70 84h26" stroke="#fff" stroke-width="1.4" opacity=".7"/>`,
+    // Południe: wzgórza Võru z wieżą na Suur Munamägi i jeziorem
+    south: `${sky('var(--art-sky)')}<path d="M0 70c14-22 30-34 48-34s30 16 44 22 20 2 28 0v12z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M44 40V14h8v26z" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M40 14h16v-6H40z" fill="#5B7FA8" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M46 22h4M46 30h4" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M86 56V46h14v10z" fill="#9A6A3E" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M84 46l9-6 9 6z" fill="#6B4A2B" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M90 40c-2-4 2-6 0-10" fill="none" stroke="var(--art-ink)" stroke-width="1.4" opacity=".5"/>
+      <rect y="70" width="120" height="20" fill="var(--art-lake)"/><path d="M14 80h20M70 84h24" stroke="#fff" stroke-width="1.4" opacity=".7"/>`
+  };
+  const SPECIAL_ART_EE = {
+    // Kalevipoeg: olbrzym rzuca głazem
+    luck: `<rect width="120" height="120" fill="var(--sp-luck-bg)"/>
+      <path d="M0 104h120v16H0z" fill="var(--art-green)"/>
+      <circle cx="46" cy="30" r="10" fill="#F2D7B0" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M36 22c4-8 16-8 20 0" fill="#D9A21B" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M34 44h24l4 30H30z" fill="#5B7FA8" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M32 74l-4 30M60 74l4 30" stroke="var(--art-ink)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M58 48l18-16" stroke="var(--art-ink)" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="88" cy="24" rx="16" ry="12" fill="var(--art-rock)" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M104 40l8 6M100 46l6 8" stroke="var(--art-ink)" stroke-width="2" opacity=".5"/>`,
+    // Odwilż: pęknięta lodowa droga
+    detour: `<rect width="120" height="120" fill="var(--sp-detour-bg)"/>
+      <rect y="40" width="120" height="80" fill="#CFE3F2"/>
+      <path d="M0 70h120v20H0z" fill="#E9F3FA" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M50 40l10 24-8 12 12 18-6 26" fill="none" stroke="var(--art-ink)" stroke-width="3"/>
+      <path d="M58 66l20 8M54 86 34 92" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M14 76h24l4 6v8H10v-8z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <circle cx="18" cy="90" r="3.5" fill="var(--art-ink)"/><circle cx="34" cy="90" r="3.5" fill="var(--art-ink)"/>
+      <path d="M90 14 108 44H72z" fill="#fff" stroke="var(--art-red)" stroke-width="4" stroke-linejoin="round"/><path d="M90 24v10M90 38v2" stroke="var(--art-ink)" stroke-width="3"/>`,
+    // Prom na wyspy
+    ticket: `<rect width="120" height="120" fill="var(--sp-ticket-bg)"/>
+      <rect y="80" width="120" height="40" fill="var(--art-lake)"/>
+      <path d="M10 70h100l-10 18H20z" fill="#fff" stroke="var(--art-ink)" stroke-width="2.4"/>
+      <path d="M10 80h96" stroke="#0072CE" stroke-width="4"/>
+      <path d="M30 70V54h56v16z" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M36 58h8v6h-8zM50 58h8v6h-8zM64 58h8v6h-8z" fill="var(--art-sky)" stroke="var(--art-ink)" stroke-width="1.2"/>
+      <path d="M78 54V40h8v14" fill="var(--art-ink)"/>
+      <path d="M12 100h22M70 106h26" stroke="#fff" stroke-width="1.6" opacity=".7"/>`,
+    // Sauna: domek z dymem i wiadrem
+    express: `<rect width="120" height="120" fill="var(--sp-express-bg)"/>
+      <path d="M0 96h120v24H0z" fill="var(--art-green)"/>
+      <path d="M24 96V58h62v38z" fill="#9A6A3E" stroke="var(--art-ink)" stroke-width="2.2"/>
+      <path d="M18 60l37-24 37 24z" fill="#6B4A2B" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M24 68h62M24 78h62M24 88h62" stroke="var(--art-ink)" stroke-width="1" opacity=".4"/>
+      <path d="M48 96V74h14v22z" fill="#4A2F1A" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M70 36c-4-6 4-10 0-16M78 34c-4-6 4-10 0-16" fill="none" stroke="var(--art-ink)" stroke-width="2" opacity=".45"/>
+      <path d="M92 100h16l-2 12H94z" fill="var(--art-gold)" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M92 100c0-6 16-6 16 0" fill="none" stroke="var(--art-ink)" stroke-width="1.6"/>`
+  };
+
   // logo na podstawie flagi kraju
   const LOGO = {
     at: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="atc"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#atc)">
@@ -561,11 +636,13 @@
     <circle cx="16" cy="15" r="1.6" fill="#FFDD00"/><circle cx="21" cy="18" r="1.6" fill="#FFDD00"/><circle cx="26" cy="15" r="1.6" fill="#FFDD00"/></g></svg>`,
     de: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="dec"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#dec)">
     <rect width="64" height="22" fill="#1F1F1F"/><rect y="21" width="64" height="22" fill="#DD0000"/><rect y="42" width="64" height="22" fill="#FFCE00"/></g></svg>`,
+    ee: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="eec"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#eec)">
+    <rect width="64" height="22" fill="#0072CE"/><rect y="21" width="64" height="22" fill="#1F1F1F"/><rect y="42" width="64" height="22" fill="#fff"/></g></svg>`,
     any: `<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2B3A55"/>
     <circle cx="32" cy="32" r="18" fill="none" stroke="#fff" stroke-width="3"/><path d="M14 32h36M32 14c-8 10-8 26 0 36M32 14c8 10 8 26 0 36" fill="none" stroke="#fff" stroke-width="2.5"/></svg>`
   };
   const logo = LOGO.at;
 
   window.ICONS = { CAT, UI, logo, LOGO,
-    REGION_ART: { at: REGION_ART, cz: REGION_ART_CZ, it: REGION_ART_IT, nl: REGION_ART_NL, sk: REGION_ART_SK, si: REGION_ART_SI, de: REGION_ART_DE }, SPECIAL_ART: { at: SPECIAL_ART, cz: SPECIAL_ART_CZ, it: SPECIAL_ART_IT, nl: SPECIAL_ART_NL, sk: SPECIAL_ART_SK, si: SPECIAL_ART_SI, de: SPECIAL_ART_DE } };
+    REGION_ART: { at: REGION_ART, cz: REGION_ART_CZ, it: REGION_ART_IT, nl: REGION_ART_NL, sk: REGION_ART_SK, si: REGION_ART_SI, de: REGION_ART_DE, ee: REGION_ART_EE }, SPECIAL_ART: { at: SPECIAL_ART, cz: SPECIAL_ART_CZ, it: SPECIAL_ART_IT, nl: SPECIAL_ART_NL, sk: SPECIAL_ART_SK, si: SPECIAL_ART_SI, de: SPECIAL_ART_DE, ee: SPECIAL_ART_EE } };
 })();

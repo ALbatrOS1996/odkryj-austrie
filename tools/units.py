@@ -108,6 +108,23 @@ KEYWORDS = {
         ('by', ['bawar', 'monachi', 'neuschwanstein', 'ludwik ii', 'marienplatz', 'hofbräu', 'oktoberfest', 'weißwurst', 'norymberg', 'lebkuchen', 'dürer', 'bamberg', 'rauchbier', 'ratyzbon', 'castra regina', 'augsburg', 'augusta vindelic', 'fuggerei', 'würzburg', 'tiepolo', 'röntgen', 'rothenburg', 'chiemsee', 'wieskirche', 'bayreuth', 'wagner', 'zugspitze', 'königssee', 'watzmann', 'berchtesgaden', 'pasaw', 'ingolstadt', 'audi', 'frankoni', 'szlak romantyczny', 'las bawarski', 'lindau', 'dachau', 'bmw', 'adidas', 'herzogenaurach', 'playmobil', 'lech', 'oberstdorf', 'garmisch', 'christkind', 'maibaum', 'reinheitsgebot', 'fürth', 'bayern']),
         ('bw', ['badeni', 'wirtemberg', 'stuttgart', 'heidelberg', 'fryburg', 'freiburg', 'schwarzwald', 'ulm', 'hohenzollern', 'maulbronn', 'mainau', 'reichenau', 'konstancj', 'bodeńsk', 'kukułk', 'spätzle', 'maultaschen', 'szwab', 'hohle fels', 'karlsruhe', 'porsche', ' sap', 'walldorf', 'steiff', 'mannheim', 'benz', 'mercedes', 'einstein', 'neckar', 'feldberg', 'włodkowic', 'husa']),
     ],
+    'ee': [
+        ('har', ['tallin', 'toompea', 'kadriorg', 'kumu', 'pirita', 'lennusadam', 'gruba małgorzata', 'kiek in de kök', 'stary tomasz', 'olafa', 'newskiego', 'polu śpiewu', 'pole śpiewu', 'jägala', 'rummu', 'paldiski', 'kalamaja', 'telliskivi', 'rotermann', 'ülemiste', 'lasnamäe', 'naissaar', 'harju', 'lindanise', 'rewel', 'brązowego żołnierza', 'krzyż wolności', 'laulasmaa', 'jazzkaar', 'õllesummer', 'nukufilm', 'krusenstern', 'cyberobron', 'eu-lisa']),
+        ('ivi', ['narw', 'iwangorod', 'ida-viru', 'kuremäe', 'pühtic', 'valaste', 'ontika', 'sillamäe', 'jõhvi', 'kohtla', 'łupk', 'sinimäed', 'tannenberg', 'eesti energia']),
+        ('jar', ['paide', 'järva', 'albu', 'tammsaare', 'türi', 'białym kamieniem', 'biały kamień']),
+        ('rap', ['rapl', 'varbola', 'mahtra', 'kehtna', 'märjamaa']),
+        ('lvi', ['rakvere', 'lahemaa', 'palmse', 'sagadi', 'käsmu', 'kunda', 'viru raba', 'lääne-viru', 'glint']),
+        ('saa', ['sarem', 'saaremaa', 'kuressaare', 'kaali', 'angla', 'panga', 'muhu', 'vilsandi', 'sõrve', 'salme', 'tõll', 'ozylii', 'bellingshausen', 'koduõlu']),
+        ('hii', ['hiiu', 'hium', 'kõpu', 'kärdla', 'wzgórzu krzyży', 'tahkuna']),
+        ('lae', ['haapsalu', 'lääne', 'matsalu', 'vormsi', 'czajkowski']),
+        ('par', ['pärnu', 'parnaw', 'kihnu', 'soomaa', 'koidul', 'vändr', 'pulli', 'ruhnu']),
+        ('val', ['valga', 'valka', 'otepää', 'tehvandi', 'pühajärv', 'karula', 'tõrva']),
+        ('vor', ['võru', 'võro', 'munamägi', 'piusa', 'rõuge', 'seto', 'leelo', 'sauna dymn', 'kreutzwald', 'haanja']),
+        ('pol', ['põlva', 'taevaskoja', 'ahja', 'värska', 'räpina']),
+        ('jog', ['jõgev', 'mustvee', 'palamuse', 'paunvere', 'luts', 'endla', 'betti alver', 'põltsamaa']),
+        ('vil', ['viljandi', 'mulgi', 'võrtsjärv', 'kannel']),
+        ('tar', ['tartu', 'dorpat', 'emajõgi', 'ahhaa', 'muzeum narodow', 'struve', 'öpik', 'baer', 'banachiewicz', 'baudouin', 'batory', 'kolkja', 'alatskivi', 'liiv', 'tarbatu', 'a. le coq', 'kaplinski', 'gustaw ii adolf', 'jezuick']),
+    ],
 }
 
 

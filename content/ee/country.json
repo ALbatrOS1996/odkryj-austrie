@@ -1,0 +1,131 @@
+{
+  "code": "ee",
+  "name": "Estonia",
+  "nameLocal": "Eesti",
+  "gameTitle": "Odkryj Estonię!",
+  "palette": {
+    "primary": "#0072CE",
+    "secondary": "#FFFFFF",
+    "accent": "#1F1F1F"
+  },
+  "flag": "ee",
+  "regions": [
+    {
+      "id": "tallinn",
+      "name": "Tallinn i Harju",
+      "adminUnits": [
+        "Prowincja Harju"
+      ],
+      "color": "#C8102E",
+      "motifs": [
+        "Stare Miasto",
+        "Toompea",
+        "Kadriorg",
+        "Pole Śpiewu"
+      ],
+      "description": "Średniowieczna stolica z basztami i Starym Tomaszem, pałac Kadriorg, Pole Śpiewu i wybrzeże Zatoki Fińskiej."
+    },
+    {
+      "id": "east",
+      "name": "Środek i wschód",
+      "adminUnits": [
+        "Prowincja Rapla",
+        "Prowincja Järva",
+        "Prowincja Lääne-Viru",
+        "Prowincja Ida-Viru"
+      ],
+      "color": "#3F8F4E",
+      "motifs": [
+        "Narwa",
+        "Lahemaa",
+        "Rakvere",
+        "Paide"
+      ],
+      "description": "Park Lahemaa z dworami, zamek w Rakvere, Paide w sercu kraju i Narwa naprzeciw rosyjskiego Iwangorodu."
+    },
+    {
+      "id": "west",
+      "name": "Zachód i wyspy",
+      "adminUnits": [
+        "Prowincja Saare",
+        "Prowincja Hiiu",
+        "Prowincja Lääne",
+        "Prowincja Pärnu"
+      ],
+      "color": "#2F6DB5",
+      "motifs": [
+        "Kuressaare",
+        "wiatraki Angla",
+        "Haapsalu",
+        "Pärnu"
+      ],
+      "description": "Sarema z zamkiem biskupim i wiatrakami, latarnie Hiiumy, Haapsalu z Białą Damą i letnia stolica Pärnu."
+    },
+    {
+      "id": "south",
+      "name": "Południe",
+      "adminUnits": [
+        "Prowincja Tartu",
+        "Prowincja Jõgeva",
+        "Prowincja Põlva",
+        "Prowincja Võru",
+        "Prowincja Valga",
+        "Prowincja Viljandi"
+      ],
+      "color": "#D9A21B",
+      "motifs": [
+        "Tartu",
+        "Suur Munamägi",
+        "Setomaa",
+        "Otepää"
+      ],
+      "description": "Uniwersyteckie Tartu, wzgórza Otepää i Võru z najwyższym szczytem Bałtów, Setomaa i Jezioro Peipus."
+    }
+  ],
+  "regionCodes": {
+    "t": "tallinn",
+    "e": "east",
+    "w": "west",
+    "s": "south"
+  },
+  "regionShort": {
+    "tallinn": "Tallinn",
+    "east": "Wschód",
+    "west": "Zachód",
+    "south": "Południe"
+  },
+  "specialCards": {
+    "luck": {
+      "name": "Kalevipoeg",
+      "short": "Szczęście",
+      "flavor": "Olbrzym rzuca głazem i robi ci miejsce: zabierz przeciwnikowi jedną jego prowincję. Nie działa na gracza w twierdzy."
+    },
+    "detour": {
+      "name": "Odwilż",
+      "short": "Objazd",
+      "flavor": "Lodowa droga na wyspy pękła! Wycofujesz się i oddajesz przeciwnikowi jedną swoją prowincję."
+    },
+    "ticket": {
+      "name": "Prom",
+      "short": "Bilet",
+      "flavor": "Zachowaj tę kartę. Po złej odpowiedzi w swojej turze możesz jej użyć i mimo to zdobyć kartę jednostki."
+    },
+    "express": {
+      "name": "Sauna",
+      "short": "Ekspres",
+      "flavor": "Po saunie i skoku do jeziora masz siły na więcej! Po tej rundzie od razu rozegrasz dodatkową rundę z następną kartą."
+    }
+  },
+  "regionSplitRationale": "Karty to 15 prowincji (maakond). Grupy oparto na regionach NUTS 3: Tallinn z Harju (Põhja-Eesti), Środek i wschód (Kesk-Eesti z Kirde-Eesti), Zachód z wyspami (Lääne-Eesti) i Południe (Lõuna-Eesti).",
+  "contentVersion": "1.0.0",
+  "factsAsOf": "2026-12-02",
+  "nameGen": "Estonii",
+  "nameLoc": "Estonii",
+  "unitsLabel": "prowincji",
+  "unitsCount": 15,
+  "verbHas": "ma",
+  "gameRules": {
+    "perRegion": 2,
+    "winUnits": 8
+  }
+}
