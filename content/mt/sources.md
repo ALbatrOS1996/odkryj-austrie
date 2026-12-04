@@ -1,0 +1,320 @@
+# Źródła · Malta
+
+Data dostępu: 2026-11-04. Lista wygenerowana przez build.py.
+
+- <https://www.visitmalta.com/> (strona instytucji) · pytania: zab-01, zab-04, zab-09, zab-13, zab-15, zab-17, zab-18, zab-20, zab-22, zab-23, zab-24, zab-25, zab-27, zab-28, zab-30, zab-31, zab-33, zab-35, zab-36, zab-49, zab-52, zab-53, zab-55, zab-56, zab-57, zab-58, zab-59, zab-60, zab-61, zab-62, zab-64, zab-65, zab-68, zab-69, zab-70, geo-05, geo-11, geo-16, geo-18, geo-19, geo-21, geo-23, geo-26, geo-27, geo-29, geo-30, geo-32, geo-33, geo-34, geo-35, geo-36, geo-37, geo-45, geo-46, geo-47, geo-48, geo-49, geo-50, geo-51, geo-52, geo-53, geo-54, geo-60, geo-61, geo-63, geo-64, geo-65, his-06, his-11, his-14, his-20, his-24, his-27, his-29, his-46, his-49, his-53, his-55, his-58, his-61, his-62, kul-01, kul-02, kul-03, kul-04, kul-05, kul-06, kul-09, kul-10, kul-11, kul-12, kul-13, kul-16, kul-17, kul-18, kul-19, kul-20, kul-21, kul-23, kul-25, kul-27, kul-28, kul-29, kul-30, kul-31, kul-33, kul-34, kul-35, kul-36, kul-38, kul-39, kul-40, kul-41, kul-42, kul-43, kul-46, kul-47, kul-49, kul-50, kul-51, kul-52, kul-53, kul-54, kul-56, kul-57, kul-58, kul-59, kul-60, kul-61, kul-62, kul-63, kul-64, kul-66, spo-08, spo-16, spo-24, spo-25, spo-32, spo-35, spo-36, spo-39, spo-43, spo-50, spo-53, spo-54, spo-57, spo-59, spo-60, spo-62, spo-64, spo-65
+- <https://en.wikipedia.org/wiki/Maltese_cross> (wikipedia) · pytania: zab-01
+- <https://www.gov.mt/> (strona instytucji) · pytania: zab-02, zab-03, zab-51, geo-44, geo-58, his-17, his-28, his-30, his-37, his-38, his-39, his-40, his-41, his-42, his-43, his-56, his-59, kul-37, spo-12, spo-13, spo-17, spo-18, spo-19, spo-20, spo-27, spo-30, spo-34
+- <https://en.wikipedia.org/wiki/Flag_of_Malta> (wikipedia) · pytania: zab-02
+- <https://en.wikipedia.org/wiki/George_Cross> (wikipedia) · pytania: zab-03, his-31
+- <https://en.wikipedia.org/wiki/Valletta> (wikipedia) · pytania: zab-04, zab-05, geo-02, his-49, kul-64
+- <https://whc.unesco.org/en/list/131> (instytucja) · pytania: zab-05
+- <https://www.stjohnscocathedral.com/> (strona instytucji) · pytania: zab-06, zab-07, his-18, his-19, kul-24, kul-65
+- <https://en.wikipedia.org/wiki/The_Beheading_of_Saint_John_the_Baptist_(Caravaggio)> (wikipedia) · pytania: zab-06
+- <https://en.wikipedia.org/wiki/St_John's_Co-Cathedral> (wikipedia) · pytania: zab-07
+- <https://www.parlament.mt/> (strona instytucji) · pytania: zab-08, spo-02, spo-03, spo-48
+- <https://en.wikipedia.org/wiki/City_Gate_(Valletta)> (wikipedia) · pytania: zab-08
+- <https://en.wikipedia.org/wiki/Upper_Barrakka_Gardens> (wikipedia) · pytania: zab-09
+- <https://www.teatrumanoel.mt/> (strona instytucji) · pytania: zab-10
+- <https://en.wikipedia.org/wiki/Manoel_Theatre> (wikipedia) · pytania: zab-10
+- <https://heritagemalta.mt/> (strona instytucji) · pytania: zab-11, zab-14, zab-26, zab-34, zab-50, zab-67, his-01, his-03, his-04, his-07, his-10, his-15, his-16, his-21, his-31, his-32, his-33, his-34, his-36, his-57, his-60, kul-48
+- <https://en.wikipedia.org/wiki/Fort_St._Elmo> (wikipedia) · pytania: zab-11
+- <https://whc.unesco.org/en/list/130> (instytucja) · pytania: zab-12
+- <https://en.wikipedia.org/wiki/Ħal_Saflieni_Hypogeum> (wikipedia) · pytania: zab-12
+- <https://en.wikipedia.org/wiki/Three_Cities> (wikipedia) · pytania: zab-13
+- <https://en.wikipedia.org/wiki/Fort_St._Angelo> (wikipedia) · pytania: zab-14
+- <https://en.wikipedia.org/wiki/Fort_Rinella> (wikipedia) · pytania: zab-15
+- <https://whc.unesco.org/en/list/132> (instytucja) · pytania: zab-16, zab-21, zab-32, zab-38, his-02
+- <https://en.wikipedia.org/wiki/Tarxien_Temples> (wikipedia) · pytania: zab-16
+- <https://en.wikipedia.org/wiki/Rotunda_of_Mosta> (wikipedia) · pytania: zab-17, zab-18
+- <https://www.popeyemalta.com/> (strona instytucji) · pytania: zab-19, kul-45
+- <https://en.wikipedia.org/wiki/Popeye_Village> (wikipedia) · pytania: zab-19
+- <https://en.wikipedia.org/wiki/St_Paul's_Island> (wikipedia) · pytania: zab-20
+- <https://en.wikipedia.org/wiki/Ta'_Ħaġrat_Temples> (wikipedia) · pytania: zab-21
+- <https://en.wikipedia.org/wiki/St._Agatha's_Tower> (wikipedia) · pytania: zab-22
+- <https://en.wikipedia.org/wiki/Victoria_Lines> (wikipedia) · pytania: zab-23, geo-48
+- <https://en.wikipedia.org/wiki/Golden_Bay> (wikipedia) · pytania: zab-24
+- <https://en.wikipedia.org/wiki/Mdina> (wikipedia) · pytania: zab-25, his-11
+- <https://en.wikipedia.org/wiki/St._Paul's_Catacombs> (wikipedia) · pytania: zab-26
+- <https://en.wikipedia.org/wiki/Misraħ_Għar_il-Kbir> (wikipedia) · pytania: zab-27
+- <https://en.wikipedia.org/wiki/Dingli_Cliffs> (wikipedia) · pytania: zab-28
+- <https://president.gov.mt/> (strona instytucji) · pytania: zab-29, spo-01, spo-42
+- <https://en.wikipedia.org/wiki/San_Anton_Palace> (wikipedia) · pytania: zab-29
+- <https://en.wikipedia.org/wiki/St._Paul's_Cathedral,_Mdina> (wikipedia) · pytania: zab-30
+- <https://en.wikipedia.org/wiki/Luzzu> (wikipedia) · pytania: zab-31
+- <https://en.wikipedia.org/wiki/Ħaġar_Qim> (wikipedia) · pytania: zab-32
+- <https://en.wikipedia.org/wiki/Blue_Grotto_(Malta)> (wikipedia) · pytania: zab-33
+- <https://en.wikipedia.org/wiki/Għar_Dalam> (wikipedia) · pytania: zab-34, his-01
+- <https://en.wikipedia.org/wiki/Delimara> (wikipedia) · pytania: zab-35, geo-36
+- <https://en.wikipedia.org/wiki/Marsaxlokk> (wikipedia) · pytania: zab-36, geo-32
+- <https://www.visitgozo.com/> (strona instytucji) · pytania: zab-37, zab-39, zab-41, zab-42, zab-43, zab-44, zab-45, zab-46, zab-47, zab-63, zab-66, geo-07, geo-08, geo-10, geo-38, geo-39, geo-41, geo-42, geo-55, geo-56, geo-62, his-63, kul-08, kul-26, kul-32, spo-26, spo-58, spo-63
+- <https://en.wikipedia.org/wiki/Azure_Window> (wikipedia) · pytania: zab-37
+- <https://en.wikipedia.org/wiki/Ġgantija> (wikipedia) · pytania: zab-38
+- <https://en.wikipedia.org/wiki/Cittadella_(Gozo)> (wikipedia) · pytania: zab-39
+- <https://www.tapinu.org/> (strona instytucji) · pytania: zab-40, his-45
+- <https://en.wikipedia.org/wiki/Basilica_of_the_National_Shrine_of_the_Blessed_Virgin_of_Ta'_Pinu> (wikipedia) · pytania: zab-40
+- <https://en.wikipedia.org/wiki/Fungus_Rock> (wikipedia) · pytania: zab-41
+- <https://en.wikipedia.org/wiki/Inland_Sea,_Gozo> (wikipedia) · pytania: zab-42
+- <https://en.wikipedia.org/wiki/Comino> (wikipedia) · pytania: zab-43, geo-10
+- <https://en.wikipedia.org/wiki/Ramla_Bay> (wikipedia) · pytania: zab-44
+- <https://en.wikipedia.org/wiki/Rotunda_of_Xewkija> (wikipedia) · pytania: zab-45
+- <https://en.wikipedia.org/wiki/Marsalforn> (wikipedia) · pytania: zab-46, geo-39
+- <https://en.wikipedia.org/wiki/Fort_Chambray> (wikipedia) · pytania: zab-47, spo-58
+- <https://www.centralbankmalta.org/> (strona instytucji) · pytania: zab-48, his-44, his-52, spo-09
+- <https://en.wikipedia.org/wiki/Maltese_euro_coins> (wikipedia) · pytania: zab-48, spo-09
+- <https://en.wikipedia.org/wiki/Maltese_balcony> (wikipedia) · pytania: zab-49
+- <https://en.wikipedia.org/wiki/Grandmaster's_Palace_(Valletta)> (wikipedia) · pytania: zab-50, his-60
+- <https://en.wikipedia.org/wiki/Auberge_de_Castille> (wikipedia) · pytania: zab-51
+- <https://en.wikipedia.org/wiki/Dgħajsa> (wikipedia) · pytania: zab-52
+- <https://en.wikipedia.org/wiki/Verdala_Palace> (wikipedia) · pytania: zab-53
+- <https://www.palazzoparisio.com/> (strona instytucji) · pytania: zab-54
+- <https://en.wikipedia.org/wiki/Palazzo_Parisio> (wikipedia) · pytania: zab-54
+- <https://en.wikipedia.org/wiki/Mqabba> (wikipedia) · pytania: zab-55, kul-23
+- <https://en.wikipedia.org/wiki/Malta_Freeport> (wikipedia) · pytania: zab-56
+- <https://en.wikipedia.org/wiki/Blue_rock_thrush> (wikipedia) · pytania: zab-57
+- <https://en.wikipedia.org/wiki/Cheirolophus_crassifolius> (wikipedia) · pytania: zab-58
+- <https://en.wikipedia.org/wiki/Tribute_of_the_Maltese_Falcon> (wikipedia) · pytania: zab-59, his-14
+- <https://en.wikipedia.org/wiki/Maltese_dog> (wikipedia) · pytania: zab-60
+- <https://en.wikipedia.org/wiki/Great_Siege_Monument> (wikipedia) · pytania: zab-61
+- <https://en.wikipedia.org/wiki/George_Cross_Island_Association> (wikipedia) · pytania: zab-62
+- <https://en.wikipedia.org/wiki/Ta'_Ċenċ> (wikipedia) · pytania: zab-63
+- <https://en.wikipedia.org/wiki/Il-Fosos> (wikipedia) · pytania: zab-64
+- <https://en.wikipedia.org/wiki/Selmun_Palace> (wikipedia) · pytania: zab-65
+- <https://en.wikipedia.org/wiki/Calypso's_Cave> (wikipedia) · pytania: zab-66
+- <https://en.wikipedia.org/wiki/Tas-Silġ> (wikipedia) · pytania: zab-67
+- <https://en.wikipedia.org/wiki/Fort_Delimara> (wikipedia) · pytania: zab-68
+- <https://en.wikipedia.org/wiki/Fort_St._Lucian> (wikipedia) · pytania: zab-69
+- <https://en.wikipedia.org/wiki/Żejtun> (wikipedia) · pytania: zab-70, geo-35
+- <https://nso.gov.mt/> (strona instytucji) · pytania: geo-01, geo-03, geo-04, geo-24, spo-15, spo-29, spo-52
+- <https://en.wikipedia.org/wiki/Districts_of_Malta> (wikipedia) · pytania: geo-01
+- <https://www.britannica.com/place/Valletta> (encyklopedia) · pytania: geo-02
+- <https://en.wikipedia.org/wiki/Demographics_of_Malta> (wikipedia) · pytania: geo-03, spo-29, spo-52
+- <https://en.wikipedia.org/wiki/Geography_of_Malta> (wikipedia) · pytania: geo-04, geo-05, geo-06, geo-12
+- <https://www.britannica.com/place/Malta> (encyklopedia) · pytania: geo-06, geo-59, his-05, his-08, his-09, his-12, his-23, his-25, his-26
+- <https://en.wikipedia.org/wiki/Gozo> (wikipedia) · pytania: geo-07
+- <https://en.wikipedia.org/wiki/Victoria,_Gozo> (wikipedia) · pytania: geo-08
+- <https://www.gozochannel.com/> (strona instytucji) · pytania: geo-09, geo-25, geo-40
+- <https://en.wikipedia.org/wiki/Gozo_Channel_Line> (wikipedia) · pytania: geo-09, spo-26
+- <https://en.wikipedia.org/wiki/Ta'_Dmejrek> (wikipedia) · pytania: geo-11
+- <https://www.wsc.com.mt/> (strona instytucji) · pytania: geo-12, geo-13
+- <https://en.wikipedia.org/wiki/Desalination_by_country> (wikipedia) · pytania: geo-13
+- <https://www.transport.gov.mt/> (strona instytucji) · pytania: geo-14, geo-15, geo-43, spo-37
+- <https://en.wikipedia.org/wiki/Grand_Harbour> (wikipedia) · pytania: geo-14
+- <https://en.wikipedia.org/wiki/Marsamxett_Harbour> (wikipedia) · pytania: geo-15
+- <https://en.wikipedia.org/wiki/Manoel_Island> (wikipedia) · pytania: geo-16
+- <https://www.maltairport.com/> (strona instytucji) · pytania: geo-17, spo-61
+- <https://en.wikipedia.org/wiki/Malta_International_Airport> (wikipedia) · pytania: geo-17, spo-61
+- <https://en.wikipedia.org/wiki/Sliema> (wikipedia) · pytania: geo-18
+- <https://en.wikipedia.org/wiki/Paceville> (wikipedia) · pytania: geo-19
+- <https://www.um.edu.mt/> (strona instytucji) · pytania: geo-20, spo-33
+- <https://en.wikipedia.org/wiki/University_of_Malta> (wikipedia) · pytania: geo-20, spo-33
+- <https://en.wikipedia.org/wiki/Qormi> (wikipedia) · pytania: geo-21
+- <https://www.mfa.com.mt/> (strona instytucji) · pytania: geo-22, geo-28, kul-55, spo-21, spo-22, spo-44
+- <https://en.wikipedia.org/wiki/St._George's_F.C.> (wikipedia) · pytania: geo-22
+- <https://en.wikipedia.org/wiki/Marsa,_Malta> (wikipedia) · pytania: geo-23, spo-36
+- <https://en.wikipedia.org/wiki/St._Paul's_Bay> (wikipedia) · pytania: geo-24
+- <https://en.wikipedia.org/wiki/Ċirkewwa> (wikipedia) · pytania: geo-25
+- <https://en.wikipedia.org/wiki/Mellieħa> (wikipedia) · pytania: geo-26
+- <https://en.wikipedia.org/wiki/Buġibba> (wikipedia) · pytania: geo-27
+- <https://en.wikipedia.org/wiki/Ta'_Qali_National_Stadium> (wikipedia) · pytania: geo-28
+- <https://en.wikipedia.org/wiki/Rabat,_Malta> (wikipedia) · pytania: geo-29, kul-17, kul-42, spo-65
+- <https://en.wikipedia.org/wiki/Buskett_Gardens> (wikipedia) · pytania: geo-30
+- <https://www.majjistral.org/> (strona instytucji) · pytania: geo-31
+- <https://en.wikipedia.org/wiki/Majjistral_Nature_and_History_Park> (wikipedia) · pytania: geo-31
+- <https://en.wikipedia.org/wiki/Filfla> (wikipedia) · pytania: geo-33
+- <https://en.wikipedia.org/wiki/Marsaskala> (wikipedia) · pytania: geo-34
+- <https://en.wikipedia.org/wiki/Birżebbuġa> (wikipedia) · pytania: geo-37
+- <https://en.wikipedia.org/wiki/Xlendi> (wikipedia) · pytania: geo-38
+- <https://en.wikipedia.org/wiki/Mġarr,_Gozo> (wikipedia) · pytania: geo-40
+- <https://en.wikipedia.org/wiki/Xagħra> (wikipedia) · pytania: geo-41
+- <https://en.wikipedia.org/wiki/Nadur> (wikipedia) · pytania: geo-42, geo-62
+- <https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic> (wikipedia) · pytania: geo-43
+- <https://en.wikipedia.org/wiki/Languages_of_Malta> (wikipedia) · pytania: geo-44, kul-37
+- <https://en.wikipedia.org/wiki/Malta_(island)> (wikipedia) · pytania: geo-45
+- <https://en.wikipedia.org/wiki/Climate_of_Malta> (wikipedia) · pytania: geo-46
+- <https://en.wikipedia.org/wiki/Sirocco> (wikipedia) · pytania: geo-47
+- <https://en.wikipedia.org/wiki/Kalkara> (wikipedia) · pytania: geo-49
+- <https://en.wikipedia.org/wiki/Msida> (wikipedia) · pytania: geo-50
+- <https://en.wikipedia.org/wiki/Floriana> (wikipedia) · pytania: geo-51
+- <https://en.wikipedia.org/wiki/Mosta> (wikipedia) · pytania: geo-52
+- <https://en.wikipedia.org/wiki/Dingli> (wikipedia) · pytania: geo-53
+- <https://en.wikipedia.org/wiki/Żurrieq> (wikipedia) · pytania: geo-54, geo-60
+- <https://en.wikipedia.org/wiki/Għasri> (wikipedia) · pytania: geo-55
+- <https://en.wikipedia.org/wiki/Giordan_Lighthouse> (wikipedia) · pytania: geo-56
+- <https://lc.gov.mt/> (strona instytucji) · pytania: geo-57
+- <https://en.wikipedia.org/wiki/Local_councils_of_Malta> (wikipedia) · pytania: geo-57
+- <https://en.wikipedia.org/wiki/Time_in_Malta> (wikipedia) · pytania: geo-58
+- <https://en.wikipedia.org/wiki/Malta–Italy_relations> (wikipedia) · pytania: geo-59
+- <https://en.wikipedia.org/wiki/Tigné_Point> (wikipedia) · pytania: geo-61
+- <https://en.wikipedia.org/wiki/Għajn_Tuffieħa> (wikipedia) · pytania: geo-63
+- <https://en.wikipedia.org/wiki/Agriculture_in_Malta> (wikipedia) · pytania: geo-64
+- <https://en.wikipedia.org/wiki/Gudja> (wikipedia) · pytania: geo-65
+- <https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta> (wikipedia) · pytania: his-02
+- <https://en.wikipedia.org/wiki/Sleeping_Lady> (wikipedia) · pytania: his-03
+- <https://en.wikipedia.org/wiki/History_of_Malta> (wikipedia) · pytania: his-04, his-10, his-12, his-27
+- <https://en.wikipedia.org/wiki/Melite_(ancient_city)> (wikipedia) · pytania: his-05
+- <https://en.wikipedia.org/wiki/Paul_the_Apostle> (wikipedia) · pytania: his-06
+- <https://en.wikipedia.org/wiki/Domus_Romana> (wikipedia) · pytania: his-07
+- <https://en.wikipedia.org/wiki/Arabs_in_Malta> (wikipedia) · pytania: his-08
+- <https://en.wikipedia.org/wiki/Roger_I_of_Sicily> (wikipedia) · pytania: his-09
+- <https://www.orderofmalta.int/> (strona instytucji) · pytania: his-13, his-65, his-66
+- <https://en.wikipedia.org/wiki/Knights_Hospitaller> (wikipedia) · pytania: his-13
+- <https://en.wikipedia.org/wiki/Great_Siege_of_Malta> (wikipedia) · pytania: his-15, kul-50
+- <https://en.wikipedia.org/wiki/Turgut_Reis> (wikipedia) · pytania: his-16
+- <https://en.wikipedia.org/wiki/Victory_Day_(Malta)> (wikipedia) · pytania: his-17, kul-58
+- <https://en.wikipedia.org/wiki/Caravaggio> (wikipedia) · pytania: his-18
+- <https://en.wikipedia.org/wiki/Mattia_Preti> (wikipedia) · pytania: his-19, kul-24
+- <https://en.wikipedia.org/wiki/1693_Sicily_earthquake> (wikipedia) · pytania: his-20
+- <https://en.wikipedia.org/wiki/Wignacourt_Aqueduct> (wikipedia) · pytania: his-21
+- <https://www.zakonmaltanski.pl/> (strona instytucji) · pytania: his-22, his-51
+- <https://pl.wikipedia.org/wiki/Zakon_Maltański> (wikipedia) · pytania: his-22
+- <https://en.wikipedia.org/wiki/French_occupation_of_Malta> (wikipedia) · pytania: his-23
+- <https://pl.wikipedia.org/wiki/Józef_Sułkowski> (wikipedia) · pytania: his-24
+- <https://en.wikipedia.org/wiki/Siege_of_Malta_(1798–1800)> (wikipedia) · pytania: his-25
+- <https://en.wikipedia.org/wiki/Crown_Colony_of_Malta> (wikipedia) · pytania: his-26
+- <https://en.wikipedia.org/wiki/L-Innu_Malti> (wikipedia) · pytania: his-28
+- <https://en.wikipedia.org/wiki/Mikiel_Anton_Vassalli> (wikipedia) · pytania: his-29
+- <https://en.wikipedia.org/wiki/Sette_Giugno> (wikipedia) · pytania: his-30
+- <https://en.wikipedia.org/wiki/Siege_of_Malta_(World_War_II)> (wikipedia) · pytania: his-32, his-57
+- <https://en.wikipedia.org/wiki/Operation_Pedestal> (wikipedia) · pytania: his-33
+- <https://en.wikipedia.org/wiki/ORP_Sokół_(1940)> (wikipedia) · pytania: his-34
+- <https://www.muzeummw.pl/> (strona instytucji) · pytania: his-35, his-54
+- <https://en.wikipedia.org/wiki/ORP_Kujawiak_(L72)> (wikipedia) · pytania: his-35
+- <https://en.wikipedia.org/wiki/Gloster_Gladiator> (wikipedia) · pytania: his-36
+- <https://en.wikipedia.org/wiki/Independence_Day_(Malta)> (wikipedia) · pytania: his-37, spo-18
+- <https://en.wikipedia.org/wiki/Republic_Day_(Malta)> (wikipedia) · pytania: his-38, spo-19
+- <https://en.wikipedia.org/wiki/Freedom_Day_(Malta)> (wikipedia) · pytania: his-39
+- <https://en.wikipedia.org/wiki/Dom_Mintoff> (wikipedia) · pytania: his-40
+- <https://en.wikipedia.org/wiki/Giorgio_Borg_Olivier> (wikipedia) · pytania: his-41
+- <https://en.wikipedia.org/wiki/Malta_Summit> (wikipedia) · pytania: his-42
+- <https://en.wikipedia.org/wiki/Malta_in_the_European_Union> (wikipedia) · pytania: his-43
+- <https://en.wikipedia.org/wiki/Maltese_lira> (wikipedia) · pytania: his-44, his-52
+- <https://en.wikipedia.org/wiki/Pope_John_Paul_II> (wikipedia) · pytania: his-45
+- <https://en.wikipedia.org/wiki/George_Preca> (wikipedia) · pytania: his-46
+- <https://www.europarl.europa.eu/> (strona instytucji) · pytania: his-47, his-48, spo-49
+- <https://en.wikipedia.org/wiki/Daphne_Caruana_Galizia> (wikipedia) · pytania: his-47
+- <https://en.wikipedia.org/wiki/Roberta_Metsola> (wikipedia) · pytania: his-48, spo-49
+- <https://www.poznan.pl/> (strona instytucji) · pytania: his-50
+- <https://pl.wikipedia.org/wiki/Jezioro_Maltańskie> (wikipedia) · pytania: his-50
+- <https://pl.wikipedia.org/wiki/Zagość> (wikipedia) · pytania: his-51
+- <https://en.wikipedia.org/wiki/Freedom_Monument> (wikipedia) · pytania: his-53
+- <https://en.wikipedia.org/wiki/ORP_Dzik_(P52)> (wikipedia) · pytania: his-54
+- <https://en.wikipedia.org/wiki/Language_Question_(Malta)> (wikipedia) · pytania: his-55
+- <https://en.wikipedia.org/wiki/Maltese_language> (wikipedia) · pytania: his-56, kul-14, kul-16, kul-39, kul-40, kul-60, spo-32, spo-50, spo-60
+- <https://en.wikipedia.org/wiki/Lascaris_War_Rooms> (wikipedia) · pytania: his-58
+- <https://en.wikipedia.org/wiki/1956_Maltese_United_Kingdom_integration_referendum> (wikipedia) · pytania: his-59
+- <https://en.wikipedia.org/wiki/Republic_Square,_Valletta> (wikipedia) · pytania: his-61
+- <https://en.wikipedia.org/wiki/National_Library_of_Malta> (wikipedia) · pytania: his-62
+- <https://en.wikipedia.org/wiki/Invasion_of_Gozo_(1551)> (wikipedia) · pytania: his-63
+- <https://www.britannica.com/event/Battle-of-Lepanto> (encyklopedia) · pytania: his-64
+- <https://en.wikipedia.org/wiki/Battle_of_Lepanto> (wikipedia) · pytania: his-64
+- <https://en.wikipedia.org/wiki/Sovereign_Military_Order_of_Malta> (wikipedia) · pytania: his-65, his-66
+- <https://en.wikipedia.org/wiki/Pastizzi> (wikipedia) · pytania: kul-01
+- <https://en.wikipedia.org/wiki/Stuffat_tal-Fenek> (wikipedia) · pytania: kul-02
+- <https://en.wikipedia.org/wiki/Ftira> (wikipedia) · pytania: kul-03
+- <https://en.wikipedia.org/wiki/Maltese_cuisine> (wikipedia) · pytania: kul-04, kul-12, kul-59, spo-53
+- <https://en.wikipedia.org/wiki/Mahi-mahi> (wikipedia) · pytania: kul-05
+- <https://en.wikipedia.org/wiki/Kinnie> (wikipedia) · pytania: kul-06
+- <https://www.farsons.com/> (strona instytucji) · pytania: kul-07
+- <https://en.wikipedia.org/wiki/Simonds_Farsons_Cisk> (wikipedia) · pytania: kul-07
+- <https://en.wikipedia.org/wiki/Ġbejna> (wikipedia) · pytania: kul-08, spo-63
+- <https://en.wikipedia.org/wiki/Bigilla> (wikipedia) · pytania: kul-09
+- <https://en.wikipedia.org/wiki/Imqaret> (wikipedia) · pytania: kul-10
+- <https://en.wikipedia.org/wiki/Timpana> (wikipedia) · pytania: kul-11
+- <https://en.wikipedia.org/wiki/Figolla> (wikipedia) · pytania: kul-13
+- <https://www.britannica.com/topic/Maltese-language> (encyklopedia) · pytania: kul-14, kul-15
+- <https://en.wikipedia.org/wiki/Maltese_alphabet> (wikipedia) · pytania: kul-15
+- <https://en.wikipedia.org/wiki/Għana_(folk_music)> (wikipedia) · pytania: kul-18
+- <https://en.wikipedia.org/wiki/Maltese_Carnival> (wikipedia) · pytania: kul-19
+- <https://en.wikipedia.org/wiki/Notte_Bianca> (wikipedia) · pytania: kul-20
+- <https://en.wikipedia.org/wiki/Joseph_Calleja> (wikipedia) · pytania: kul-21
+- <https://www.maltafilmcommission.com/> (strona instytucji) · pytania: kul-22, kul-44
+- <https://en.wikipedia.org/wiki/Gladiator_(2000_film)> (wikipedia) · pytania: kul-22
+- <https://en.wikipedia.org/wiki/Dun_Karm_Psaila> (wikipedia) · pytania: kul-25
+- <https://en.wikipedia.org/wiki/Calypso_(mythology)> (wikipedia) · pytania: kul-26
+- <https://en.wikipedia.org/wiki/Chiara_(singer)> (wikipedia) · pytania: kul-27
+- <https://en.wikipedia.org/wiki/Destiny_Chukunyere> (wikipedia) · pytania: kul-28
+- <https://en.wikipedia.org/wiki/Religion_in_Malta> (wikipedia) · pytania: kul-29, kul-66, spo-12
+- <https://en.wikipedia.org/wiki/Karozzin> (wikipedia) · pytania: kul-30
+- <https://en.wikipedia.org/wiki/Cannoli> (wikipedia) · pytania: kul-31
+- <https://en.wikipedia.org/wiki/Maltese_lace> (wikipedia) · pytania: kul-32
+- <https://en.wikipedia.org/wiki/Mdina_Glass> (wikipedia) · pytania: kul-33
+- <https://en.wikipedia.org/wiki/Filigree> (wikipedia) · pytania: kul-34
+- <https://en.wikipedia.org/wiki/Għonnella> (wikipedia) · pytania: kul-35
+- <https://en.wikipedia.org/wiki/Malta_Jazz_Festival> (wikipedia) · pytania: kul-36
+- <https://en.wikipedia.org/wiki/Malta> (wikipedia) · pytania: kul-38
+- <https://en.wikipedia.org/wiki/Christmas_in_Malta> (wikipedia) · pytania: kul-41, kul-52
+- <https://en.wikipedia.org/wiki/Republic_Street> (wikipedia) · pytania: kul-43
+- <https://en.wikipedia.org/wiki/Malta_Film_Studios> (wikipedia) · pytania: kul-44
+- <https://en.wikipedia.org/wiki/Popeye_(film)> (wikipedia) · pytania: kul-45
+- <https://en.wikipedia.org/wiki/Antonio_Sciortino> (wikipedia) · pytania: kul-46
+- <https://en.wikipedia.org/wiki/Melchiorre_Cafà> (wikipedia) · pytania: kul-47
+- <https://en.wikipedia.org/wiki/Heritage_Malta> (wikipedia) · pytania: kul-48
+- <https://en.wikipedia.org/wiki/Joe_Grech> (wikipedia) · pytania: kul-49
+- <https://en.wikipedia.org/wiki/Pharaoh_Hound> (wikipedia) · pytania: kul-51
+- <https://en.wikipedia.org/wiki/Maltese_folklore> (wikipedia) · pytania: kul-53
+- <https://en.wikipedia.org/wiki/Opuntia_ficus-indica> (wikipedia) · pytania: kul-54
+- <https://en.wikipedia.org/wiki/Michael_Mifsud> (wikipedia) · pytania: kul-55
+- <https://en.wikipedia.org/wiki/Sport_in_Malta> (wikipedia) · pytania: kul-56, spo-44
+- <https://en.wikipedia.org/wiki/Holy_Week> (wikipedia) · pytania: kul-57
+- <https://en.wikipedia.org/wiki/Ira_Losco> (wikipedia) · pytania: kul-61
+- <https://en.wikipedia.org/wiki/Buses_in_Malta> (wikipedia) · pytania: kul-62
+- <https://en.wikipedia.org/wiki/Malta_Post> (wikipedia) · pytania: kul-63
+- <https://en.wikipedia.org/wiki/Girolamo_Cassar> (wikipedia) · pytania: kul-65
+- <https://en.wikipedia.org/wiki/Myriam_Spiteri_Debono> (wikipedia) · pytania: spo-01
+- <https://en.wikipedia.org/wiki/Parliament_of_Malta> (wikipedia) · pytania: spo-02, spo-48
+- <https://en.wikipedia.org/wiki/Politics_of_Malta> (wikipedia) · pytania: spo-03
+- <https://electoral.gov.mt/> (strona instytucji) · pytania: spo-04, spo-05
+- <https://en.wikipedia.org/wiki/Single_transferable_vote> (wikipedia) · pytania: spo-04
+- <https://en.wikipedia.org/wiki/Voting_age> (wikipedia) · pytania: spo-05
+- <https://www.mca.org.mt/> (strona instytucji) · pytania: spo-06
+- <https://en.wikipedia.org/wiki/Telephone_numbers_in_Malta> (wikipedia) · pytania: spo-06
+- <https://www.nic.org.mt/> (strona instytucji) · pytania: spo-07
+- <https://en.wikipedia.org/wiki/.mt> (wikipedia) · pytania: spo-07
+- <https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets> (wikipedia) · pytania: spo-08
+- <https://www.publictransport.com.mt/> (strona instytucji) · pytania: spo-10, spo-38
+- <https://en.wikipedia.org/wiki/Malta_Public_Transport> (wikipedia) · pytania: spo-10, spo-38
+- <https://www.kmmaltairlines.com/> (strona instytucji) · pytania: spo-11
+- <https://en.wikipedia.org/wiki/KM_Malta_Airlines> (wikipedia) · pytania: spo-11
+- <https://en.wikipedia.org/wiki/Divorce_in_Malta> (wikipedia) · pytania: spo-13
+- <https://www.mga.org.mt/> (strona instytucji) · pytania: spo-14
+- <https://en.wikipedia.org/wiki/Malta_Gaming_Authority> (wikipedia) · pytania: spo-14
+- <https://en.wikipedia.org/wiki/Tourism_in_Malta> (wikipedia) · pytania: spo-15
+- <https://en.wikipedia.org/wiki/Education_in_Malta> (wikipedia) · pytania: spo-16, spo-35, spo-40, spo-41
+- <https://en.wikipedia.org/wiki/Public_holidays_in_Malta> (wikipedia) · pytania: spo-17, spo-20
+- <https://en.wikipedia.org/wiki/Valletta_F.C.> (wikipedia) · pytania: spo-21
+- <https://en.wikipedia.org/wiki/Spain_12–1_Malta> (wikipedia) · pytania: spo-22
+- <https://www.nocmalta.org/> (strona instytucji) · pytania: spo-23, spo-45
+- <https://en.wikipedia.org/wiki/Malta_at_the_Olympics> (wikipedia) · pytania: spo-23
+- <https://en.wikipedia.org/wiki/Tony_Drago> (wikipedia) · pytania: spo-24
+- <https://en.wikipedia.org/wiki/Boċċi> (wikipedia) · pytania: spo-25
+- <https://en.wikipedia.org/wiki/112_(emergency_telephone_number)> (wikipedia) · pytania: spo-27
+- <https://cfr.gov.mt/> (strona instytucji) · pytania: spo-28
+- <https://en.wikipedia.org/wiki/European_Union_value_added_tax> (wikipedia) · pytania: spo-28
+- <https://en.wikipedia.org/wiki/Maltese_Australians> (wikipedia) · pytania: spo-30
+- <https://curia.europa.eu/> (strona instytucji) · pytania: spo-31
+- <https://en.wikipedia.org/wiki/Maltese_nationality_law> (wikipedia) · pytania: spo-31
+- <https://en.wikipedia.org/wiki/Mater_Dei_Hospital> (wikipedia) · pytania: spo-34
+- <https://en.wikipedia.org/wiki/Transport_in_Malta> (wikipedia) · pytania: spo-37
+- <https://en.wikipedia.org/wiki/Maltese_wine> (wikipedia) · pytania: spo-39
+- <https://education.gov.mt/> (strona instytucji) · pytania: spo-40, spo-41
+- <https://en.wikipedia.org/wiki/National_Order_of_Merit_(Malta)> (wikipedia) · pytania: spo-42
+- <https://en.wikipedia.org/wiki/Ġostra> (wikipedia) · pytania: spo-43
+- <https://en.wikipedia.org/wiki/2023_Games_of_the_Small_States_of_Europe> (wikipedia) · pytania: spo-45
+- <https://www.birdlifemalta.org/> (strona instytucji) · pytania: spo-46
+- <https://en.wikipedia.org/wiki/BirdLife_Malta> (wikipedia) · pytania: spo-46
+- <https://www.maltapost.com/> (strona instytucji) · pytania: spo-47
+- <https://en.wikipedia.org/wiki/MaltaPost> (wikipedia) · pytania: spo-47
+- <https://euaa.europa.eu/> (strona instytucji) · pytania: spo-51
+- <https://en.wikipedia.org/wiki/European_Union_Agency_for_Asylum> (wikipedia) · pytania: spo-51
+- <https://en.wikipedia.org/wiki/Red_telephone_box> (wikipedia) · pytania: spo-54
+- <https://tvmnews.mt/> (strona instytucji) · pytania: spo-55
+- <https://en.wikipedia.org/wiki/Public_Broadcasting_Services> (wikipedia) · pytania: spo-55
+- <https://timesofmalta.com/> (strona instytucji) · pytania: spo-56
+- <https://en.wikipedia.org/wiki/Times_of_Malta> (wikipedia) · pytania: spo-56
+- <https://en.wikipedia.org/wiki/Sinking_ships_for_wreck_diving_sites> (wikipedia) · pytania: spo-57
+- <https://en.wikipedia.org/wiki/HMS_Maori_(F24)> (wikipedia) · pytania: spo-59
+- <https://en.wikipedia.org/wiki/Granita> (wikipedia) · pytania: spo-62
+- <https://en.wikipedia.org/wiki/The_Scout_Association_of_Malta> (wikipedia) · pytania: spo-64
+- <https://identita.gov.mt/> (strona instytucji) · pytania: spo-66
+- <https://en.wikipedia.org/wiki/Maltese_identity_card> (wikipedia) · pytania: spo-66

@@ -1,6 +1,6 @@
-// Service worker – wersja 8443d10d51
-const CACHE = 'odkryj-8443d10d51';
-const CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "data/at.js?v=8443d10d51", "data/cz.js?v=8443d10d51", "data/it.js?v=8443d10d51", "data/nl.js?v=8443d10d51", "data/sk.js?v=8443d10d51", "data/si.js?v=8443d10d51", "data/de.js?v=8443d10d51", "data/ee.js?v=8443d10d51"];
+// Service worker – wersja 673abb0bb4
+const CACHE = 'odkryj-673abb0bb4';
+const CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "data/at.js?v=673abb0bb4", "data/cz.js?v=673abb0bb4", "data/it.js?v=673abb0bb4", "data/nl.js?v=673abb0bb4", "data/sk.js?v=673abb0bb4", "data/si.js?v=673abb0bb4", "data/de.js?v=673abb0bb4", "data/ee.js?v=673abb0bb4", "data/mt.js?v=673abb0bb4"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {

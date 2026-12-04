@@ -1,0 +1,123 @@
+{
+ "ZAB": {
+  "n": 70,
+  "diff": {
+   "1": 19,
+   "2": 32,
+   "3": 19
+  },
+  "region": {
+   "None": 8,
+   "harbour": 20,
+   "northwest": 17,
+   "southeast": 12,
+   "gozo": 13
+  },
+  "correctPos": {
+   "0": 15,
+   "1": 15,
+   "2": 14,
+   "3": 26
+  }
+ },
+ "GEO": {
+  "n": 65,
+  "diff": {
+   "1": 25,
+   "2": 25,
+   "3": 15
+  },
+  "region": {
+   "None": 16,
+   "harbour": 16,
+   "gozo": 12,
+   "northwest": 12,
+   "southeast": 9
+  },
+  "correctPos": {
+   "0": 18,
+   "1": 19,
+   "2": 11,
+   "3": 17
+  }
+ },
+ "HIS": {
+  "n": 66,
+  "diff": {
+   "1": 15,
+   "2": 28,
+   "3": 23
+  },
+  "region": {
+   "southeast": 2,
+   "gozo": 2,
+   "harbour": 15,
+   "None": 45,
+   "northwest": 2
+  },
+  "correctPos": {
+   "0": 21,
+   "1": 16,
+   "2": 18,
+   "3": 11
+  }
+ },
+ "KUL": {
+  "n": 66,
+  "diff": {
+   "1": 15,
+   "2": 33,
+   "3": 18
+  },
+  "region": {
+   "None": 62,
+   "gozo": 1,
+   "harbour": 3
+  },
+  "correctPos": {
+   "0": 21,
+   "1": 15,
+   "2": 21,
+   "3": 9
+  }
+ },
+ "SPO": {
+  "n": 66,
+  "diff": {
+   "1": 15,
+   "2": 32,
+   "3": 19
+  },
+  "region": {
+   "None": 62,
+   "harbour": 2,
+   "gozo": 2
+  },
+  "correctPos": {
+   "0": 15,
+   "1": 15,
+   "2": 18,
+   "3": 18
+  }
+ },
+ "ZAB+GEO": {
+  "harbour": 26.7,
+  "northwest": 21.5,
+  "southeast": 15.6,
+  "gozo": 18.5
+ },
+ "HIS epoki": {
+  "historia:starożytność": 7,
+  "historia:średniowiecze": 7,
+  "historia:nowożytność": 14,
+  "historia:xix": 8,
+  "historia:xx": 13,
+  "historia:po1945": 17
+ },
+ "HIS polska-powiazanie": 10,
+ "trudność ogółem %": {
+  "1": 26.7,
+  "2": 45.0,
+  "3": 28.2
+ }
+}

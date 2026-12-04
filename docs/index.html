@@ -312,8 +312,8 @@ input[type=text]:focus, textarea:focus { outline: 2px solid var(--red); border-c
 <div id="toasts" aria-live="polite"></div>
 <noscript>Ta gra wymaga włączonej obsługi JavaScriptu.</noscript>
 <script>
-window.OA_VERSION = "8443d10d51";
-window.OA_REGISTRY = [{"code": "at", "name": "Austria", "gameTitle": "Odkryj Austrię!", "count": 351, "regions": ["Wschód", "Północ", "Południe", "Zachód"], "units": "9 krajów związkowych"}, {"code": "cz", "name": "Czechy", "gameTitle": "Odkryj Czechy!", "count": 332, "regions": ["Praga", "Zachód", "Północ", "Morawy"], "units": "14 krajów"}, {"code": "it", "name": "Włochy", "gameTitle": "Odkryj Włochy!", "count": 332, "regions": ["Płn. Zachód", "Płn. Wschód", "Centrum", "Południe"], "units": "20 regionów"}, {"code": "nl", "name": "Niderlandy", "gameTitle": "Odkryj Niderlandy!", "count": 336, "regions": ["Północ", "Wschód", "Zachód", "Południe"], "units": "12 prowincji"}, {"code": "sk", "name": "Słowacja", "gameTitle": "Odkryj Słowację!", "count": 329, "regions": ["Bratysława", "Zachód", "Środek", "Wschód"], "units": "8 krajów"}, {"code": "si", "name": "Słowenia", "gameTitle": "Odkryj Słowenię!", "count": 340, "regions": ["Primorska", "Środek", "Dolenjska", "Wschód"], "units": "12 regionów"}, {"code": "de", "name": "Niemcy", "gameTitle": "Odkryj Niemcy!", "count": 354, "regions": ["Północ", "Wschód", "Zachód", "Południe"], "units": "16 krajów związkowych"}, {"code": "ee", "name": "Estonia", "gameTitle": "Odkryj Estonię!", "count": 328, "regions": ["Tallinn", "Wschód", "Zachód", "Południe"], "units": "15 prowincji"}];
+window.OA_VERSION = "673abb0bb4";
+window.OA_REGISTRY = [{"code": "at", "name": "Austria", "gameTitle": "Odkryj Austrię!", "count": 351, "regions": ["Wschód", "Północ", "Południe", "Zachód"], "units": "9 krajów związkowych"}, {"code": "cz", "name": "Czechy", "gameTitle": "Odkryj Czechy!", "count": 332, "regions": ["Praga", "Zachód", "Północ", "Morawy"], "units": "14 krajów"}, {"code": "it", "name": "Włochy", "gameTitle": "Odkryj Włochy!", "count": 332, "regions": ["Płn. Zachód", "Płn. Wschód", "Centrum", "Południe"], "units": "20 regionów"}, {"code": "nl", "name": "Niderlandy", "gameTitle": "Odkryj Niderlandy!", "count": 336, "regions": ["Północ", "Wschód", "Zachód", "Południe"], "units": "12 prowincji"}, {"code": "sk", "name": "Słowacja", "gameTitle": "Odkryj Słowację!", "count": 329, "regions": ["Bratysława", "Zachód", "Środek", "Wschód"], "units": "8 krajów"}, {"code": "si", "name": "Słowenia", "gameTitle": "Odkryj Słowenię!", "count": 340, "regions": ["Primorska", "Środek", "Dolenjska", "Wschód"], "units": "12 regionów"}, {"code": "de", "name": "Niemcy", "gameTitle": "Odkryj Niemcy!", "count": 354, "regions": ["Północ", "Wschód", "Zachód", "Południe"], "units": "16 krajów związkowych"}, {"code": "ee", "name": "Estonia", "gameTitle": "Odkryj Estonię!", "count": 328, "regions": ["Tallinn", "Wschód", "Zachód", "Południe"], "units": "15 prowincji"}, {"code": "mt", "name": "Malta", "gameTitle": "Odkryj Maltę!", "count": 333, "regions": ["Porty", "Północ", "Południe", "Gozo"], "units": "6 dystryktów"}];
 </script>
 <script>
 /* Ikony i ilustracje SVG (własne, płaska grafika z konturem). */
@@ -932,6 +932,71 @@ window.OA_REGISTRY = [{"code": "at", "name": "Austria", "gameTitle": "Odkryj Aus
       <path d="M92 100h16l-2 12H94z" fill="var(--art-gold)" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M92 100c0-6 16-6 16 0" fill="none" stroke="var(--art-ink)" stroke-width="1.6"/>`
   };
 
+  const REGION_ART_MT = {
+    // Porty: kopuła i mury Valletty nad Wielkim Portem
+    harbour: `${sky('var(--art-sky)')}<path d="M0 72V54h120v18z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <path d="M0 54l10-6h100l10 6" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M44 48V34h28v14z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <path d="M44 34c0-12 28-12 28 0z" fill="#B8C4CC" stroke="var(--art-ink)" stroke-width="1.8"/><path d="M58 22v-6" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M80 48V24h8v24zM28 48V30h8v18z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M78 24l6-8 6 8zM26 30l6-8 6 8z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M12 62h6M30 62h6M90 62h6M104 62h6" stroke="var(--art-ink)" stroke-width="2"/>
+      <rect y="72" width="120" height="18" fill="var(--art-lake)"/><path d="M8 80h20M70 84h28" stroke="#fff" stroke-width="1.4" opacity=".7"/>`,
+    // Północ i zachód: Mdina na wzgórzu
+    northwest: `${sky('var(--art-sky)')}<circle cx="98" cy="18" r="8" fill="var(--art-sun)"/>
+      <path d="M0 90V66c20-14 40-22 62-22s40 10 58 22v24z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M26 58V40h66v18z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <path d="M26 40h66M30 36h6v4M44 36h6v4M58 36h6v4M72 36h6v4M86 36h6v4" stroke="var(--art-ink)" stroke-width="1.6" fill="none"/>
+      <path d="M50 40V22h16v18z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M50 22c0-8 16-8 16 0" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M54 58V48h8v10z" fill="var(--art-ink)"/>
+      <path d="M8 80l10-4 10 4M86 82l10-4 10 4" stroke="var(--art-green)" stroke-width="2" fill="none"/>`,
+    // Południowy wschód: łódź luzzu z okiem
+    southeast: `${sky('var(--art-sky)')}<path d="M0 56c20-6 40-6 60-2s40 2 60-4v8H0z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <rect y="58" width="120" height="32" fill="var(--art-lake)"/>
+      <path d="M14 60h86l12-14-4 26H22z" fill="#2F6DB5" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M18 66h86" stroke="var(--art-gold)" stroke-width="4"/><path d="M18 72h84" stroke="var(--art-red)" stroke-width="3"/>
+      <ellipse cx="96" cy="58" rx="5" ry="3" fill="#fff" stroke="var(--art-ink)" stroke-width="1.2"/><circle cx="96" cy="58" r="1.6" fill="var(--art-ink)"/>
+      <path d="M108 46v-8" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M8 84h20M60 86h26" stroke="#fff" stroke-width="1.4" opacity=".7"/>`,
+    // Gozo: megality Ġgantiji
+    gozo: `${sky('var(--art-sky)')}<path d="M0 90V66c30-8 60-10 120-4v28z" fill="var(--art-green)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M20 66V36h14v30zM86 66V36h14v30z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M16 36h22v-6H16zM82 36h22v-6H82z" fill="#D9C08A" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M44 66V42h12v24zM64 66V42h12v24z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M40 42h40v-6H40z" fill="#D9C08A" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M24 46h6M90 50h6M48 52h4M68 56h4" stroke="var(--art-ink)" stroke-width="1.4" opacity=".6"/>`
+  };
+  const SPECIAL_ART_MT = {
+    // Rycerz: tarcza z krzyżem maltańskim i miecz
+    luck: `<rect width="120" height="120" fill="var(--sp-luck-bg)"/>
+      <path d="M86 16 50 100" stroke="var(--art-rock)" stroke-width="5" stroke-linecap="round"/><path d="M72 40l20 8" stroke="var(--art-gold)" stroke-width="4"/>
+      <path d="M22 26h56v34c0 22-16 34-28 40-12-6-28-18-28-40z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="2.4"/>
+      <path d="M50 38l6 14 14-6-8 12 8 12-14-6-6 14-6-14-14 6 8-12-8-12 14 6z" fill="#fff" stroke="var(--art-ink)" stroke-width="1.2"/>`,
+    // Sirocco: wiatr i piasek z Afryki
+    detour: `<rect width="120" height="120" fill="var(--sp-detour-bg)"/>
+      <rect y="70" width="120" height="50" fill="var(--art-lake)"/>
+      <path d="M0 80c10-6 20 6 30 0s20 6 30 0 20 6 30 0 20 6 30 0" fill="none" stroke="#fff" stroke-width="3"/>
+      <path d="M30 70h60l-8 10H38z" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/><path d="M44 70V60h28v10" fill="#fff" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M4 24h50c10 0 10-12 0-12M8 40h70c12 0 12 14 0 14M2 56h30" fill="none" stroke="#D9A156" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="96" cy="22" r="2" fill="#D9A156"/><circle cx="104" cy="34" r="2" fill="#D9A156"/><circle cx="90" cy="44" r="2" fill="#D9A156"/>`,
+    // Luzzu
+    ticket: `<rect width="120" height="120" fill="var(--sp-ticket-bg)"/>
+      <rect y="80" width="120" height="40" fill="var(--art-lake)"/>
+      <path d="M10 80h88l16-20-4 34H22z" fill="#2F6DB5" stroke="var(--art-ink)" stroke-width="2.2"/>
+      <path d="M14 86h92" stroke="var(--art-gold)" stroke-width="4"/><path d="M16 92h88" stroke="var(--art-red)" stroke-width="3"/>
+      <ellipse cx="100" cy="76" rx="6" ry="4" fill="#fff" stroke="var(--art-ink)" stroke-width="1.4"/><circle cx="100" cy="76" r="2" fill="var(--art-ink)"/>
+      <path d="M112 60V44" stroke="var(--art-ink)" stroke-width="2.4"/>
+      <path d="M12 106h22M70 110h26" stroke="#fff" stroke-width="1.6" opacity=".7"/>`,
+    // Pastizzi
+    express: `<rect width="120" height="120" fill="var(--sp-express-bg)"/>
+      <ellipse cx="60" cy="96" rx="46" ry="9" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M22 86c4-22 26-34 38-34s34 12 38 34z" fill="#E7B76A" stroke="var(--art-ink)" stroke-width="2.2"/>
+      <path d="M34 82c4-14 16-22 26-22M44 84c4-10 10-16 16-16M86 82c-4-14-16-22-26-22" fill="none" stroke="#B9822F" stroke-width="2"/>
+      <path d="M58 86c0-6 4-10 4-10" stroke="#fff" stroke-width="3"/>
+      <path d="M48 40c-4-6 4-10 0-16M62 38c-4-6 4-10 0-16M76 40c-4-6 4-10 0-16" fill="none" stroke="var(--art-ink)" stroke-width="2" opacity=".4"/>`
+  };
+
   // logo na podstawie flagi kraju
   const LOGO = {
     at: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="atc"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#atc)">
@@ -956,13 +1021,16 @@ window.OA_REGISTRY = [{"code": "at", "name": "Austria", "gameTitle": "Odkryj Aus
     <rect width="64" height="22" fill="#1F1F1F"/><rect y="21" width="64" height="22" fill="#DD0000"/><rect y="42" width="64" height="22" fill="#FFCE00"/></g></svg>`,
     ee: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="eec"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#eec)">
     <rect width="64" height="22" fill="#0072CE"/><rect y="21" width="64" height="22" fill="#1F1F1F"/><rect y="42" width="64" height="22" fill="#fff"/></g></svg>`,
+    mt: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="mtc"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#mtc)">
+    <rect width="32" height="64" fill="#fff"/><rect x="32" width="32" height="64" fill="#CF142B"/>
+    <path d="M7 6h14v4h-5v4h5v4h-5v5h-4v-5H7v-4h5v-4H7z" fill="#C0C0C0" stroke="#CF142B" stroke-width="1.2"/></g></svg>`,
     any: `<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2B3A55"/>
     <circle cx="32" cy="32" r="18" fill="none" stroke="#fff" stroke-width="3"/><path d="M14 32h36M32 14c-8 10-8 26 0 36M32 14c8 10 8 26 0 36" fill="none" stroke="#fff" stroke-width="2.5"/></svg>`
   };
   const logo = LOGO.at;
 
   window.ICONS = { CAT, UI, logo, LOGO,
-    REGION_ART: { at: REGION_ART, cz: REGION_ART_CZ, it: REGION_ART_IT, nl: REGION_ART_NL, sk: REGION_ART_SK, si: REGION_ART_SI, de: REGION_ART_DE, ee: REGION_ART_EE }, SPECIAL_ART: { at: SPECIAL_ART, cz: SPECIAL_ART_CZ, it: SPECIAL_ART_IT, nl: SPECIAL_ART_NL, sk: SPECIAL_ART_SK, si: SPECIAL_ART_SI, de: SPECIAL_ART_DE, ee: SPECIAL_ART_EE } };
+    REGION_ART: { at: REGION_ART, cz: REGION_ART_CZ, it: REGION_ART_IT, nl: REGION_ART_NL, sk: REGION_ART_SK, si: REGION_ART_SI, de: REGION_ART_DE, ee: REGION_ART_EE, mt: REGION_ART_MT }, SPECIAL_ART: { at: SPECIAL_ART, cz: SPECIAL_ART_CZ, it: SPECIAL_ART_IT, nl: SPECIAL_ART_NL, sk: SPECIAL_ART_SK, si: SPECIAL_ART_SI, de: SPECIAL_ART_DE, ee: SPECIAL_ART_EE, mt: SPECIAL_ART_MT } };
 })();
 
 </script>

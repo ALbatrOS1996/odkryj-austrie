@@ -57,6 +57,16 @@ elif CC == 'sk':
     LAT0 = 48.7
     CREDIT = 'Granice krajów: ÚGKK SR, Geoportál ZBGIS, oprac. drakh/slovakia-gps-data, uproszczone.'
     ident = lambda f, rings: IDS[f['properties']['IDN4']]
+elif CC == 'mt':
+    SRC, ENC = 'mt_dystrykty.json', 'utf-8'
+    NAMES = {'shb': 'Dystrykt Portu Południowego', 'nhb': 'Dystrykt Portu Północnego', 'sea': 'Dystrykt Południowo-Wschodni',
+             'wes': 'Dystrykt Zachodni', 'nor': 'Dystrykt Północny', 'goz': 'Gozo i Comino'}
+    # grupy: Valletta i porty, Północ i zachód, Południowy wschód, Gozo
+    REGION = {'shb': 'harbour', 'nhb': 'harbour', 'nor': 'northwest', 'wes': 'northwest', 'sea': 'southeast', 'goz': 'gozo'}
+    ORDER = ['goz', 'nor', 'wes', 'nhb', 'shb', 'sea']
+    LAT0 = 35.95
+    CREDIT = 'Granice dystryktów: rady lokalne z geoBoundaries (d-maps.com, domena publiczna), połączone i uproszczone.'
+    ident = lambda f, rings: f['properties']['district']
 elif CC == 'ee':
     SRC, ENC = 'ee_maakonnad.json', 'utf-8'
     IDS = {'EE-37': 'har', 'EE-70': 'rap', 'EE-51': 'jar', 'EE-59': 'lvi', 'EE-44': 'ivi', 'EE-39': 'hii', 'EE-74': 'saa', 'EE-57': 'lae',
@@ -155,7 +165,7 @@ for f in d['features']:
             pr = [proj(p) for p in ring]
             out = [pr[0]]
             for q in pr[1:]:
-                if math.hypot(q[0] - out[-1][0], q[1] - out[-1][1]) >= {'at': 1.2, 'cz': 3.0, 'nl': 2.0, 'sk': 2.5, 'si': 2.0, 'de': 3.0, 'ee': 2.0}.get(CC, 3.0):
+                if math.hypot(q[0] - out[-1][0], q[1] - out[-1][1]) >= {'at': 1.2, 'cz': 3.0, 'nl': 2.0, 'sk': 2.5, 'si': 2.0, 'de': 3.0, 'ee': 2.0, 'mt': 0.8}.get(CC, 3.0):
                     out.append(q)
             if len(out) < 4:
                 continue

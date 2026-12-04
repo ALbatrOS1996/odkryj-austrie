@@ -1,6 +1,6 @@
 # Raport balansu (symulacja Monte Carlo)
 
-Wygenerowano: 2026-12-02 · 3000 partii na wariant · silnik `src/engine.js`.
+Wygenerowano: 2026-12-04 · 3000 partii na wariant · silnik `src/engine.js`.
 
 Zasady terytorialne: każda karta to jednostka administracyjna kraju. Wygrana karta zdobywa wolną jednostkę, umacnia własną albo osłabia lub odbiera jednostkę przeciwnika. Bot używa Zmiany trasy przy w pełni umocnionej jednostce i Biletu przy pierwszej okazji. „Tura” = tura jednego gracza.
 
@@ -108,6 +108,19 @@ Zasady terytorialne: każda karta to jednostka administracyjna kraju. Wygrana ka
 | nie | 80/50 | 16.7 | 16 | 23 | 92.9% | 48.3% | 0.0% |
 | nie | 70/40 | 17.9 | 17 | 25 | 94.3% | 47.8% | 0.0% |
 
+## Malta: 6 jednostek, 3 karty na jednostkę, wygrana: 6 z 6
+
+| Karty specjalne | Skuteczność A/B | Średnia tur | Mediana | 90. percentyl | Wygrane A | Wygrane rozpoczynającego | Remisy |
+|---|---|---|---|---|---|---|---|
+| tak | 50/50 | 15.4 | 16 | 18 | 50.3% | 49.4% | 0.8% |
+| tak | 60/60 | 15.0 | 16 | 17 | 50.0% | 48.5% | 1.4% |
+| tak | 80/50 | 14.1 | 16 | 17 | 75.8% | 48.5% | 1.1% |
+| tak | 70/40 | 14.4 | 16 | 17 | 76.2% | 48.2% | 1.0% |
+| nie | 50/50 | 24.1 | 24 | 28 | 46.5% | 48.7% | 5.9% |
+| nie | 60/60 | 21.7 | 22 | 25 | 47.0% | 48.4% | 6.4% |
+| nie | 80/50 | 19.1 | 20 | 23 | 92.6% | 47.9% | 1.5% |
+| nie | 70/40 | 20.5 | 22 | 25 | 93.7% | 48.3% | 1.7% |
+
 ## Cele z rozdz. 8 (z kartami specjalnymi)
 
 | Kraj | Mediana (60/60), cel 16-26 | 80% vs 50%, cel 70-85% | Przewaga rozpoczynającego (60/60), cel < 55% |
@@ -120,6 +133,7 @@ Zasady terytorialne: każda karta to jednostka administracyjna kraju. Wygrana ka
 | Słowenia | 17 ✔ | 85.5% ✘ | 51.8% ✔ |
 | Niemcy | 19 ✔ | 87.8% ✘ | 51.1% ✔ |
 | Estonia | 16 ✔ | 86.1% ✘ | 51.1% ✔ |
+| Malta | 16 ✔ | 75.8% ✔ | 48.5% ✔ |
 
 ## Wnioski
 

@@ -1,6 +1,6 @@
 # Odkryj! (Austria, Czechy, Włochy…)
 
-Prywatna gra quizowa (PWA) dla dwóch osób na dwóch telefonach: pojedynek wiedzy o wybranym kraju. Na starcie wybiera się kraj (na razie **Austria** – 351 pytań, **Czechy** – 332 pytania, **Włochy** – 332 pytania, **Niderlandy** – 336 pytań, **Słowacja** – 329 pytań, **Słowenia** – 340 pytań, **Niemcy** – 354 pytania i **Estonia** – 328 pytań). Gracze odpowiadają równocześnie i zdobywają jednostki administracyjne kraju (9 krajów związkowych Austrii, 14 krajów Czech, 20 regionów Włoch, 12 prowincji Niderlandów, 8 krajów Słowacji, 12 regionów Słowenii, 16 krajów związkowych Niemiec, 15 prowincji Estonii), aż ktoś zdobędzie ich wymaganą liczbę (albo całą mapę).
+Prywatna gra quizowa (PWA) dla dwóch osób na dwóch telefonach: pojedynek wiedzy o wybranym kraju. Na starcie wybiera się kraj (na razie **Austria** – 351 pytań, **Czechy** – 332 pytania, **Włochy** – 332 pytania, **Niderlandy** – 336 pytań, **Słowacja** – 329 pytań, **Słowenia** – 340 pytań, **Niemcy** – 354 pytania , **Estonia** – 328 pytań i **Malta** – 333 pytania). Gracze odpowiadają równocześnie i zdobywają jednostki administracyjne kraju (9 krajów związkowych Austrii, 14 krajów Czech, 20 regionów Włoch, 12 prowincji Niderlandów, 8 krajów Słowacji, 12 regionów Słowenii, 16 krajów związkowych Niemiec, 15 prowincji Estonii, 6 dystryktów Malty), aż ktoś zdobędzie ich wymaganą liczbę (albo całą mapę).
 
 **Gra:** https://albatros1996.github.io/odkryj-austrie/
 

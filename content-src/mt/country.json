@@ -1,0 +1,122 @@
+{
+  "code": "mt",
+  "name": "Malta",
+  "nameLocal": "Malta",
+  "gameTitle": "Odkryj Maltę!",
+  "palette": {
+    "primary": "#CF142B",
+    "secondary": "#FFFFFF",
+    "accent": "#C0A062"
+  },
+  "flag": "mt",
+  "regions": [
+    {
+      "id": "harbour",
+      "name": "Valletta i porty",
+      "adminUnits": [
+        "Dystrykt Portu Południowego",
+        "Dystrykt Portu Północnego"
+      ],
+      "color": "#C8102E",
+      "motifs": [
+        "Valletta",
+        "Wielki Port",
+        "Trzy Miasta",
+        "Sliema"
+      ],
+      "description": "Barokowa stolica rycerzy nad Wielkim Portem, Trzy Miasta z fortem św. Anioła, Hypogeum oraz Sliema i St Julian's."
+    },
+    {
+      "id": "northwest",
+      "name": "Północ i zachód",
+      "adminUnits": [
+        "Dystrykt Północny",
+        "Dystrykt Zachodni"
+      ],
+      "color": "#3F8F4E",
+      "motifs": [
+        "Mdina",
+        "Rotunda w Moście",
+        "klify Dingli",
+        "Mellieħa"
+      ],
+      "description": "Ciche miasto Mdina, Rabat z katakumbami, Rotunda w Moście, klify Dingli i plaże Mellieħy."
+    },
+    {
+      "id": "southeast",
+      "name": "Południowy wschód",
+      "adminUnits": [
+        "Dystrykt Południowo-Wschodni"
+      ],
+      "color": "#2F6DB5",
+      "motifs": [
+        "Marsaxlokk",
+        "Ħaġar Qim",
+        "Błękitna Grota",
+        "luzzu"
+      ],
+      "description": "Wioska rybacka Marsaxlokk z łodziami luzzu, świątynie Ħaġar Qim i Mnajdra oraz Błękitna Grota."
+    },
+    {
+      "id": "gozo",
+      "name": "Gozo i Comino",
+      "adminUnits": [
+        "Gozo i Comino"
+      ],
+      "color": "#D9A21B",
+      "motifs": [
+        "Cittadella",
+        "Ġgantija",
+        "Dwejra",
+        "Błękitna Laguna"
+      ],
+      "description": "Zielona wyspa z cytadelą w Victorii, świątyniami Ġgantija, zatoką Dwejra i Błękitną Laguną na Comino."
+    }
+  ],
+  "regionCodes": {
+    "h": "harbour",
+    "n": "northwest",
+    "s": "southeast",
+    "g": "gozo"
+  },
+  "regionShort": {
+    "harbour": "Porty",
+    "northwest": "Północ",
+    "southeast": "Południe",
+    "gozo": "Gozo"
+  },
+  "specialCards": {
+    "luck": {
+      "name": "Rycerz",
+      "short": "Szczęście",
+      "flavor": "Rycerz zakonu rusza do ataku: zabierz przeciwnikowi jeden jego dystrykt. Nie działa na gracza w twierdzy."
+    },
+    "detour": {
+      "name": "Sirocco",
+      "short": "Objazd",
+      "flavor": "Sztorm z Afryki odwołał promy! Wycofujesz się i oddajesz przeciwnikowi jeden swój dystrykt."
+    },
+    "ticket": {
+      "name": "Luzzu",
+      "short": "Bilet",
+      "flavor": "Zachowaj tę kartę. Po złej odpowiedzi w swojej turze możesz jej użyć i mimo to zdobyć kartę jednostki."
+    },
+    "express": {
+      "name": "Pastizzi",
+      "short": "Ekspres",
+      "flavor": "Ciepłe pastizzi dodają sił! Po tej rundzie od razu rozegrasz dodatkową rundę z następną kartą."
+    }
+  },
+  "regionSplitRationale": "Malta ma 68 rad lokalnych i 5 regionów bez większych kompetencji. Karty to 6 dystryktów statystycznych urzędu NSO, które łączą rady lokalne. Grupy: Valletta z portami, Północ i zachód, Południowy wschód oraz Gozo z Comino.",
+  "contentVersion": "1.0.0",
+  "factsAsOf": "2026-12-04",
+  "nameGen": "Malty",
+  "nameLoc": "Malcie",
+  "unitsLabel": "dystryktów",
+  "unitsCount": 6,
+  "verbHas": "ma",
+  "gameRules": {
+    "perRegion": 3,
+    "winUnits": 6
+  }
+}

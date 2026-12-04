@@ -125,6 +125,14 @@ KEYWORDS = {
         ('vil', ['viljandi', 'mulgi', 'võrtsjärv', 'kannel']),
         ('tar', ['tartu', 'dorpat', 'emajõgi', 'ahhaa', 'muzeum narodow', 'struve', 'öpik', 'baer', 'banachiewicz', 'baudouin', 'batory', 'kolkja', 'alatskivi', 'liiv', 'tarbatu', 'a. le coq', 'kaplinski', 'gustaw ii adolf', 'jezuick']),
     ],
+    'mt': [
+        ('nhb', ['sliem', 'tigné', "st julian", 'paceville', 'gżir', 'msid', 'tal-qroqq', 'mater dei', 'birkirkar', 'qormi', 'ħamrun', 'pembrok', 'pietà', "ta' xbiex", 'san ġwann', 'santa venera', 'swieqi', 'marsamxett', 'wyspa manoel', 'ġostra']),
+        ('shb', ['vallett', 'birgu', 'vittoriosa', 'senglea', 'bormla', 'cospicua', 'trzy miasta', 'trzema miastami', 'florian', 'kalkar', 'rinella', 'ricasoli', 'paola', 'hypogeum', 'tarxien', 'marsie', 'luq', 'żabbar', 'xgħajra', 'fgura', 'wielki port', 'wielkim porcie', 'wielkiego portu', 'barrakka', 'teatr manoel', 'elma', 'anioła', 'caravaggio', 'preti', 'cassar', 'auberge', 'wielkich mistrzów', 'lascaris', 'dgħajsa', 'gallarija']),
+        ('nor', ['moście', 'mosta', 'rotund', 'mellieħ', 'popeye', "st paul's bay", 'buġibba', 'qawra', 'wyspach św. pawła', 'golden bay', 'għajn tuffieħa', 'mġarr', "ta' ħaġrat", 'skorba', 'naxxar', 'parisio', 'għargħur', 'ċirkewwa', 'linie wiktorii', 'linii wiktorii', 'wielki uskok', 'selmun', 'majjistral', 'għadira', 'czerwona wieża']),
+        ('wes', ['mdin', 'rabat', 'katakumby', 'domus romana', 'dingli', "ta' dmejrek", 'buskett', 'verdala', 'clapham', 'koleiny', 'attard', 'san anton', "ta' qali", 'siġġiewi', 'żebbuġ', 'vassalli', 'mtarf', 'lija', 'balzan', 'mnarja', 'akwedukt']),
+        ('sea', ['marsaxlokk', 'luzzu', 'birżebbu', 'għar dalam', 'freeport', 'pretty bay', 'żurrieq', 'błękitnej groty', 'błękitna grota', 'qrendi', 'ħaġar qim', 'mnajdra', 'filfl', 'marsaskal', 'żejtun', 'delimara', "st peter's pool", 'mqabb', 'gudja', 'kirkop', 'għaxaq']),
+        ('goz', ['gozo', 'għawdex', 'comino', 'victoria', 'cittadell', 'ġgantij', 'xagħr', 'nadur', 'xewkij', 'dwejr', 'lazurowe okno', 'grzybow', 'morze wewnętrzne', 'ramla', 'kalipso', "ta' pinu", 'marsalforn', 'xlendi', 'xwejni', 'chambray', 'ġbejn', "ta' ċenċ", 'għasri', 'ġordan', 'karwela', 'błękitnej laguny', 'błękitna laguna']),
+    ],
 }
 
 
