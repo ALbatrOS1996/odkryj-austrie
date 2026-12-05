@@ -679,6 +679,115 @@
       <path d="M48 40c-4-6 4-10 0-16M62 38c-4-6 4-10 0-16M76 40c-4-6 4-10 0-16" fill="none" stroke="var(--art-ink)" stroke-width="2" opacity=".4"/>`
   };
 
+  const REGION_ART_LI = {
+    // Oberland: zamek Vaduz na stoku nad doliną Renu
+    oberland: `${sky('var(--art-sky)')}<path d="M0 60 30 18l20 22 22-30 48 50v20H0z" fill="var(--art-rock)" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <path d="M60 14l12-6 10 8" fill="#fff" stroke="var(--art-ink)" stroke-width="1.1"/>
+      <path d="M0 90V62c20-8 40-12 60-10s40 8 60 6v32z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M38 56V38h30v18z" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M48 38V26h10v12z" fill="#fff" stroke="var(--art-ink)" stroke-width="1.8"/><path d="M46 26l7-6 7 6z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M42 46h4M52 46h4M60 46h4" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M70 66v-6M76 66v-6M82 66v-6M88 66v-6" stroke="var(--art-green)" stroke-width="3"/>
+      <path d="M0 80c30 4 60 4 120-2v12H0z" fill="var(--art-lake)" opacity=".85"/>`,
+    // Unterland: wzgórze z ruiną zamku i kościołem nad polami
+    unterland: `${sky('var(--art-sky)')}<circle cx="98" cy="18" r="8" fill="var(--art-sun)"/>
+      <path d="M0 90V58c20-18 44-28 66-28s38 12 54 24v36z" fill="var(--art-green)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M34 46V30h8v-4h6v4h8v16z" fill="var(--art-stone)" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <path d="M38 36h4M48 36h4" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M78 52V40h12v12z" fill="#fff" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M82 40V24l2-6 2 6v16" fill="#fff" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M0 74h120M0 82h120" stroke="var(--art-green2)" stroke-width="3"/>
+      <path d="M20 66l2-4 2 4M100 70l2-4 2 4" stroke="#5B7FA8" stroke-width="2" fill="none"/>`
+  };
+  const SPECIAL_ART_LI = {
+    // Książę: korona
+    luck: `<rect width="120" height="120" fill="var(--sp-luck-bg)"/>
+      <path d="M24 86 18 40l22 18 20-30 20 30 22-18-6 46z" fill="var(--art-gold)" stroke="var(--art-ink)" stroke-width="2.4"/>
+      <path d="M24 86h72v10H24z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="2"/>
+      <circle cx="60" cy="26" r="5" fill="var(--art-gold)" stroke="var(--art-ink)" stroke-width="1.6"/><circle cx="18" cy="38" r="4" fill="var(--art-gold)" stroke="var(--art-ink)" stroke-width="1.4"/><circle cx="102" cy="38" r="4" fill="var(--art-gold)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <circle cx="44" cy="74" r="4" fill="#2F6DB5"/><circle cx="60" cy="72" r="4" fill="var(--art-red)"/><circle cx="76" cy="74" r="4" fill="#3F8F4E"/>`,
+    // Powódź na Renie
+    detour: `<rect width="120" height="120" fill="var(--sp-detour-bg)"/>
+      <path d="M0 64h120v56H0z" fill="var(--art-lake)"/>
+      <path d="M0 60c10-6 20 6 30 0s20 6 30 0 20 6 30 0 20 6 30 0" fill="none" stroke="#fff" stroke-width="2.5"/>
+      <path d="M0 80 36 66h10l-6 54H0zM120 80 84 66H74l6 54h40z" fill="var(--art-green)" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M46 66c4 16 2 34-4 54h36c-6-20-8-38-4-54z" fill="var(--art-lake)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M10 30 26 10l16 20zM78 30l16-20 16 20z" fill="var(--art-rock)" stroke="var(--art-ink)" stroke-width="1.6"/>`,
+    // Znaczek pocztowy
+    ticket: `<rect width="120" height="120" fill="var(--sp-ticket-bg)"/>
+      <rect x="24" y="16" width="72" height="88" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M24 16h72v88H24z" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="3 5"/>
+      <rect x="32" y="24" width="56" height="56" fill="var(--art-sky)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M32 70 50 46l10 10 12-16 16 30z" fill="var(--art-rock)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M48 52V44h12v8z" fill="#fff" stroke="var(--art-ink)" stroke-width="1.2"/>
+      <path d="M36 90h48M36 96h30" stroke="var(--art-ink)" stroke-width="2.4"/>`,
+    // Käsknöpfle
+    express: `<rect width="120" height="120" fill="var(--sp-express-bg)"/>
+      <ellipse cx="60" cy="80" rx="46" ry="14" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/>
+      <ellipse cx="60" cy="74" rx="34" ry="12" fill="#F2D06B" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M36 72c4-4 8 2 12-2s8 2 12-2 8 2 12-2 8 2 10 0" fill="none" stroke="#C9952A" stroke-width="2"/>
+      <path d="M44 66h10M64 64h12M52 78h14" stroke="#8B5A2B" stroke-width="3" stroke-linecap="round"/>
+      <path d="M50 46c-4-6 4-10 0-16M64 44c-4-6 4-10 0-16" fill="none" stroke="var(--art-ink)" stroke-width="2" opacity=".4"/>`
+  };
+  const REGION_ART_LT = {
+    // Wilno: Wieża Giedymina na wzgórzu
+    vilnius: `${sky('var(--art-sky)')}<path d="M0 90V62c16-20 34-30 54-30s36 12 66 30v28z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M44 40V18h20v22z" fill="#B5472E" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M42 18h24v-6H42z" fill="#B5472E" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M44 12h4v-4h4v4h4v-4h4v4h4" fill="none" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M54 8V0" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M54 0h10v3h-10z" fill="var(--art-gold)"/><path d="M54 3h10v3h-10z" fill="#3F8F4E"/><path d="M54 6h10v3h-10z" fill="var(--art-red)"/>
+      <path d="M50 26h4M56 26h4" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M10 78V64h14v14zM90 80V62h16v18z" fill="#fff" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M8 64l9-8 9 8zM88 62l10-10 10 10z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.4"/>`,
+    // Kowno i Auksztota: jezioro z drewnianą chatą
+    center: `${sky('var(--art-sky)')}<path d="M0 58c20-10 40-14 60-12s40 8 60 4v10H0z" fill="var(--art-green)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M8 58 16 38l8 20zM22 58l8-24 8 24zM96 58l8-22 8 22z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <path d="M48 58V44h26v14z" fill="#9A6A3E" stroke="var(--art-ink)" stroke-width="1.8"/><path d="M44 44l17-12 17 12z" fill="#6B4A2B" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M58 58v-8h6v8" fill="var(--art-ink)"/>
+      <rect y="60" width="120" height="30" fill="var(--art-lake)"/><path d="M10 72h22M70 80h26" stroke="#fff" stroke-width="1.4" opacity=".7"/>`,
+    // Zachód: wydmy Mierzei i latarnia
+    west: `${sky('var(--art-sky)')}<path d="M0 70c14-26 30-38 50-38s32 16 44 26 18 10 26 10v22H0z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M20 54c6-2 10 0 14 2M58 44c6-2 10 0 14 2" stroke="var(--art-green)" stroke-width="2" fill="none"/>
+      <path d="M96 64l3-28h8l3 28z" fill="#fff" stroke="var(--art-ink)" stroke-width="1.8"/><path d="M97 50h12M98 40h10" stroke="var(--art-red)" stroke-width="4"/>
+      <path d="M95 36h16l-8-8z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.4"/>
+      <rect y="74" width="120" height="16" fill="var(--art-lake)"/><path d="M10 82h22M60 84h26" stroke="#fff" stroke-width="1.4" opacity=".7"/>`,
+    // Południe: sosnowy las Dzukii z grzybami
+    south: `${sky('var(--art-sky)')}<path d="M0 90V70c40-6 80-6 120 0v20z" fill="var(--art-green)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M22 72V36M50 72V30M82 72V34M104 72V40" stroke="#9A6A3E" stroke-width="4"/>
+      <path d="M8 44l14-22 14 22zM36 38l14-24 14 24zM68 42l14-22 14 22zM92 48l12-20 12 20z" fill="var(--art-green2)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M60 82c0-6 12-6 12 0z" fill="#8B4A2B" stroke="var(--art-ink)" stroke-width="1.4"/><path d="M64 82v6h4v-6" fill="#F2E3C6" stroke="var(--art-ink)" stroke-width="1.2"/>
+      <path d="M30 84c0-5 10-5 10 0z" fill="#8B4A2B" stroke="var(--art-ink)" stroke-width="1.2"/><path d="M33 84v5h4v-5" fill="#F2E3C6" stroke="var(--art-ink)" stroke-width="1.1"/>`
+  };
+  const SPECIAL_ART_LT = {
+    // Witold: rycerz Pogoni na koniu
+    luck: `<rect width="120" height="120" fill="var(--sp-luck-bg)"/>
+      <path d="M24 92c4-20 18-30 38-30h24l10-12 8 4-6 14v20" fill="#fff" stroke="var(--art-ink)" stroke-width="2.4"/>
+      <path d="M30 92v14M48 92v14M80 92v14M94 90v16" stroke="var(--art-ink)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M56 62V40h14v22z" fill="#9CA3AF" stroke="var(--art-ink)" stroke-width="2"/><circle cx="63" cy="34" r="7" fill="#9CA3AF" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M70 44 96 18" stroke="var(--art-ink)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M44 48h12v16H44z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.6"/><path d="M50 50v12M46 54h8M46 58h8" stroke="var(--art-gold)" stroke-width="2"/>`,
+    // Sztorm na Bałtyku
+    detour: `<rect width="120" height="120" fill="var(--sp-detour-bg)"/>
+      <rect y="72" width="120" height="48" fill="var(--art-lake)"/>
+      <path d="M0 80c10-10 20 10 30 0s20 10 30 0 20 10 30 0 20 10 30 0" fill="none" stroke="#fff" stroke-width="3"/>
+      <path d="M0 72c20-20 40-30 60-30v30z" fill="#E8D5A6" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M70 16c10-6 26-4 30 6 10 0 14 12 4 14H64c-8 0-8-14 6-20z" fill="var(--art-rock)" stroke="var(--art-ink)" stroke-width="2"/>
+      <path d="M78 40l-6 14h8l-6 14" fill="none" stroke="var(--art-gold)" stroke-width="3"/>
+      <path d="M90 42l-3 10M100 42l-3 10M68 42l-3 10" stroke="#fff" stroke-width="2"/>`,
+    // Palma wileńska
+    ticket: `<rect width="120" height="120" fill="var(--sp-ticket-bg)"/>
+      <path d="M60 108V60" stroke="#9A6A3E" stroke-width="4"/>
+      <path d="M60 64c-14-6-18-22-14-40 10 6 16 20 14 40z" fill="var(--art-red)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M60 64c14-6 18-22 14-40-10 6-16 20-14 40z" fill="var(--art-gold)" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M60 60c-4-14 0-36 0-48 4 12 6 34 0 48z" fill="#3F8F4E" stroke="var(--art-ink)" stroke-width="1.6"/>
+      <path d="M50 40h20M48 50h24M52 30h16" stroke="#fff" stroke-width="2" opacity=".7"/>`,
+    // Cepeliny
+    express: `<rect width="120" height="120" fill="var(--sp-express-bg)"/>
+      <ellipse cx="60" cy="86" rx="46" ry="12" fill="#fff" stroke="var(--art-ink)" stroke-width="2"/>
+      <ellipse cx="44" cy="74" rx="18" ry="10" fill="#E8DCC0" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <ellipse cx="76" cy="74" rx="18" ry="10" fill="#E8DCC0" stroke="var(--art-ink)" stroke-width="1.8"/>
+      <path d="M38 70h4M72 70h6M48 76h4M80 76h4" stroke="#B5472E" stroke-width="3" stroke-linecap="round"/>
+      <path d="M56 64c4 2 8 2 12 0" stroke="#fff" stroke-width="3"/>
+      <path d="M48 46c-4-6 4-10 0-16M62 44c-4-6 4-10 0-16M76 46c-4-6 4-10 0-16" fill="none" stroke="var(--art-ink)" stroke-width="2" opacity=".4"/>`
+  };
+
   // logo na podstawie flagi kraju
   const LOGO = {
     at: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="atc"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#atc)">
@@ -706,11 +815,16 @@
     mt: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="mtc"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#mtc)">
     <rect width="32" height="64" fill="#fff"/><rect x="32" width="32" height="64" fill="#CF142B"/>
     <path d="M7 6h14v4h-5v4h5v4h-5v5h-4v-5H7v-4h5v-4H7z" fill="#C0C0C0" stroke="#CF142B" stroke-width="1.2"/></g></svg>`,
+    li: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="lic"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#lic)">
+    <rect width="64" height="32" fill="#002B7F"/><rect y="32" width="64" height="32" fill="#CE1126"/>
+    <path d="M10 24 8 12l6 5 4-8 4 8 6-5-2 12z" fill="#FFD83D" stroke="#000" stroke-width="1"/></g></svg>`,
+    lt: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="ltc"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#ltc)">
+    <rect width="64" height="22" fill="#FDB913"/><rect y="21" width="64" height="22" fill="#006A44"/><rect y="42" width="64" height="22" fill="#C1272D"/></g></svg>`,
     any: `<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2B3A55"/>
     <circle cx="32" cy="32" r="18" fill="none" stroke="#fff" stroke-width="3"/><path d="M14 32h36M32 14c-8 10-8 26 0 36M32 14c8 10 8 26 0 36" fill="none" stroke="#fff" stroke-width="2.5"/></svg>`
   };
   const logo = LOGO.at;
 
   window.ICONS = { CAT, UI, logo, LOGO,
-    REGION_ART: { at: REGION_ART, cz: REGION_ART_CZ, it: REGION_ART_IT, nl: REGION_ART_NL, sk: REGION_ART_SK, si: REGION_ART_SI, de: REGION_ART_DE, ee: REGION_ART_EE, mt: REGION_ART_MT }, SPECIAL_ART: { at: SPECIAL_ART, cz: SPECIAL_ART_CZ, it: SPECIAL_ART_IT, nl: SPECIAL_ART_NL, sk: SPECIAL_ART_SK, si: SPECIAL_ART_SI, de: SPECIAL_ART_DE, ee: SPECIAL_ART_EE, mt: SPECIAL_ART_MT } };
+    REGION_ART: { at: REGION_ART, cz: REGION_ART_CZ, it: REGION_ART_IT, nl: REGION_ART_NL, sk: REGION_ART_SK, si: REGION_ART_SI, de: REGION_ART_DE, ee: REGION_ART_EE, mt: REGION_ART_MT, li: REGION_ART_LI, lt: REGION_ART_LT }, SPECIAL_ART: { at: SPECIAL_ART, cz: SPECIAL_ART_CZ, it: SPECIAL_ART_IT, nl: SPECIAL_ART_NL, sk: SPECIAL_ART_SK, si: SPECIAL_ART_SI, de: SPECIAL_ART_DE, ee: SPECIAL_ART_EE, mt: SPECIAL_ART_MT, li: SPECIAL_ART_LI, lt: SPECIAL_ART_LT } };
 })();

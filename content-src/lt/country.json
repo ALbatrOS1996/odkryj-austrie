@@ -1,0 +1,126 @@
+{
+  "code": "lt",
+  "name": "Litwa",
+  "nameLocal": "Lietuva",
+  "gameTitle": "Odkryj Litwę!",
+  "palette": {
+    "primary": "#006A44",
+    "secondary": "#FDB913",
+    "accent": "#C1272D"
+  },
+  "flag": "lt",
+  "regions": [
+    {
+      "id": "vilnius",
+      "name": "Wilno i okolice",
+      "adminUnits": [
+        "Okręg wileński"
+      ],
+      "color": "#C8102E",
+      "motifs": [
+        "Ostra Brama",
+        "Wieża Giedymina",
+        "zamek w Trokach",
+        "Kiernów"
+      ],
+      "description": "Stolica z barokowym Starym Miastem i Ostrą Bramą, Troki z zamkiem na wyspie i grody Kiernowa."
+    },
+    {
+      "id": "center",
+      "name": "Kowno i Auksztota",
+      "adminUnits": [
+        "Okręg kowieński",
+        "Okręg poniewieski",
+        "Okręg uciański"
+      ],
+      "color": "#3F8F4E",
+      "motifs": [
+        "Kowno",
+        "Pożajście",
+        "jeziora Auksztoty",
+        "Birże"
+      ],
+      "description": "Międzywojenne Kowno, klasztor w Pożajściu, Kiejdany, Birże i kraina jezior wokół Ignaliny."
+    },
+    {
+      "id": "west",
+      "name": "Żmudź i wybrzeże",
+      "adminUnits": [
+        "Okręg kłajpedzki",
+        "Okręg telszański",
+        "Okręg szawelski",
+        "Okręg tauroski"
+      ],
+      "color": "#2F6DB5",
+      "motifs": [
+        "Mierzeja Kurońska",
+        "Kłajpeda",
+        "Góra Krzyży",
+        "Połąga"
+      ],
+      "description": "Wydmy Mierzei Kurońskiej, port w Kłajpedzie, Połąga z bursztynem, Żmudź z jeziorami i Góra Krzyży."
+    },
+    {
+      "id": "south",
+      "name": "Dzukija i Suwalszczyzna",
+      "adminUnits": [
+        "Okręg olicki",
+        "Okręg mariampolski"
+      ],
+      "color": "#D9A21B",
+      "motifs": [
+        "Druskienniki",
+        "lasy Dzukii",
+        "Niemen",
+        "Mariampol"
+      ],
+      "description": "Lasy i grzyby Dzukii, uzdrowisko Druskienniki nad Niemnem i Suwalszczyzna przy granicy z Polską."
+    }
+  ],
+  "regionCodes": {
+    "v": "vilnius",
+    "c": "center",
+    "w": "west",
+    "s": "south"
+  },
+  "regionShort": {
+    "vilnius": "Wilno",
+    "center": "Środek",
+    "west": "Zachód",
+    "south": "Południe"
+  },
+  "specialCards": {
+    "luck": {
+      "name": "Witold",
+      "short": "Szczęście",
+      "flavor": "Wielki książę rusza na wyprawę: zabierz przeciwnikowi jeden jego okręg. Nie działa na gracza w twierdzy."
+    },
+    "detour": {
+      "name": "Sztorm",
+      "short": "Objazd",
+      "flavor": "Sztorm na Bałtyku zasypał drogę na Mierzei! Wycofujesz się i oddajesz przeciwnikowi jeden swój okręg."
+    },
+    "ticket": {
+      "name": "Palma wileńska",
+      "short": "Bilet",
+      "flavor": "Zachowaj tę kartę. Po złej odpowiedzi w swojej turze możesz jej użyć i mimo to zdobyć kartę jednostki."
+    },
+    "express": {
+      "name": "Cepeliny",
+      "short": "Ekspres",
+      "flavor": "Cepeliny ze skwarkami dodają sił! Po tej rundzie od razu rozegrasz dodatkową rundę z następną kartą."
+    }
+  },
+  "regionSplitRationale": "Karty to 10 okręgów (apskritys), od 2010 r. jednostek statystycznych. Grupy łączą okręgi według krain etnograficznych: Wilno, Kowno z Auksztotą, Żmudź z wybrzeżem oraz Dzukija z Suwalszczyzną.",
+  "contentVersion": "1.0.0",
+  "factsAsOf": "2026-12-04",
+  "nameGen": "Litwy",
+  "nameLoc": "Litwie",
+  "unitsLabel": "okręgów",
+  "unitsCount": 10,
+  "verbHas": "ma",
+  "gameRules": {
+    "perRegion": 2,
+    "winUnits": 8
+  }
+}

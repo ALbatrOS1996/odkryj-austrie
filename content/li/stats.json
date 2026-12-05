@@ -1,0 +1,114 @@
+{
+ "ZAB": {
+  "n": 65,
+  "diff": {
+   "1": 18,
+   "2": 29,
+   "3": 18
+  },
+  "region": {
+   "oberland": 37,
+   "None": 11,
+   "unterland": 17
+  },
+  "correctPos": {
+   "0": 24,
+   "1": 17,
+   "2": 10,
+   "3": 14
+  }
+ },
+ "GEO": {
+  "n": 65,
+  "diff": {
+   "1": 19,
+   "2": 34,
+   "3": 12
+  },
+  "region": {
+   "None": 32,
+   "oberland": 23,
+   "unterland": 10
+  },
+  "correctPos": {
+   "0": 20,
+   "1": 13,
+   "2": 21,
+   "3": 11
+  }
+ },
+ "HIS": {
+  "n": 65,
+  "diff": {
+   "1": 12,
+   "2": 27,
+   "3": 26
+  },
+  "region": {
+   "unterland": 6,
+   "oberland": 9,
+   "None": 50
+  },
+  "correctPos": {
+   "0": 15,
+   "1": 20,
+   "2": 15,
+   "3": 15
+  }
+ },
+ "KUL": {
+  "n": 64,
+  "diff": {
+   "1": 19,
+   "2": 29,
+   "3": 16
+  },
+  "region": {
+   "None": 51,
+   "oberland": 13
+  },
+  "correctPos": {
+   "0": 14,
+   "1": 19,
+   "2": 13,
+   "3": 18
+  }
+ },
+ "SPO": {
+  "n": 65,
+  "diff": {
+   "1": 18,
+   "2": 33,
+   "3": 14
+  },
+  "region": {
+   "None": 58,
+   "unterland": 1,
+   "oberland": 6
+  },
+  "correctPos": {
+   "0": 18,
+   "1": 23,
+   "2": 15,
+   "3": 9
+  }
+ },
+ "ZAB+GEO": {
+  "oberland": 46.2,
+  "unterland": 20.8
+ },
+ "HIS epoki": {
+  "historia:starożytność": 7,
+  "historia:średniowiecze": 9,
+  "historia:nowożytność": 12,
+  "historia:xix": 9,
+  "historia:xx": 10,
+  "historia:po1945": 18
+ },
+ "HIS polska-powiazanie": 1,
+ "trudność ogółem %": {
+  "1": 26.5,
+  "2": 46.9,
+  "3": 26.5
+ }
+}

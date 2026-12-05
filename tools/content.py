@@ -13,7 +13,7 @@ def expand_source(s):
         url = s
     else:
         k, _, v = s.partition(':')
-        if k in ('wpl', 'wde', 'wen', 'wcs', 'wit', 'wnl', 'wsk', 'wsl'):
+        if k in ('wpl', 'wde', 'wen', 'wcs', 'wit', 'wnl', 'wsk', 'wsl', 'wlt'):
             url = f'https://{k[1:]}.wikipedia.org/wiki/{v}'
         elif k == 'brit':
             url = f'https://www.britannica.com/{v}'
@@ -167,8 +167,9 @@ def validate(qs, errors, regions=('east', 'north', 'south', 'west')):
             errors.append(f'HIS: epoka {k} ma {v / len(his):.0%} (> 35%)')
     pl = sum(1 for q in his if 'polska-powiazanie' in q['tags'])
     stats['HIS polska-powiazanie'] = pl
-    if not 8 <= pl <= 12:
-        errors.append(f'HIS: {pl} pytań z tagiem polska-powiazanie (wymagane 8-12)')
+    pl_min = country(qs[0]['id'].split('-')[0]).get('polishLinksMin', 8)
+    if not pl_min <= pl <= 12:
+        errors.append(f'HIS: {pl} pytań z tagiem polska-powiazanie (wymagane {pl_min}-12)')
     alld = collections.Counter(q['difficulty'] for q in qs)
     stats['trudność ogółem %'] = {k: round(v / len(qs) * 100, 1) for k, v in sorted(alld.items())}
     return stats, rep

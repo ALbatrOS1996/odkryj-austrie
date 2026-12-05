@@ -57,6 +57,32 @@ elif CC == 'sk':
     LAT0 = 48.7
     CREDIT = 'Granice krajów: ÚGKK SR, Geoportál ZBGIS, oprac. drakh/slovakia-gps-data, uproszczone.'
     ident = lambda f, rings: IDS[f['properties']['IDN4']]
+elif CC == 'li':
+    SRC, ENC = 'li_gemeinden.json', 'utf-8'
+    IDS = {'LI-01': 'bal', 'LI-02': 'esc', 'LI-03': 'gam', 'LI-04': 'mau', 'LI-05': 'pla', 'LI-06': 'rug', 'LI-07': 'sch', 'LI-08': 'she',
+           'LI-09': 'trs', 'LI-10': 'tbg', 'LI-11': 'vad'}
+    NAMES = {'bal': 'Balzers', 'esc': 'Eschen', 'gam': 'Gamprin', 'mau': 'Mauren', 'pla': 'Planken', 'rug': 'Ruggell', 'sch': 'Schaan',
+             'she': 'Schellenberg', 'trs': 'Triesen', 'tbg': 'Triesenberg', 'vad': 'Vaduz'}
+    # dwa historyczne okręgi: Oberland (dawne hrabstwo Vaduz) i Unterland (dawne władztwo Schellenberg)
+    REGION = {'bal': 'oberland', 'trs': 'oberland', 'tbg': 'oberland', 'vad': 'oberland', 'sch': 'oberland', 'pla': 'oberland',
+              'esc': 'unterland', 'gam': 'unterland', 'mau': 'unterland', 'rug': 'unterland', 'she': 'unterland'}
+    ORDER = ['rug', 'she', 'mau', 'gam', 'esc', 'sch', 'pla', 'vad', 'tbg', 'trs', 'bal']
+    LAT0 = 47.15
+    CREDIT = 'Granice gmin: OpenStreetMap (ODbL) przez geoBoundaries, uproszczone.'
+    ident = lambda f, rings: IDS[f['properties']['shapeISO']]
+elif CC == 'lt':
+    SRC, ENC = 'lt_apskritys.json', 'utf-8'
+    IDS = {'LT-VL': 'vil', 'LT-KU': 'kau', 'LT-PN': 'pan', 'LT-UT': 'ute', 'LT-KL': 'kla', 'LT-TE': 'tel', 'LT-SA': 'sia', 'LT-TA': 'tau',
+           'LT-AL': 'aly', 'LT-MR': 'mar'}
+    NAMES = {'vil': 'Okręg wileński', 'kau': 'Okręg kowieński', 'pan': 'Okręg poniewieski', 'ute': 'Okręg uciański', 'kla': 'Okręg kłajpedzki',
+             'tel': 'Okręg telszański', 'sia': 'Okręg szawelski', 'tau': 'Okręg tauroski', 'aly': 'Okręg olicki', 'mar': 'Okręg mariampolski'}
+    # grupy: Wilno; Środek i wschód (Auksztota); Zachód (Żmudź i wybrzeże); Południe (Dzukija i Suwalszczyzna)
+    REGION = {'vil': 'vilnius', 'kau': 'center', 'pan': 'center', 'ute': 'center', 'kla': 'west', 'tel': 'west', 'sia': 'west', 'tau': 'west',
+              'aly': 'south', 'mar': 'south'}
+    ORDER = ['kla', 'tel', 'sia', 'tau', 'pan', 'ute', 'kau', 'mar', 'aly', 'vil']
+    LAT0 = 55.2
+    CREDIT = 'Granice okręgów: OpenStreetMap (ODbL) przez geoBoundaries, uproszczone.'
+    ident = lambda f, rings: IDS[f['properties']['shapeISO']]
 elif CC == 'mt':
     SRC, ENC = 'mt_dystrykty.json', 'utf-8'
     NAMES = {'shb': 'Dystrykt Portu Południowego', 'nhb': 'Dystrykt Portu Północnego', 'sea': 'Dystrykt Południowo-Wschodni',
@@ -165,7 +191,7 @@ for f in d['features']:
             pr = [proj(p) for p in ring]
             out = [pr[0]]
             for q in pr[1:]:
-                if math.hypot(q[0] - out[-1][0], q[1] - out[-1][1]) >= {'at': 1.2, 'cz': 3.0, 'nl': 2.0, 'sk': 2.5, 'si': 2.0, 'de': 3.0, 'ee': 2.0, 'mt': 0.8}.get(CC, 3.0):
+                if math.hypot(q[0] - out[-1][0], q[1] - out[-1][1]) >= {'at': 1.2, 'cz': 3.0, 'nl': 2.0, 'sk': 2.5, 'si': 2.0, 'de': 3.0, 'ee': 2.0, 'mt': 0.8, 'li': 1.5, 'lt': 2.0}.get(CC, 3.0):
                     out.append(q)
             if len(out) < 4:
                 continue

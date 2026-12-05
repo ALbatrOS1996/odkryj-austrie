@@ -1,0 +1,96 @@
+{
+  "code": "li",
+  "name": "Liechtenstein",
+  "nameLocal": "Liechtenstein",
+  "gameTitle": "Odkryj Liechtenstein!",
+  "palette": {
+    "primary": "#002B7F",
+    "secondary": "#CE1126",
+    "accent": "#FFD83D"
+  },
+  "flag": "li",
+  "regions": [
+    {
+      "id": "oberland",
+      "name": "Oberland",
+      "adminUnits": [
+        "Vaduz",
+        "Schaan",
+        "Planken",
+        "Triesenberg",
+        "Triesen",
+        "Balzers"
+      ],
+      "color": "#2F6DB5",
+      "motifs": [
+        "zamek Vaduz",
+        "Kunstmuseum",
+        "Malbun",
+        "zamek Gutenberg"
+      ],
+      "description": "Górna część kraju ze stolicą Vaduz i zamkiem księcia, Schaan, wioskami Walserów w Triesenbergu, Malbun i zamkiem Gutenberg."
+    },
+    {
+      "id": "unterland",
+      "name": "Unterland",
+      "adminUnits": [
+        "Eschen",
+        "Gamprin",
+        "Mauren",
+        "Ruggell",
+        "Schellenberg"
+      ],
+      "color": "#C8102E",
+      "motifs": [
+        "Eschnerberg",
+        "ruiny Schellenberga",
+        "Ruggeller Riet",
+        "Bendern"
+      ],
+      "description": "Dolna część kraju na wzgórzu Eschnerberg i nad Renem, z ruinami zamków Schellenberga i łąkami irysów w Ruggell."
+    }
+  ],
+  "regionCodes": {
+    "o": "oberland",
+    "u": "unterland"
+  },
+  "regionShort": {
+    "oberland": "Oberland",
+    "unterland": "Unterland"
+  },
+  "specialCards": {
+    "luck": {
+      "name": "Książę",
+      "short": "Szczęście",
+      "flavor": "Książę kupuje nową posiadłość: zabierz przeciwnikowi jedną jego gminę. Nie działa na gracza w twierdzy."
+    },
+    "detour": {
+      "name": "Powódź na Renie",
+      "short": "Objazd",
+      "flavor": "Ren przerwał wały! Wycofujesz się i oddajesz przeciwnikowi jedną swoją gminę."
+    },
+    "ticket": {
+      "name": "Znaczek",
+      "short": "Bilet",
+      "flavor": "Zachowaj tę kartę. Po złej odpowiedzi w swojej turze możesz jej użyć i mimo to zdobyć kartę jednostki."
+    },
+    "express": {
+      "name": "Käsknöpfle",
+      "short": "Ekspres",
+      "flavor": "Kluski z serem dodają sił! Po tej rundzie od razu rozegrasz dodatkową rundę z następną kartą."
+    }
+  },
+  "regionSplitRationale": "Karty to 11 gmin. Grupy to dwa historyczne okręgi: Oberland (dawne hrabstwo Vaduz) i Unterland (dawne władztwo Schellenberg), z których powstało księstwo.",
+  "contentVersion": "1.0.0",
+  "factsAsOf": "2026-12-04",
+  "nameGen": "Liechtensteinu",
+  "nameLoc": "Liechtensteinie",
+  "unitsLabel": "gmin",
+  "unitsCount": 11,
+  "verbHas": "ma",
+  "gameRules": {
+    "perRegion": 2,
+    "winUnits": 8
+  },
+  "polishLinksMin": 1
+}

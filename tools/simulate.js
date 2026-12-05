@@ -10,7 +10,7 @@ const bank = [];
 E.CATS.forEach((cat) => { for (let i = 0; i < 70; i++) bank.push({ id: `${cat}-${i}`, cat, diff: 1, region: null, correct: i % 4 }); });
 E.setBank(bank);
 
-const COUNTRIES = ['at', 'cz', 'it', 'nl', 'sk', 'si', 'de', 'ee', 'mt'].map((cc) => {
+const COUNTRIES = ['at', 'cz', 'it', 'nl', 'sk', 'si', 'de', 'ee', 'mt', 'li', 'lt'].map((cc) => {
   const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content-src', cc, 'country.json'), 'utf8'));
   const map = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content-src', cc, 'map.json'), 'utf8'));
   return { cc, name: cfg.name, units: map.states.map((s) => s.id), g: cfg.gameRules };
@@ -85,6 +85,7 @@ md += `
 4. W Czechach lepszy gracz wygrywa nieco częściej niż zakłada cel (ok. 86%), a w Austrii mediana (15 tur) jest o jedną turę krótsza od celu; przy 9 jednostkach dłuższa gra wymagałaby celu „cała mapa”.
 5. Dla 12 prowincji Niderlandów cel 7 z 12 dawał za krótkie partie (mediana ok. 13 tur), dlatego wybrano 8 z 12. Wyłączenie przechwytów lub wybór celu „cała mapa” to opcje dla tych, którzy wolą więcej losowości lub dłuższą grę.
 6. Słowacja (8 krajów) ma 3 karty na kraj i cel 7 z 8. Słowenia (12 regionów) ma 2 karty i 8 z 12, a Niemcy (16 krajów związkowych) 2 karty i 9 z 16. W obu nowych krajach lepszy gracz wygrywa ok. 85-88% partii, nieco powyżej celu, co odpowiada wynikom Czech.
+7. Estonia (15 prowincji) ma 2 karty i 8 z 15, a Malta (6 regionów) 3 karty i całą mapę (6 z 6). Liechtenstein (11 gmin) i Litwa (10 okręgów) mają po 2 karty i cel 8; przy celu 7 mediana wynosiła tylko 14 tur, przy 8 jest to 18 tur.
 `;
 fs.mkdirSync(path.join(__dirname, '..', 'dokumentacja'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, '..', 'dokumentacja', 'balance-report.md'), md);

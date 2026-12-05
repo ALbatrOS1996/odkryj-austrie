@@ -1,0 +1,225 @@
+# Źródła · Liechtenstein
+
+Data dostępu: 2026-11-04. Lista wygenerowana przez build.py.
+
+- <https://www.liechtenstein.li/> (strona instytucji) · pytania: zab-01, zab-03, zab-04, zab-05, zab-32, geo-01, geo-18, geo-44, geo-55, geo-64, his-12, his-16, his-18, his-19, his-20, his-31, his-32, his-33, his-38, his-40, his-46, his-49, his-50, his-51, his-55, his-57, his-65, kul-07, kul-11, kul-12, kul-13, kul-20, kul-45, kul-57, kul-63, spo-06, spo-11, spo-18, spo-46, spo-47, spo-48, spo-55
+- <https://en.wikipedia.org/wiki/Vaduz_Castle> (wikipedia) · pytania: zab-01, zab-02
+- <https://fuerstenhaus.li/> (strona instytucji) · pytania: zab-02, zab-31, zab-33, his-14, his-21, his-23, his-24, his-25, his-30, his-34, his-42, his-52, his-54, his-63, kul-25, kul-26, kul-33, kul-44, kul-53, kul-54, kul-55
+- <https://en.wikipedia.org/wiki/Flag_of_Liechtenstein> (wikipedia) · pytania: zab-03, zab-04
+- <https://en.wikipedia.org/wiki/Oben_am_jungen_Rhein> (wikipedia) · pytania: zab-05, kul-57
+- <https://www.balzers.li/> (strona instytucji) · pytania: zab-06, zab-22, geo-14, geo-30, geo-56, his-13, spo-33
+- <https://en.wikipedia.org/wiki/Gutenberg_Castle> (wikipedia) · pytania: zab-06, his-13
+- <https://www.vaduz.li/> (strona instytucji) · pytania: zab-07, zab-12, zab-36, zab-48, zab-51, zab-59, geo-15, geo-34, geo-65
+- <https://en.wikipedia.org/wiki/Vaduz> (wikipedia) · pytania: zab-07, zab-12, zab-36, zab-37, zab-48, zab-51, zab-59, geo-15, geo-34, geo-53, geo-58, geo-65, kul-04, kul-40, spo-31
+- <https://www.kunstmuseum.li/> (strona instytucji) · pytania: zab-08, kul-16, kul-47
+- <https://en.wikipedia.org/wiki/Kunstmuseum_Liechtenstein> (wikipedia) · pytania: zab-08, zab-49, kul-16, kul-47
+- <https://www.landesmuseum.li/> (strona instytucji) · pytania: zab-09, zab-13, zab-26, zab-28, zab-30, zab-65, his-01, his-02, his-04, his-05, his-07, his-09, his-15, his-17, his-43, his-44, his-45, kul-15
+- <https://en.wikipedia.org/wiki/Postal_Museum_(Liechtenstein)> (wikipedia) · pytania: zab-09, kul-15
+- <https://www.erzbistum-vaduz.li/> (strona instytucji) · pytania: zab-10, his-08, kul-41, kul-42, kul-43
+- <https://en.wikipedia.org/wiki/Vaduz_Cathedral> (wikipedia) · pytania: zab-10
+- <https://www.landtag.li/> (strona instytucji) · pytania: zab-11, his-37, his-39, his-48, his-53, his-56, his-62, his-64, spo-01, spo-02, spo-04, spo-05, spo-43, spo-44, spo-45, spo-57, spo-58
+- <https://en.wikipedia.org/wiki/Landtag_of_Liechtenstein> (wikipedia) · pytania: zab-11, spo-02
+- <https://en.wikipedia.org/wiki/Schaan> (wikipedia) · pytania: zab-13, zab-38, zab-39, zab-40, geo-13, geo-52, geo-54, his-05, kul-05, kul-28
+- <https://www.triesenberg.li/> (strona instytucji) · pytania: zab-14, zab-60, zab-62, geo-16, geo-23, his-11, kul-08
+- <https://en.wikipedia.org/wiki/Walser> (wikipedia) · pytania: zab-14, his-11
+- <https://www.triesen.li/> (strona instytucji) · pytania: zab-15, zab-63, geo-21
+- <https://en.wikipedia.org/wiki/Triesen> (wikipedia) · pytania: zab-15, zab-63, geo-21
+- <https://tourismus.li/> (strona instytucji) · pytania: zab-16, zab-17, zab-18, zab-45, zab-46, zab-47, zab-61, zab-64, geo-06, geo-07, geo-08, geo-09, geo-11, geo-12, geo-17, geo-19, geo-22, geo-24, geo-25, geo-28, geo-29, geo-31, geo-37, geo-39, geo-40, geo-47, geo-49, geo-53, geo-57, geo-58, geo-61, kul-01, kul-02, kul-06, kul-09, kul-10, kul-14, kul-29, kul-30, kul-32, kul-34, kul-35, kul-37, kul-48, kul-50, kul-58, kul-59, kul-60, kul-61, kul-62, kul-64, spo-31, spo-56
+- <https://en.wikipedia.org/wiki/Gaflei> (wikipedia) · pytania: zab-16, geo-49
+- <https://en.wikipedia.org/wiki/Malbun> (wikipedia) · pytania: zab-17, zab-45, zab-64, geo-22, geo-61, kul-10, spo-52
+- <https://en.wikipedia.org/wiki/Drei_Schwestern> (wikipedia) · pytania: zab-18
+- <https://www.planken.li/> (strona instytucji) · pytania: zab-19, geo-48
+- <https://en.wikipedia.org/wiki/Planken> (wikipedia) · pytania: zab-19, geo-48
+- <https://www.regierung.li/> (strona instytucji) · pytania: zab-20, his-58, spo-03, spo-42
+- <https://en.wikipedia.org/wiki/Government_Building,_Vaduz> (wikipedia) · pytania: zab-20
+- <https://www.musikschule.li/> (strona instytucji) · pytania: zab-21, his-36, kul-51, kul-52
+- <https://en.wikipedia.org/wiki/Josef_Rheinberger> (wikipedia) · pytania: zab-21, his-36, kul-51, kul-52
+- <https://en.wikipedia.org/wiki/Balzers> (wikipedia) · pytania: zab-22, geo-14, geo-56, his-02, kul-09
+- <https://www.schellenberg.li/> (strona instytucji) · pytania: zab-23, zab-24, zab-41, geo-42, his-10
+- <https://en.wikipedia.org/wiki/Schellenberg,_Liechtenstein> (wikipedia) · pytania: zab-23, zab-30, zab-41, geo-42, his-10
+- <https://en.wikipedia.org/wiki/1st_Russian_National_Army> (wikipedia) · pytania: zab-24, his-44
+- <https://www.gamprin.li/> (strona instytucji) · pytania: zab-25, zab-43, geo-20, geo-33
+- <https://en.wikipedia.org/wiki/Bendern> (wikipedia) · pytania: zab-25, zab-43
+- <https://en.wikipedia.org/wiki/Nendeln> (wikipedia) · pytania: zab-26, zab-42, geo-41, his-07
+- <https://www.ruggell.li/> (strona instytucji) · pytania: zab-27, zab-56, zab-58, geo-10, geo-59
+- <https://en.wikipedia.org/wiki/Ruggell> (wikipedia) · pytania: zab-27, zab-56, zab-58, geo-10, geo-59
+- <https://en.wikipedia.org/wiki/Eschnerberg> (wikipedia) · pytania: zab-28, geo-19, his-01
+- <https://www.mauren.li/> (strona instytucji) · pytania: zab-29, zab-52, geo-32
+- <https://en.wikipedia.org/wiki/Mauren> (wikipedia) · pytania: zab-29, geo-32
+- <https://en.wikipedia.org/wiki/Prince_of_Liechtenstein> (wikipedia) · pytania: zab-31, kul-33
+- <https://en.wikipedia.org/wiki/Coat_of_arms_of_Liechtenstein> (wikipedia) · pytania: zab-32
+- <https://en.wikipedia.org/wiki/Liechtenstein_Castle> (wikipedia) · pytania: zab-33, kul-44
+- <https://www.liechtensteincollections.at/> (strona instytucji) · pytania: zab-34, his-27, his-28
+- <https://en.wikipedia.org/wiki/Liechtenstein_Garden_Palace> (wikipedia) · pytania: zab-34, his-28
+- <https://www.lednice.cz/> (strona instytucji) · pytania: zab-35
+- <https://en.wikipedia.org/wiki/Lednice–Valtice_Cultural_Landscape> (wikipedia) · pytania: zab-35, his-26
+- <https://www.hofkellerei.li/> (strona instytucji) · pytania: zab-37, geo-38, kul-03, kul-04
+- <https://www.tak.li/> (strona instytucji) · pytania: zab-38, kul-28
+- <https://www.schaan.li/> (strona instytucji) · pytania: zab-39, zab-40, geo-13, geo-52, geo-54
+- <https://www.eschen.li/> (strona instytucji) · pytania: zab-42, zab-53, zab-54, geo-41, geo-51
+- <https://www.post.li/> (strona instytucji) · pytania: zab-44, his-41, kul-31, spo-13
+- <https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Liechtenstein> (wikipedia) · pytania: zab-44, his-41, kul-31
+- <https://en.wikipedia.org/wiki/Steg_(Liechtenstein)> (wikipedia) · pytania: zab-46, geo-36, kul-61
+- <https://en.wikipedia.org/wiki/Grauspitz> (wikipedia) · pytania: zab-47, geo-09
+- <https://www.hiltiartfoundation.li/> (strona instytucji) · pytania: zab-49
+- <https://www.nga.gov/> (strona instytucji) · pytania: zab-50, his-59
+- <https://en.wikipedia.org/wiki/Ginevra_de'_Benci> (wikipedia) · pytania: zab-50, his-59
+- <https://en.wikipedia.org/wiki/Schaanwald> (wikipedia) · pytania: zab-52
+- <https://en.wikipedia.org/wiki/Eschen> (wikipedia) · pytania: zab-53, zab-54, geo-51, spo-16
+- <https://www.llv.li/> (strona instytucji) · pytania: zab-55, zab-57, geo-03, geo-35, geo-45, geo-46, geo-50, geo-60, geo-62, geo-63, kul-46, kul-49, spo-07, spo-19, spo-20, spo-21, spo-22, spo-34, spo-35, spo-39, spo-40, spo-41, spo-49, spo-50, spo-51, spo-53, spo-54, spo-61, spo-63
+- <https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Liechtenstein> (wikipedia) · pytania: zab-55, kul-46
+- <https://en.wikipedia.org/wiki/Liechtenstein_inland_canal> (wikipedia) · pytania: zab-57, geo-50
+- <https://en.wikipedia.org/wiki/Triesenberg> (wikipedia) · pytania: zab-60, zab-62, geo-16, geo-23, geo-47
+- <https://en.wikipedia.org/wiki/Rhine> (wikipedia) · pytania: zab-61, geo-11
+- <https://en.wikipedia.org/wiki/Liechtenstein_National_Museum> (wikipedia) · pytania: zab-65
+- <https://en.wikipedia.org/wiki/Municipalities_of_Liechtenstein> (wikipedia) · pytania: geo-01, geo-35, spo-54
+- <https://www.britannica.com/place/Liechtenstein> (encyklopedia) · pytania: geo-02, geo-04, geo-05, his-03, his-06, his-29
+- <https://en.wikipedia.org/wiki/Geography_of_Liechtenstein> (wikipedia) · pytania: geo-02, geo-04, geo-06, geo-07, geo-08, geo-29, geo-60
+- <https://en.wikipedia.org/wiki/Demographics_of_Liechtenstein> (wikipedia) · pytania: geo-03, geo-45, kul-49, spo-53
+- <https://en.wikipedia.org/wiki/Landlocked_country> (wikipedia) · pytania: geo-05
+- <https://en.wikipedia.org/wiki/Lake_Constance> (wikipedia) · pytania: geo-12, geo-24
+- <https://en.wikipedia.org/wiki/Samina> (wikipedia) · pytania: geo-17
+- <https://en.wikipedia.org/wiki/Liechtenstein> (wikipedia) · pytania: geo-18, geo-40, geo-62, his-45, his-57, his-61, kul-23, kul-29, kul-45, spo-65
+- <https://en.wikipedia.org/wiki/Gamprin> (wikipedia) · pytania: geo-20, geo-33, geo-63
+- <https://en.wikipedia.org/wiki/Transport_in_Liechtenstein> (wikipedia) · pytania: geo-25, geo-27, spo-32, spo-49, spo-50, spo-51
+- <https://www.liemobil.li/> (strona instytucji) · pytania: geo-26, geo-27, geo-43, his-35, spo-32
+- <https://en.wikipedia.org/wiki/Feldkirch–Buchs_railway> (wikipedia) · pytania: geo-26, his-35
+- <https://en.wikipedia.org/wiki/Vorarlberg> (wikipedia) · pytania: geo-28
+- <https://en.wikipedia.org/wiki/St._Luzisteig> (wikipedia) · pytania: geo-30
+- <https://en.wikipedia.org/wiki/Maienfeld> (wikipedia) · pytania: geo-31
+- <https://www.lkw.li/> (strona instytucji) · pytania: geo-36
+- <https://en.wikipedia.org/wiki/Climate_of_Liechtenstein> (wikipedia) · pytania: geo-37
+- <https://en.wikipedia.org/wiki/Liechtenstein_wine> (wikipedia) · pytania: geo-38, kul-03
+- <https://en.wikipedia.org/wiki/Fauna_of_Liechtenstein> (wikipedia) · pytania: geo-39
+- <https://en.wikipedia.org/wiki/Feldkirch> (wikipedia) · pytania: geo-43
+- <https://en.wikipedia.org/wiki/Languages_of_Liechtenstein> (wikipedia) · pytania: geo-44, kul-07, kul-32
+- <https://en.wikipedia.org/wiki/Economy_of_Liechtenstein> (wikipedia) · pytania: geo-46, spo-18, spo-20, spo-21, spo-22, spo-41, spo-63
+- <https://en.wikipedia.org/wiki/Time_in_Liechtenstein> (wikipedia) · pytania: geo-55, spo-55
+- <https://en.wikipedia.org/wiki/Alpine_Rhine> (wikipedia) · pytania: geo-57
+- <https://en.wikipedia.org/wiki/Swiss_franc> (wikipedia) · pytania: geo-64, his-46, spo-06
+- <https://en.wikipedia.org/wiki/Raetia> (wikipedia) · pytania: his-03, his-04
+- <https://en.wikipedia.org/wiki/Alemanni> (wikipedia) · pytania: his-06
+- <https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Chur> (wikipedia) · pytania: his-08
+- <https://en.wikipedia.org/wiki/County_of_Vaduz> (wikipedia) · pytania: his-09, his-15, his-19
+- <https://en.wikipedia.org/wiki/Swabian_War> (wikipedia) · pytania: his-12
+- <https://en.wikipedia.org/wiki/House_of_Liechtenstein> (wikipedia) · pytania: his-14, his-21, his-25
+- <https://en.wikipedia.org/wiki/Old_Swiss_Confederacy> (wikipedia) · pytania: his-16
+- <https://en.wikipedia.org/wiki/Liechtenstein_witch_trials> (wikipedia) · pytania: his-17
+- <https://en.wikipedia.org/wiki/Johann_Adam_Andreas,_Prince_of_Liechtenstein> (wikipedia) · pytania: his-18
+- <https://en.wikipedia.org/wiki/Principality_of_Liechtenstein> (wikipedia) · pytania: his-20
+- <https://www.glubczyce.pl/> (strona instytucji) · pytania: his-22
+- <https://pl.wikipedia.org/wiki/Księstwo_karniowskie> (wikipedia) · pytania: his-22
+- <https://en.wikipedia.org/wiki/Karl_I,_Prince_of_Liechtenstein> (wikipedia) · pytania: his-23
+- <https://en.wikipedia.org/wiki/Joseph_Wenzel_I,_Prince_of_Liechtenstein> (wikipedia) · pytania: his-24
+- <https://whc.unesco.org/en/list/763> (instytucja) · pytania: his-26
+- <https://en.wikipedia.org/wiki/Hans-Adam_II_of_Liechtenstein> (wikipedia) · pytania: his-27
+- <https://en.wikipedia.org/wiki/Confederation_of_the_Rhine> (wikipedia) · pytania: his-29
+- <https://en.wikipedia.org/wiki/Aloys_II,_Prince_of_Liechtenstein> (wikipedia) · pytania: his-30
+- <https://en.wikipedia.org/wiki/Austria–Liechtenstein_relations> (wikipedia) · pytania: his-31, his-38
+- <https://en.wikipedia.org/wiki/Military_of_Liechtenstein> (wikipedia) · pytania: his-32, his-33, spo-09, spo-46
+- <https://en.wikipedia.org/wiki/Johann_II,_Prince_of_Liechtenstein> (wikipedia) · pytania: his-34
+- <https://en.wikipedia.org/wiki/Constitution_of_Liechtenstein> (wikipedia) · pytania: his-37, his-39, his-64
+- <https://en.wikipedia.org/wiki/Liechtenstein–Switzerland_relations> (wikipedia) · pytania: his-40
+- <https://en.wikipedia.org/wiki/Franz_Joseph_II,_Prince_of_Liechtenstein> (wikipedia) · pytania: his-42
+- <https://en.wikipedia.org/wiki/1939_Liechtenstein_putsch> (wikipedia) · pytania: his-43
+- <https://www.icj-cij.org/> (strona instytucji) · pytania: his-47
+- <https://en.wikipedia.org/wiki/Nottebohm_case> (wikipedia) · pytania: his-47
+- <https://en.wikipedia.org/wiki/Women's_suffrage_in_Liechtenstein> (wikipedia) · pytania: his-48
+- <https://en.wikipedia.org/wiki/Liechtenstein_and_the_United_Nations> (wikipedia) · pytania: his-49
+- <https://en.wikipedia.org/wiki/European_Economic_Area> (wikipedia) · pytania: his-50
+- <https://en.wikipedia.org/wiki/Schengen_Area> (wikipedia) · pytania: his-51
+- <https://en.wikipedia.org/wiki/Hans-Adam_II,_Prince_of_Liechtenstein> (wikipedia) · pytania: his-52, kul-25, kul-53, kul-54
+- <https://en.wikipedia.org/wiki/2003_Liechtenstein_constitutional_referendum> (wikipedia) · pytania: his-53
+- <https://en.wikipedia.org/wiki/Alois,_Hereditary_Prince_of_Liechtenstein> (wikipedia) · pytania: his-54
+- <https://en.wikipedia.org/wiki/2008_Liechtenstein_tax_affair> (wikipedia) · pytania: his-55
+- <https://en.wikipedia.org/wiki/2012_Liechtenstein_constitutional_referendum> (wikipedia) · pytania: his-56, spo-05
+- <https://en.wikipedia.org/wiki/Brigitte_Haas> (wikipedia) · pytania: his-58
+- <https://www.lgt.com/> (strona instytucji) · pytania: his-60, kul-36
+- <https://en.wikipedia.org/wiki/LGT_Group> (wikipedia) · pytania: his-60
+- <https://www.coe.int/> (strona instytucji) · pytania: his-61
+- <https://en.wikipedia.org/wiki/Politics_of_Liechtenstein> (wikipedia) · pytania: his-62, spo-01, spo-04, spo-45
+- <https://en.wikipedia.org/wiki/Prince_Joseph_Wenzel_of_Liechtenstein> (wikipedia) · pytania: his-63
+- <https://en.wikipedia.org/wiki/Czech_Republic–Liechtenstein_relations> (wikipedia) · pytania: his-65
+- <https://en.wikipedia.org/wiki/Liechtenstein_cuisine> (wikipedia) · pytania: kul-01, kul-02
+- <https://www.brauhaus.li/> (strona instytucji) · pytania: kul-05
+- <https://en.wikipedia.org/wiki/Alpine_cheese> (wikipedia) · pytania: kul-06
+- <https://en.wikipedia.org/wiki/Walser_German> (wikipedia) · pytania: kul-08
+- <https://en.wikipedia.org/wiki/Liechtenstein_National_Day> (wikipedia) · pytania: kul-11, kul-12, kul-13
+- <https://en.wikipedia.org/wiki/Swabian-Alemannic_Fastnacht> (wikipedia) · pytania: kul-14
+- <https://www.olympic.li/> (strona instytucji) · pytania: kul-17, kul-18, kul-19, spo-28, spo-29, spo-59, spo-64
+- <https://en.wikipedia.org/wiki/Hanni_Wenzel> (wikipedia) · pytania: kul-17
+- <https://en.wikipedia.org/wiki/Tina_Weirather> (wikipedia) · pytania: kul-18
+- <https://en.wikipedia.org/wiki/Marco_Büchel> (wikipedia) · pytania: kul-19
+- <https://en.wikipedia.org/wiki/Liechtenstein_in_the_Eurovision_Song_Contest> (wikipedia) · pytania: kul-20
+- <https://www.uni.li/> (strona instytucji) · pytania: kul-21, spo-37
+- <https://en.wikipedia.org/wiki/University_of_Liechtenstein> (wikipedia) · pytania: kul-21
+- <https://www.liechtenstein-institut.li/> (strona instytucji) · pytania: kul-22
+- <https://en.wikipedia.org/wiki/Liechtenstein_Institute> (wikipedia) · pytania: kul-22
+- <https://historisches-lexikon.li/> (strona instytucji) · pytania: kul-23
+- <https://www.sinfonieorchester.li/> (strona instytucji) · pytania: kul-24
+- <https://en.wikipedia.org/wiki/Music_of_Liechtenstein> (wikipedia) · pytania: kul-24, kul-37
+- <https://en.wikipedia.org/wiki/Sophie,_Hereditary_Princess_of_Liechtenstein> (wikipedia) · pytania: kul-26
+- <https://www.roteskreuz.li/> (strona instytucji) · pytania: kul-27, spo-62
+- <https://en.wikipedia.org/wiki/Countess_Georgina_von_Wilczek> (wikipedia) · pytania: kul-27
+- <https://en.wikipedia.org/wiki/Transhumance> (wikipedia) · pytania: kul-30
+- <https://en.wikipedia.org/wiki/Martinmas> (wikipedia) · pytania: kul-34
+- <https://en.wikipedia.org/wiki/Christmas_market> (wikipedia) · pytania: kul-35
+- <https://en.wikipedia.org/wiki/Alexander_Gilman> (wikipedia) · pytania: kul-36
+- <https://www.ivoclar.com/> (strona instytucji) · pytania: kul-38, spo-15
+- <https://en.wikipedia.org/wiki/Ivoclar_Vivadent> (wikipedia) · pytania: kul-38, spo-15
+- <https://www.hilti.com/> (strona instytucji) · pytania: kul-39, spo-14
+- <https://en.wikipedia.org/wiki/Hilti> (wikipedia) · pytania: kul-39, spo-14
+- <https://www.kunstraum.li/> (strona instytucji) · pytania: kul-40
+- <https://en.wikipedia.org/wiki/Lucius_of_Chur> (wikipedia) · pytania: kul-41
+- <https://en.wikipedia.org/wiki/Religion_in_Liechtenstein> (wikipedia) · pytania: kul-42, spo-61
+- <https://en.wikipedia.org/wiki/Roman_Catholic_Archdiocese_of_Vaduz> (wikipedia) · pytania: kul-43
+- <https://en.wikipedia.org/wiki/Golden_eagle> (wikipedia) · pytania: kul-48
+- <https://en.wikipedia.org/wiki/Kaiserschmarrn> (wikipedia) · pytania: kul-50
+- <https://en.wikipedia.org/wiki/Princess_Marie_of_Liechtenstein> (wikipedia) · pytania: kul-55
+- <https://www.lfv.li/> (strona instytucji) · pytania: kul-56, spo-25, spo-26, spo-27, spo-30
+- <https://en.wikipedia.org/wiki/Mario_Frick> (wikipedia) · pytania: kul-56
+- <https://en.wikipedia.org/wiki/Swiss_German> (wikipedia) · pytania: kul-58, kul-59
+- <https://en.wikipedia.org/wiki/Apple_strudel> (wikipedia) · pytania: kul-60
+- <https://en.wikipedia.org/wiki/Raclette> (wikipedia) · pytania: kul-62
+- <https://en.wikipedia.org/wiki/Public_holidays_in_Liechtenstein> (wikipedia) · pytania: kul-63
+- <https://en.wikipedia.org/wiki/Samichlaus> (wikipedia) · pytania: kul-64
+- <https://en.wikipedia.org/wiki/Government_of_Liechtenstein> (wikipedia) · pytania: spo-03
+- <https://en.wikipedia.org/wiki/Telephone_numbers_in_Liechtenstein> (wikipedia) · pytania: spo-07, spo-10
+- <https://www.nic.li/> (strona instytucji) · pytania: spo-08
+- <https://en.wikipedia.org/wiki/.li> (wikipedia) · pytania: spo-08
+- <https://www.landespolizei.li/> (strona instytucji) · pytania: spo-09, spo-10
+- <https://en.wikipedia.org/wiki/Liechtenstein–European_Union_relations> (wikipedia) · pytania: spo-11, spo-40
+- <https://eeagrants.org/> (strona instytucji) · pytania: spo-12
+- <https://en.wikipedia.org/wiki/EEA_and_Norway_Grants> (wikipedia) · pytania: spo-12
+- <https://en.wikipedia.org/wiki/Liechtensteinische_Post> (wikipedia) · pytania: spo-13
+- <https://www.thyssenkrupp.com/> (strona instytucji) · pytania: spo-16
+- <https://www.neutrik.com/> (strona instytucji) · pytania: spo-17
+- <https://en.wikipedia.org/wiki/Neutrik> (wikipedia) · pytania: spo-17
+- <https://en.wikipedia.org/wiki/Taxation_in_Liechtenstein> (wikipedia) · pytania: spo-19, spo-34
+- <https://www.vaterland.li/> (strona instytucji) · pytania: spo-23
+- <https://en.wikipedia.org/wiki/Liechtensteiner_Vaterland> (wikipedia) · pytania: spo-23
+- <https://www.fcvaduz.li/> (strona instytucji) · pytania: spo-24
+- <https://en.wikipedia.org/wiki/FC_Vaduz> (wikipedia) · pytania: spo-24
+- <https://en.wikipedia.org/wiki/Rheinpark_Stadion> (wikipedia) · pytania: spo-25
+- <https://en.wikipedia.org/wiki/Liechtenstein_Football_Cup> (wikipedia) · pytania: spo-26
+- <https://en.wikipedia.org/wiki/Liechtenstein_national_football_team> (wikipedia) · pytania: spo-27
+- <https://en.wikipedia.org/wiki/Liechtenstein_at_the_Olympics> (wikipedia) · pytania: spo-28, spo-29, spo-64
+- <https://en.wikipedia.org/wiki/Peter_Jehle> (wikipedia) · pytania: spo-30
+- <https://en.wikipedia.org/wiki/Balzers_Heliport> (wikipedia) · pytania: spo-33
+- <https://en.wikipedia.org/wiki/Education_in_Liechtenstein> (wikipedia) · pytania: spo-35, spo-36, spo-37
+- <https://www.lg-vaduz.li/> (strona instytucji) · pytania: spo-36
+- <https://www.landesspital.li/> (strona instytucji) · pytania: spo-38
+- <https://en.wikipedia.org/wiki/Healthcare_in_Liechtenstein> (wikipedia) · pytania: spo-38
+- <https://en.wikipedia.org/wiki/Liechtenstein_nationality_law> (wikipedia) · pytania: spo-39
+- <https://en.wikipedia.org/wiki/Patriotic_Union_(Liechtenstein)> (wikipedia) · pytania: spo-42
+- <https://en.wikipedia.org/wiki/Progressive_Citizens'_Party> (wikipedia) · pytania: spo-43
+- <https://en.wikipedia.org/wiki/Free_List> (wikipedia) · pytania: spo-44
+- <https://en.wikipedia.org/wiki/Foreign_relations_of_Liechtenstein> (wikipedia) · pytania: spo-47, spo-48
+- <https://www.lgt-alpin-marathon.li/> (strona instytucji) · pytania: spo-52
+- <https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets> (wikipedia) · pytania: spo-56
+- <https://en.wikipedia.org/wiki/Elections_in_Liechtenstein> (wikipedia) · pytania: spo-57, spo-58
+- <https://en.wikipedia.org/wiki/Sport_in_Liechtenstein> (wikipedia) · pytania: spo-59
+- <https://www.llb.li/> (strona instytucji) · pytania: spo-60
+- <https://en.wikipedia.org/wiki/Liechtensteinische_Landesbank> (wikipedia) · pytania: spo-60
+- <https://en.wikipedia.org/wiki/Liechtenstein_Red_Cross> (wikipedia) · pytania: spo-62
+- <https://www.gov.pl/> (strona instytucji) · pytania: spo-65

@@ -1,0 +1,369 @@
+# Źródła · Litwa
+
+Data dostępu: 2026-11-04. Lista wygenerowana przez build.py.
+
+- <https://www.govilnius.lt/> (strona instytucji) · pytania: zab-01, zab-04, zab-05, zab-06, zab-11, zab-12, zab-15, zab-16, zab-52, zab-53, zab-54, zab-55, geo-08, his-08, his-28, his-32, his-47, his-65, kul-15, kul-16, kul-48, kul-49, kul-52, kul-62, spo-38, spo-40, spo-41, spo-63
+- <https://en.wikipedia.org/wiki/Gate_of_Dawn> (wikipedia) · pytania: zab-01
+- <https://whc.unesco.org/en/list/541> (instytucja) · pytania: zab-02
+- <https://en.wikipedia.org/wiki/Vilnius_Old_Town> (wikipedia) · pytania: zab-02, zab-52
+- <https://www.lnm.lt/> (strona instytucji) · pytania: zab-03, his-11, his-13, his-18, his-19, his-25, his-30, his-33, his-34, his-35, his-36, his-39, his-43, his-44, his-48, his-49
+- <https://en.wikipedia.org/wiki/Gediminas'_Tower> (wikipedia) · pytania: zab-03
+- <https://en.wikipedia.org/wiki/St._Anne's_Church,_Vilnius> (wikipedia) · pytania: zab-04
+- <https://en.wikipedia.org/wiki/Church_of_St._Peter_and_St._Paul,_Vilnius> (wikipedia) · pytania: zab-05
+- <https://en.wikipedia.org/wiki/Užupis> (wikipedia) · pytania: zab-06
+- <https://www.valdovurumai.lt/> (strona instytucji) · pytania: zab-07
+- <https://en.wikipedia.org/wiki/Palace_of_the_Grand_Dukes_of_Lithuania> (wikipedia) · pytania: zab-07
+- <https://www.katedra.lt/> (strona instytucji) · pytania: zab-08, his-12, his-21, his-54
+- <https://en.wikipedia.org/wiki/Vilnius_Cathedral> (wikipedia) · pytania: zab-08
+- <https://www.trakai-visit.lt/> (strona instytucji) · pytania: zab-09, zab-45, geo-29, geo-61, his-10, his-14, his-15
+- <https://en.wikipedia.org/wiki/Trakai_Island_Castle> (wikipedia) · pytania: zab-09
+- <https://whc.unesco.org/en/list/1137> (instytucja) · pytania: zab-10, his-03
+- <https://en.wikipedia.org/wiki/Kernavė> (wikipedia) · pytania: zab-10, his-03
+- <https://en.wikipedia.org/wiki/Rasos_Cemetery> (wikipedia) · pytania: zab-11, kul-57
+- <https://en.wikipedia.org/wiki/Hill_of_Three_Crosses> (wikipedia) · pytania: zab-12
+- <https://www.vu.lt/> (strona instytucji) · pytania: zab-13, his-20, his-29, his-31, kul-26, kul-60, kul-61
+- <https://en.wikipedia.org/wiki/Vilnius_University> (wikipedia) · pytania: zab-13, his-20, his-31
+- <https://www.jmuseum.lt/> (strona instytucji) · pytania: zab-14, kul-50, kul-51
+- <https://en.wikipedia.org/wiki/Ponary_massacre> (wikipedia) · pytania: zab-14
+- <https://en.wikipedia.org/wiki/January_Events> (wikipedia) · pytania: zab-15, his-52, spo-43
+- <https://en.wikipedia.org/wiki/Geographical_midpoint_of_Europe> (wikipedia) · pytania: zab-16
+- <https://www.siauliai.lt/> (strona instytucji) · pytania: zab-17, zab-25, geo-16, his-07
+- <https://en.wikipedia.org/wiki/Hill_of_Crosses> (wikipedia) · pytania: zab-17, his-54
+- <https://whc.unesco.org/en/list/994> (instytucja) · pytania: zab-18
+- <https://en.wikipedia.org/wiki/Curonian_Spit> (wikipedia) · pytania: zab-18
+- <https://www.visitneringa.com/> (strona instytucji) · pytania: zab-19, zab-20, zab-21, geo-14, geo-15, kul-63
+- <https://en.wikipedia.org/wiki/Nida,_Lithuania> (wikipedia) · pytania: zab-19, geo-15, kul-63
+- <https://en.wikipedia.org/wiki/Hill_of_Witches> (wikipedia) · pytania: zab-20
+- <https://en.wikipedia.org/wiki/Parnidis_Dune> (wikipedia) · pytania: zab-21
+- <https://www.klaipeda.lt/> (strona instytucji) · pytania: zab-22, zab-56, zab-57, his-41, kul-38
+- <https://en.wikipedia.org/wiki/Klaipėda> (wikipedia) · pytania: zab-22, kul-38
+- <https://lithuania.travel/> (strona instytucji) · pytania: zab-23, zab-26, zab-30, zab-35, zab-37, zab-48, zab-49, zab-50, zab-59, zab-60, geo-12, geo-20, geo-21, geo-22, geo-23, geo-24, geo-25, geo-26, geo-27, geo-43, geo-50, geo-54, geo-55, geo-57, his-02, his-04, his-16, his-23, kul-01, kul-02, kul-03, kul-04, kul-05, kul-06, kul-07, kul-09, kul-10, kul-14, kul-17, kul-18, kul-19, kul-20, kul-23, kul-29, kul-30, kul-31, kul-32, kul-33, kul-34, kul-36, kul-40, kul-43, kul-44, kul-45, kul-46, kul-47, kul-54, kul-55, kul-56, kul-64, spo-44, spo-48, spo-57, spo-58
+- <https://en.wikipedia.org/wiki/Palanga_Amber_Museum> (wikipedia) · pytania: zab-23
+- <https://www.zemaitijosnp.lt/> (strona instytucji) · pytania: zab-24, zab-58
+- <https://en.wikipedia.org/wiki/Plokštinė_missile_base> (wikipedia) · pytania: zab-24
+- <https://en.wikipedia.org/wiki/Šiauliai> (wikipedia) · pytania: zab-25, geo-16
+- <https://en.wikipedia.org/wiki/Gargždelė> (wikipedia) · pytania: zab-26
+- <https://whc.unesco.org/en/list/1661> (instytucja) · pytania: zab-27
+- <https://en.wikipedia.org/wiki/Kaunas> (wikipedia) · pytania: zab-27, geo-09, geo-10
+- <https://www.9fortomuziejus.lt/> (strona instytucji) · pytania: zab-28
+- <https://en.wikipedia.org/wiki/Ninth_Fort> (wikipedia) · pytania: zab-28
+- <https://www.ciurlionis.lt/> (strona instytucji) · pytania: zab-29, kul-11, kul-12, kul-13, kul-57
+- <https://en.wikipedia.org/wiki/Žmuidzinavičius_Museum> (wikipedia) · pytania: zab-29
+- <https://en.wikipedia.org/wiki/Pažaislis_Monastery> (wikipedia) · pytania: zab-30
+- <https://visit.kaunas.lt/> (strona instytucji) · pytania: zab-31, zab-32, zab-61, geo-09, geo-10, geo-28, his-17, his-40
+- <https://en.wikipedia.org/wiki/House_of_Perkūnas> (wikipedia) · pytania: zab-31
+- <https://en.wikipedia.org/wiki/Christ's_Resurrection_Basilica,_Kaunas> (wikipedia) · pytania: zab-32
+- <https://www.vdkaromuziejus.lt/> (strona instytucji) · pytania: zab-33
+- <https://en.wikipedia.org/wiki/Vytautas_the_Great_War_Museum> (wikipedia) · pytania: zab-33
+- <https://www.anyksciai.lt/> (strona instytucji) · pytania: zab-34, zab-63, his-66, kul-35
+- <https://en.wikipedia.org/wiki/Puntukas> (wikipedia) · pytania: zab-34
+- <https://en.wikipedia.org/wiki/Aukštaitija_National_Park> (wikipedia) · pytania: zab-35
+- <https://www.iae.lt/> (strona instytucji) · pytania: zab-36, his-61
+- <https://en.wikipedia.org/wiki/Ignalina_Nuclear_Power_Plant> (wikipedia) · pytania: zab-36, his-61
+- <https://en.wikipedia.org/wiki/Rokiškis_Manor> (wikipedia) · pytania: zab-37
+- <https://www.miltinioteatras.lt/> (strona instytucji) · pytania: zab-38
+- <https://en.wikipedia.org/wiki/Juozas_Miltinis> (wikipedia) · pytania: zab-38
+- <https://www.druskininkai.lt/> (strona instytucji) · pytania: zab-39, zab-40, zab-41, geo-36, geo-63
+- <https://en.wikipedia.org/wiki/Grūtas_Park> (wikipedia) · pytania: zab-39
+- <https://en.wikipedia.org/wiki/Druskininkai> (wikipedia) · pytania: zab-40, geo-36, geo-63
+- <https://en.wikipedia.org/wiki/Liškiava> (wikipedia) · pytania: zab-41
+- <https://www.dzukijosparkas.lt/> (strona instytucji) · pytania: zab-42, geo-38, geo-39, geo-59
+- <https://en.wikipedia.org/wiki/Zervynos> (wikipedia) · pytania: zab-42
+- <https://www.marijampole.lt/> (strona instytucji) · pytania: zab-43, geo-19, geo-40, geo-60
+- <https://en.wikipedia.org/wiki/Jurgis_Matulaitis-Matulevičius> (wikipedia) · pytania: zab-43
+- <https://www.alytus.lt/> (strona instytucji) · pytania: zab-44, geo-18
+- <https://en.wikipedia.org/wiki/Alytus> (wikipedia) · pytania: zab-44, geo-18
+- <https://en.wikipedia.org/wiki/Kibinai> (wikipedia) · pytania: zab-45
+- <https://www.lrs.lt/> (strona instytucji) · pytania: zab-46, zab-47, his-06, his-24, his-38, his-50, his-51, his-52, his-58, kul-41, spo-02, spo-03, spo-28, spo-29, spo-30, spo-43
+- <https://en.wikipedia.org/wiki/Flag_of_Lithuania> (wikipedia) · pytania: zab-46
+- <https://en.wikipedia.org/wiki/Coat_of_arms_of_Lithuania> (wikipedia) · pytania: zab-47
+- <https://en.wikipedia.org/wiki/White_stork> (wikipedia) · pytania: zab-48, spo-44
+- <https://en.wikipedia.org/wiki/Ruta_graveolens> (wikipedia) · pytania: zab-49
+- <https://en.wikipedia.org/wiki/Lithuanian_cross_crafting> (wikipedia) · pytania: zab-50, kul-64
+- <https://www.lb.lt/> (strona instytucji) · pytania: zab-51, his-56, his-57, spo-07
+- <https://en.wikipedia.org/wiki/Lithuanian_euro_coins> (wikipedia) · pytania: zab-51, spo-07
+- <https://en.wikipedia.org/wiki/Vilnius_Town_Hall> (wikipedia) · pytania: zab-53
+- <https://en.wikipedia.org/wiki/Adam_Mickiewicz> (wikipedia) · pytania: zab-54
+- <https://en.wikipedia.org/wiki/Divine_Mercy_image> (wikipedia) · pytania: zab-55
+- <https://en.wikipedia.org/wiki/Klaipėda_Castle> (wikipedia) · pytania: zab-56
+- <https://en.wikipedia.org/wiki/Ännchen_von_Tharau> (wikipedia) · pytania: zab-57
+- <https://en.wikipedia.org/wiki/Lake_Plateliai> (wikipedia) · pytania: zab-58
+- <https://en.wikipedia.org/wiki/Raudonė_Castle> (wikipedia) · pytania: zab-59
+- <https://en.wikipedia.org/wiki/Rambynas> (wikipedia) · pytania: zab-60
+- <https://en.wikipedia.org/wiki/Kaunas_Castle> (wikipedia) · pytania: zab-61, his-17
+- <https://www.birzai.lt/> (strona instytucji) · pytania: zab-62, geo-65, his-27
+- <https://en.wikipedia.org/wiki/Biržai_Castle> (wikipedia) · pytania: zab-62
+- <https://en.wikipedia.org/wiki/Anykščiai> (wikipedia) · pytania: zab-63
+- <https://www.lrp.lt/> (strona instytucji) · pytania: zab-64, his-42, his-59, his-60, spo-01, spo-04
+- <https://en.wikipedia.org/wiki/Presidential_Palace,_Vilnius> (wikipedia) · pytania: zab-64
+- <https://www.stat.gov.lt/> (strona instytucji) · pytania: geo-01, geo-03, geo-30, geo-31, geo-33, geo-34, spo-19, spo-31, spo-45, spo-52, spo-55, spo-61
+- <https://en.wikipedia.org/wiki/Counties_of_Lithuania> (wikipedia) · pytania: geo-01
+- <https://www.britannica.com/place/Vilnius> (encyklopedia) · pytania: geo-02
+- <https://en.wikipedia.org/wiki/Vilnius> (wikipedia) · pytania: geo-02
+- <https://en.wikipedia.org/wiki/Demographics_of_Lithuania> (wikipedia) · pytania: geo-03, spo-55
+- <https://www.britannica.com/place/Lithuania> (encyklopedia) · pytania: geo-04, his-01, his-05, his-09, his-26, his-45
+- <https://en.wikipedia.org/wiki/Geography_of_Lithuania> (wikipedia) · pytania: geo-04, geo-12, geo-33, geo-35
+- <https://vsat.lrv.lt/> (strona instytucji) · pytania: geo-05, geo-42, geo-64
+- <https://en.wikipedia.org/wiki/Lithuania–Poland_border> (wikipedia) · pytania: geo-05
+- <https://www.kam.lt/> (strona instytucji) · pytania: geo-06, his-53, his-64, spo-23, spo-25
+- <https://en.wikipedia.org/wiki/Suwałki_Gap> (wikipedia) · pytania: geo-06
+- <https://www.britannica.com/place/Neman-River> (encyklopedia) · pytania: geo-07
+- <https://en.wikipedia.org/wiki/Neman> (wikipedia) · pytania: geo-07, geo-64
+- <https://en.wikipedia.org/wiki/Neris> (wikipedia) · pytania: geo-08
+- <https://www.portofklaipeda.lt/> (strona instytucji) · pytania: geo-11
+- <https://en.wikipedia.org/wiki/Port_of_Klaipėda> (wikipedia) · pytania: geo-11
+- <https://www.palangatic.lt/> (strona instytucji) · pytania: geo-13, kul-59
+- <https://en.wikipedia.org/wiki/Palanga> (wikipedia) · pytania: geo-13
+- <https://en.wikipedia.org/wiki/Curonian_Lagoon> (wikipedia) · pytania: geo-14
+- <https://www.panevezys.lt/> (strona instytucji) · pytania: geo-17
+- <https://en.wikipedia.org/wiki/Panevėžys> (wikipedia) · pytania: geo-17
+- <https://en.wikipedia.org/wiki/Marijampolė> (wikipedia) · pytania: geo-19
+- <https://en.wikipedia.org/wiki/Ethnographic_regions_of_Lithuania> (wikipedia) · pytania: geo-20
+- <https://en.wikipedia.org/wiki/Samogitia> (wikipedia) · pytania: geo-21, his-16
+- <https://en.wikipedia.org/wiki/Aukštaitija> (wikipedia) · pytania: geo-22
+- <https://en.wikipedia.org/wiki/Dzūkija> (wikipedia) · pytania: geo-23, kul-10
+- <https://en.wikipedia.org/wiki/Lithuania_Minor> (wikipedia) · pytania: geo-24
+- <https://en.wikipedia.org/wiki/Aukštojas_Hill> (wikipedia) · pytania: geo-25
+- <https://en.wikipedia.org/wiki/Lake_Tauragnas> (wikipedia) · pytania: geo-26
+- <https://en.wikipedia.org/wiki/Lake_Drūkšiai> (wikipedia) · pytania: geo-27
+- <https://en.wikipedia.org/wiki/Kaunas_Reservoir> (wikipedia) · pytania: geo-28
+- <https://en.wikipedia.org/wiki/Lake_Galvė> (wikipedia) · pytania: geo-29
+- <https://en.wikipedia.org/wiki/Poles_in_Lithuania> (wikipedia) · pytania: geo-30, spo-19
+- <https://en.wikipedia.org/wiki/Šalčininkai_District_Municipality> (wikipedia) · pytania: geo-31
+- <https://www.visaginas.lt/> (strona instytucji) · pytania: geo-32
+- <https://en.wikipedia.org/wiki/Visaginas> (wikipedia) · pytania: geo-32
+- <https://en.wikipedia.org/wiki/Baltic_states> (wikipedia) · pytania: geo-34
+- <https://www.amvmt.lt/> (strona instytucji) · pytania: geo-35
+- <https://www.visitbirstonas.lt/> (strona instytucji) · pytania: geo-37
+- <https://en.wikipedia.org/wiki/Birštonas> (wikipedia) · pytania: geo-37
+- <https://en.wikipedia.org/wiki/Dzūkija_National_Park> (wikipedia) · pytania: geo-38
+- <https://en.wikipedia.org/wiki/Merkinė> (wikipedia) · pytania: geo-39
+- <https://en.wikipedia.org/wiki/Vilkaviškis> (wikipedia) · pytania: geo-40
+- <https://www.lazdijai.lt/> (strona instytucji) · pytania: geo-41
+- <https://en.wikipedia.org/wiki/Lazdijai> (wikipedia) · pytania: geo-41
+- <https://en.wikipedia.org/wiki/Via_Baltica> (wikipedia) · pytania: geo-42, geo-50
+- <https://en.wikipedia.org/wiki/Suvalkija> (wikipedia) · pytania: geo-43
+- <https://www.telsiai.lt/> (strona instytucji) · pytania: geo-44
+- <https://en.wikipedia.org/wiki/Telšiai> (wikipedia) · pytania: geo-44
+- <https://www.taurage.lt/> (strona instytucji) · pytania: geo-45
+- <https://en.wikipedia.org/wiki/Tauragė> (wikipedia) · pytania: geo-45
+- <https://www.utena.lt/> (strona instytucji) · pytania: geo-46
+- <https://en.wikipedia.org/wiki/Utena> (wikipedia) · pytania: geo-46
+- <https://www.kedainiai.lt/> (strona instytucji) · pytania: geo-47, geo-48, his-22, kul-25
+- <https://en.wikipedia.org/wiki/Czesław_Miłosz> (wikipedia) · pytania: geo-47, kul-25
+- <https://en.wikipedia.org/wiki/Kėdainiai> (wikipedia) · pytania: geo-48
+- <https://www.lrv.lt/> (strona instytucji) · pytania: geo-49, spo-27, spo-59
+- <https://en.wikipedia.org/wiki/Lithuania> (wikipedia) · pytania: geo-49
+- <https://www.railbaltica.org/> (strona instytucji) · pytania: geo-51
+- <https://en.wikipedia.org/wiki/Rail_Baltica> (wikipedia) · pytania: geo-51
+- <https://www.vno.lt/> (strona instytucji) · pytania: geo-52, spo-34
+- <https://en.wikipedia.org/wiki/Vilnius_Airport> (wikipedia) · pytania: geo-52
+- <https://www.kn.lt/> (strona instytucji) · pytania: geo-53
+- <https://en.wikipedia.org/wiki/Klaipėda_LNG_FSRU> (wikipedia) · pytania: geo-53
+- <https://en.wikipedia.org/wiki/Nemunas_Delta_Regional_Park> (wikipedia) · pytania: geo-54
+- <https://en.wikipedia.org/wiki/Ventė_Cape> (wikipedia) · pytania: geo-55
+- <https://www.meteo.lt/> (strona instytucji) · pytania: geo-56
+- <https://en.wikipedia.org/wiki/Climate_of_Lithuania> (wikipedia) · pytania: geo-56
+- <https://en.wikipedia.org/wiki/Lake_Dusia> (wikipedia) · pytania: geo-57
+- <https://www.varena.lt/> (strona instytucji) · pytania: geo-58
+- <https://en.wikipedia.org/wiki/Varėna> (wikipedia) · pytania: geo-58
+- <https://en.wikipedia.org/wiki/Ūla> (wikipedia) · pytania: geo-59
+- <https://en.wikipedia.org/wiki/Šešupė> (wikipedia) · pytania: geo-60
+- <https://en.wikipedia.org/wiki/Trakai> (wikipedia) · pytania: geo-61
+- <https://www.urm.lt/> (strona instytucji) · pytania: geo-62, his-55
+- <https://en.wikipedia.org/wiki/Lithuanian_Americans> (wikipedia) · pytania: geo-62
+- <https://en.wikipedia.org/wiki/Biržai> (wikipedia) · pytania: geo-65
+- <https://en.wikipedia.org/wiki/Balts> (wikipedia) · pytania: his-01
+- <https://en.wikipedia.org/wiki/Amber_Road> (wikipedia) · pytania: his-02
+- <https://en.wikipedia.org/wiki/Hillfort> (wikipedia) · pytania: his-04
+- <https://en.wikipedia.org/wiki/Name_of_Lithuania> (wikipedia) · pytania: his-05
+- <https://en.wikipedia.org/wiki/Mindaugas> (wikipedia) · pytania: his-06
+- <https://en.wikipedia.org/wiki/Battle_of_Saule> (wikipedia) · pytania: his-07
+- <https://en.wikipedia.org/wiki/Gediminas> (wikipedia) · pytania: his-08
+- <https://en.wikipedia.org/wiki/Grand_Duchy_of_Lithuania> (wikipedia) · pytania: his-09
+- <https://en.wikipedia.org/wiki/Kęstutis> (wikipedia) · pytania: his-10
+- <https://en.wikipedia.org/wiki/Union_of_Krewo> (wikipedia) · pytania: his-11
+- <https://en.wikipedia.org/wiki/Christianization_of_Lithuania> (wikipedia) · pytania: his-12
+- <https://en.wikipedia.org/wiki/Battle_of_Grunwald> (wikipedia) · pytania: his-13
+- <https://en.wikipedia.org/wiki/Vytautas> (wikipedia) · pytania: his-14
+- <https://en.wikipedia.org/wiki/Crimean_Karaites> (wikipedia) · pytania: his-15
+- <https://en.wikipedia.org/wiki/Statutes_of_Lithuania> (wikipedia) · pytania: his-18
+- <https://en.wikipedia.org/wiki/Union_of_Lublin> (wikipedia) · pytania: his-19
+- <https://en.wikipedia.org/wiki/Saint_Casimir> (wikipedia) · pytania: his-21
+- <https://en.wikipedia.org/wiki/Union_of_Kėdainiai> (wikipedia) · pytania: his-22
+- <https://en.wikipedia.org/wiki/Kristijonas_Donelaitis> (wikipedia) · pytania: his-23
+- <https://en.wikipedia.org/wiki/Reciprocal_Guarantee_of_Two_Nations> (wikipedia) · pytania: his-24
+- <https://en.wikipedia.org/wiki/Jakub_Jasiński> (wikipedia) · pytania: his-25
+- <https://en.wikipedia.org/wiki/Third_Partition_of_Poland> (wikipedia) · pytania: his-26
+- <https://en.wikipedia.org/wiki/Radziwiłł_family> (wikipedia) · pytania: his-27
+- <https://en.wikipedia.org/wiki/French_invasion_of_Russia> (wikipedia) · pytania: his-28
+- <https://en.wikipedia.org/wiki/Philomaths> (wikipedia) · pytania: his-29
+- <https://en.wikipedia.org/wiki/Emilia_Plater> (wikipedia) · pytania: his-30
+- <https://en.wikipedia.org/wiki/Zygmunt_Sierakowski> (wikipedia) · pytania: his-32
+- <https://en.wikipedia.org/wiki/Mikhail_Muravyov-Vilensky> (wikipedia) · pytania: his-33
+- <https://en.wikipedia.org/wiki/Lithuanian_press_ban> (wikipedia) · pytania: his-34
+- <https://en.wikipedia.org/wiki/Lithuanian_book_smugglers> (wikipedia) · pytania: his-35
+- <https://en.wikipedia.org/wiki/Aušra> (wikipedia) · pytania: his-36
+- <https://www.maironiomuziejus.lt/> (strona instytucji) · pytania: his-37
+- <https://en.wikipedia.org/wiki/Maironis> (wikipedia) · pytania: his-37
+- <https://en.wikipedia.org/wiki/Act_of_Independence_of_Lithuania> (wikipedia) · pytania: his-38, spo-28
+- <https://en.wikipedia.org/wiki/Żeligowski's_Mutiny> (wikipedia) · pytania: his-39
+- <https://en.wikipedia.org/wiki/Temporary_capital_of_Lithuania> (wikipedia) · pytania: his-40
+- <https://en.wikipedia.org/wiki/Klaipėda_Revolt> (wikipedia) · pytania: his-41
+- <https://en.wikipedia.org/wiki/Antanas_Smetona> (wikipedia) · pytania: his-42
+- <https://en.wikipedia.org/wiki/Lituanica> (wikipedia) · pytania: his-43
+- <https://en.wikipedia.org/wiki/1938_Polish_ultimatum_to_Lithuania> (wikipedia) · pytania: his-44
+- <https://en.wikipedia.org/wiki/Soviet–Lithuanian_Mutual_Assistance_Treaty> (wikipedia) · pytania: his-45
+- <https://www.sugiharahouse.com/> (strona instytucji) · pytania: his-46
+- <https://en.wikipedia.org/wiki/Chiune_Sugihara> (wikipedia) · pytania: his-46
+- <https://en.wikipedia.org/wiki/Operation_Ostra_Brama> (wikipedia) · pytania: his-47
+- <https://en.wikipedia.org/wiki/Forest_Brothers> (wikipedia) · pytania: his-48
+- <https://en.wikipedia.org/wiki/Romas_Kalanta> (wikipedia) · pytania: his-49
+- <https://en.wikipedia.org/wiki/Sąjūdis> (wikipedia) · pytania: his-50
+- <https://en.wikipedia.org/wiki/Act_of_the_Re-Establishment_of_the_State_of_Lithuania> (wikipedia) · pytania: his-51, spo-29
+- <https://en.wikipedia.org/wiki/Occupation_of_the_Baltic_states> (wikipedia) · pytania: his-53
+- <https://en.wikipedia.org/wiki/2004_enlargement_of_the_European_Union> (wikipedia) · pytania: his-55
+- <https://en.wikipedia.org/wiki/Lithuania_and_the_euro> (wikipedia) · pytania: his-56
+- <https://en.wikipedia.org/wiki/Lithuanian_litas> (wikipedia) · pytania: his-57
+- <https://en.wikipedia.org/wiki/Vytautas_Landsbergis> (wikipedia) · pytania: his-58
+- <https://en.wikipedia.org/wiki/Valdas_Adamkus> (wikipedia) · pytania: his-59
+- <https://en.wikipedia.org/wiki/Dalia_Grybauskaitė> (wikipedia) · pytania: his-60
+- <https://www.litgrid.eu/> (strona instytucji) · pytania: his-62
+- <https://en.wikipedia.org/wiki/Baltic_states_synchronization_with_CESA> (wikipedia) · pytania: his-62
+- <https://www.ambergrid.lt/> (strona instytucji) · pytania: his-63
+- <https://en.wikipedia.org/wiki/Gas_Interconnection_Poland–Lithuania> (wikipedia) · pytania: his-63
+- <https://en.wikipedia.org/wiki/45th_Panzer_Brigade> (wikipedia) · pytania: his-64
+- <https://en.wikipedia.org/wiki/Gediminas_Hill> (wikipedia) · pytania: his-65
+- <https://en.wikipedia.org/wiki/Anykščių_šilelis> (wikipedia) · pytania: his-66
+- <https://en.wikipedia.org/wiki/Cepelinai> (wikipedia) · pytania: kul-01, kul-45
+- <https://en.wikipedia.org/wiki/Šaltibarščiai> (wikipedia) · pytania: kul-02
+- <https://en.wikipedia.org/wiki/Šakotis> (wikipedia) · pytania: kul-03
+- <https://en.wikipedia.org/wiki/Kugelis> (wikipedia) · pytania: kul-04
+- <https://en.wikipedia.org/wiki/Skilandis> (wikipedia) · pytania: kul-05
+- <https://en.wikipedia.org/wiki/Kvass> (wikipedia) · pytania: kul-06
+- <https://en.wikipedia.org/wiki/Mead> (wikipedia) · pytania: kul-07
+- <https://www.svyturys.lt/> (strona instytucji) · pytania: kul-08
+- <https://en.wikipedia.org/wiki/Švyturys> (wikipedia) · pytania: kul-08
+- <https://en.wikipedia.org/wiki/Lithuanian_cuisine> (wikipedia) · pytania: kul-09, kul-43, kul-44, kul-46
+- <https://en.wikipedia.org/wiki/Mikalojus_Konstantinas_Čiurlionis> (wikipedia) · pytania: kul-11, kul-13
+- <https://en.wikipedia.org/wiki/M._K._Čiurlionis_National_Art_Museum> (wikipedia) · pytania: kul-12
+- <https://en.wikipedia.org/wiki/Sutartinės> (wikipedia) · pytania: kul-14
+- <https://en.wikipedia.org/wiki/Kaziuko_mugė> (wikipedia) · pytania: kul-15, kul-16
+- <https://en.wikipedia.org/wiki/Užgavėnės> (wikipedia) · pytania: kul-17
+- <https://en.wikipedia.org/wiki/Joninės> (wikipedia) · pytania: kul-18
+- <https://en.wikipedia.org/wiki/Kūčios> (wikipedia) · pytania: kul-19
+- <https://en.wikipedia.org/wiki/Kūčiukai> (wikipedia) · pytania: kul-20
+- <https://www.britannica.com/topic/Lithuanian-language> (encyklopedia) · pytania: kul-21, kul-22
+- <https://en.wikipedia.org/wiki/Lithuanian_language> (wikipedia) · pytania: kul-21, kul-22, kul-23, kul-54, kul-55
+- <https://www.vlkk.lt/> (strona instytucji) · pytania: kul-24
+- <https://en.wikipedia.org/wiki/Lithuanian_name> (wikipedia) · pytania: kul-24
+- <https://en.wikipedia.org/wiki/Pan_Tadeusz> (wikipedia) · pytania: kul-26
+- <https://www.mekas.lt/> (strona instytucji) · pytania: kul-27
+- <https://en.wikipedia.org/wiki/Jonas_Mekas> (wikipedia) · pytania: kul-27
+- <https://www.krepsinis.net/> (strona instytucji) · pytania: kul-28, spo-08, spo-10, spo-11, spo-12, spo-13, spo-53
+- <https://en.wikipedia.org/wiki/Arvydas_Sabonis> (wikipedia) · pytania: kul-28
+- <https://en.wikipedia.org/wiki/Baltic_song_and_dance_celebrations> (wikipedia) · pytania: kul-29
+- <https://en.wikipedia.org/wiki/Kanklės> (wikipedia) · pytania: kul-30
+- <https://en.wikipedia.org/wiki/Rūpintojėlis> (wikipedia) · pytania: kul-31
+- <https://en.wikipedia.org/wiki/Perkūnas> (wikipedia) · pytania: kul-32
+- <https://en.wikipedia.org/wiki/Eglė_the_Queen_of_Serpents> (wikipedia) · pytania: kul-33
+- <https://en.wikipedia.org/wiki/Eimuntas_Nekrošius> (wikipedia) · pytania: kul-34
+- <https://en.wikipedia.org/wiki/Antanas_Baranauskas> (wikipedia) · pytania: kul-35
+- <https://en.wikipedia.org/wiki/Antanas_Sutkus> (wikipedia) · pytania: kul-36
+- <https://www.llbm.lt/> (strona instytucji) · pytania: kul-37, kul-42
+- <https://en.wikipedia.org/wiki/Rumšiškės> (wikipedia) · pytania: kul-37
+- <https://www.azuoliukas.lt/> (strona instytucji) · pytania: kul-39
+- <https://en.wikipedia.org/wiki/Ąžuoliukas> (wikipedia) · pytania: kul-39
+- <https://en.wikipedia.org/wiki/Easter_egg> (wikipedia) · pytania: kul-40
+- <https://en.wikipedia.org/wiki/Tautiška_giesmė> (wikipedia) · pytania: kul-41
+- <https://en.wikipedia.org/wiki/National_symbols_of_Lithuania> (wikipedia) · pytania: kul-42
+- <https://en.wikipedia.org/wiki/George_Maciunas> (wikipedia) · pytania: kul-47
+- <https://en.wikipedia.org/wiki/Romain_Gary> (wikipedia) · pytania: kul-48
+- <https://en.wikipedia.org/wiki/Jascha_Heifetz> (wikipedia) · pytania: kul-49
+- <https://en.wikipedia.org/wiki/Vilna_Gaon> (wikipedia) · pytania: kul-50
+- <https://en.wikipedia.org/wiki/History_of_Vilnius> (wikipedia) · pytania: kul-51
+- <https://en.wikipedia.org/wiki/Vilnian_Baroque> (wikipedia) · pytania: kul-52
+- <https://www.mo.lt/> (strona instytucji) · pytania: kul-53
+- <https://en.wikipedia.org/wiki/MO_Museum> (wikipedia) · pytania: kul-53
+- <https://en.wikipedia.org/wiki/Vėlinės> (wikipedia) · pytania: kul-56
+- <https://www.opera.lt/> (strona instytucji) · pytania: kul-58
+- <https://en.wikipedia.org/wiki/Birutė_(opera)> (wikipedia) · pytania: kul-58
+- <https://en.wikipedia.org/wiki/Birutė> (wikipedia) · pytania: kul-59
+- <https://en.wikipedia.org/wiki/Grażyna_(poem)> (wikipedia) · pytania: kul-60
+- <https://en.wikipedia.org/wiki/Konrad_Wallenrod> (wikipedia) · pytania: kul-61
+- <https://en.wikipedia.org/wiki/Monastery_of_the_Holy_Trinity,_Vilnius> (wikipedia) · pytania: kul-62
+- <https://en.wikipedia.org/wiki/Gitanas_Nausėda> (wikipedia) · pytania: spo-01
+- <https://en.wikipedia.org/wiki/Seimas> (wikipedia) · pytania: spo-02, spo-03
+- <https://en.wikipedia.org/wiki/President_of_Lithuania> (wikipedia) · pytania: spo-04
+- <https://www.rrt.lt/> (strona instytucji) · pytania: spo-05, spo-39
+- <https://en.wikipedia.org/wiki/Telephone_numbers_in_Lithuania> (wikipedia) · pytania: spo-05
+- <https://www.domreg.lt/> (strona instytucji) · pytania: spo-06
+- <https://en.wikipedia.org/wiki/.lt> (wikipedia) · pytania: spo-06
+- <https://en.wikipedia.org/wiki/Basketball_in_Lithuania> (wikipedia) · pytania: spo-08
+- <https://www.zalgiris.lt/> (strona instytucji) · pytania: spo-09
+- <https://en.wikipedia.org/wiki/BC_Žalgiris> (wikipedia) · pytania: spo-09
+- <https://en.wikipedia.org/wiki/Lithuania_men's_national_basketball_team> (wikipedia) · pytania: spo-10, spo-53
+- <https://en.wikipedia.org/wiki/Šarūnas_Marčiulionis> (wikipedia) · pytania: spo-11
+- <https://en.wikipedia.org/wiki/Domantas_Sabonis> (wikipedia) · pytania: spo-12
+- <https://en.wikipedia.org/wiki/EuroBasket_2003> (wikipedia) · pytania: spo-13
+- <https://www.ltok.lt/> (strona instytucji) · pytania: spo-14, spo-15, spo-16, spo-46
+- <https://en.wikipedia.org/wiki/Rūta_Meilutytė> (wikipedia) · pytania: spo-14
+- <https://en.wikipedia.org/wiki/Virgilijus_Alekna> (wikipedia) · pytania: spo-15
+- <https://en.wikipedia.org/wiki/Mykolas_Alekna> (wikipedia) · pytania: spo-16
+- <https://www.vinted.lt/> (strona instytucji) · pytania: spo-17
+- <https://en.wikipedia.org/wiki/Vinted> (wikipedia) · pytania: spo-17
+- <https://nordsecurity.com/> (strona instytucji) · pytania: spo-18
+- <https://en.wikipedia.org/wiki/Nord_Security> (wikipedia) · pytania: spo-18
+- <https://www.awpl.lt/> (strona instytucji) · pytania: spo-20
+- <https://en.wikipedia.org/wiki/Electoral_Action_of_Poles_in_Lithuania_–_Christian_Families_Alliance> (wikipedia) · pytania: spo-20
+- <https://kurierwilenski.lt/> (strona instytucji) · pytania: spo-21
+- <https://en.wikipedia.org/wiki/Kurier_Wileński> (wikipedia) · pytania: spo-21
+- <https://www.lrt.lt/> (strona instytucji) · pytania: spo-22, spo-50, spo-51, spo-54, spo-64, spo-65
+- <https://en.wikipedia.org/wiki/LRT> (wikipedia) · pytania: spo-22, spo-54
+- <https://en.wikipedia.org/wiki/Lithuanian_Armed_Forces> (wikipedia) · pytania: spo-23, spo-25
+- <https://www.sauliusajunga.lt/> (strona instytucji) · pytania: spo-24
+- <https://en.wikipedia.org/wiki/Lithuanian_Riflemen's_Union> (wikipedia) · pytania: spo-24
+- <https://www.vmi.lt/> (strona instytucji) · pytania: spo-26
+- <https://en.wikipedia.org/wiki/European_Union_value_added_tax> (wikipedia) · pytania: spo-26
+- <https://en.wikipedia.org/wiki/Time_in_Lithuania> (wikipedia) · pytania: spo-27
+- <https://en.wikipedia.org/wiki/Statehood_Day_(Lithuania)> (wikipedia) · pytania: spo-30
+- <https://en.wikipedia.org/wiki/Religion_in_Lithuania> (wikipedia) · pytania: spo-31
+- <https://www.ltglink.lt/> (strona instytucji) · pytania: spo-32, spo-33
+- <https://en.wikipedia.org/wiki/Lithuanian_Railways> (wikipedia) · pytania: spo-32
+- <https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania> (wikipedia) · pytania: spo-33
+- <https://en.wikipedia.org/wiki/FlyLAL> (wikipedia) · pytania: spo-34
+- <https://www.vilniustransport.lt/> (strona instytucji) · pytania: spo-35
+- <https://en.wikipedia.org/wiki/Trolleybuses_in_Vilnius> (wikipedia) · pytania: spo-35
+- <https://www.smm.lt/> (strona instytucji) · pytania: spo-36
+- <https://en.wikipedia.org/wiki/Education_in_Lithuania> (wikipedia) · pytania: spo-36
+- <https://ktu.edu/> (strona instytucji) · pytania: spo-37
+- <https://en.wikipedia.org/wiki/Kaunas_University_of_Technology> (wikipedia) · pytania: spo-37
+- <https://en.wikipedia.org/wiki/University_of_Białystok> (wikipedia) · pytania: spo-38
+- <https://en.wikipedia.org/wiki/Internet_in_Lithuania> (wikipedia) · pytania: spo-39
+- <https://en.wikipedia.org/wiki/Šnipiškės> (wikipedia) · pytania: spo-40
+- <https://en.wikipedia.org/wiki/Europa_Tower> (wikipedia) · pytania: spo-41
+- <https://www.maxima.lt/> (strona instytucji) · pytania: spo-42
+- <https://en.wikipedia.org/wiki/Maxima_Grupė> (wikipedia) · pytania: spo-42
+- <https://en.wikipedia.org/wiki/Lithuanian_diaspora> (wikipedia) · pytania: spo-45
+- <https://en.wikipedia.org/wiki/Ričardas_Berankis> (wikipedia) · pytania: spo-46
+- <https://www.rytas.lt/> (strona instytucji) · pytania: spo-47
+- <https://en.wikipedia.org/wiki/BC_Rytas> (wikipedia) · pytania: spo-47
+- <https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic> (wikipedia) · pytania: spo-48
+- <https://www.bpc.lt/> (strona instytucji) · pytania: spo-49
+- <https://en.wikipedia.org/wiki/112_(emergency_telephone_number)> (wikipedia) · pytania: spo-49
+- <https://en.wikipedia.org/wiki/Lithuania_in_the_Eurovision_Song_Contest> (wikipedia) · pytania: spo-50
+- <https://en.wikipedia.org/wiki/LT_United> (wikipedia) · pytania: spo-51
+- <https://en.wikipedia.org/wiki/Vilnius_County> (wikipedia) · pytania: spo-52
+- <https://lightcon.com/> (strona instytucji) · pytania: spo-56
+- <https://en.wikipedia.org/wiki/Ekspla> (wikipedia) · pytania: spo-56
+- <https://en.wikipedia.org/wiki/Rural_tourism> (wikipedia) · pytania: spo-57
+- <https://en.wikipedia.org/wiki/Sauna> (wikipedia) · pytania: spo-58
+- <https://en.wikipedia.org/wiki/Ingrida_Šimonytė> (wikipedia) · pytania: spo-59
+- <https://www.zalgirioarena.lt/> (strona instytucji) · pytania: spo-60
+- <https://en.wikipedia.org/wiki/Žalgiris_Arena> (wikipedia) · pytania: spo-60
+- <https://en.wikipedia.org/wiki/Languages_of_Lithuania> (wikipedia) · pytania: spo-61
+- <https://www.post.lt/> (strona instytucji) · pytania: spo-62
+- <https://en.wikipedia.org/wiki/Lietuvos_paštas> (wikipedia) · pytania: spo-62
+- <https://en.wikipedia.org/wiki/Music_of_Lithuania> (wikipedia) · pytania: spo-63
+- <https://en.wikipedia.org/wiki/Andrius_Mamontovas> (wikipedia) · pytania: spo-64
+- <https://en.wikipedia.org/wiki/Marijonas_Mikutavičius> (wikipedia) · pytania: spo-65

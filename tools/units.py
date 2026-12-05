@@ -133,6 +133,31 @@ KEYWORDS = {
         ('sea', ['marsaxlokk', 'luzzu', 'birżebbu', 'għar dalam', 'freeport', 'pretty bay', 'żurrieq', 'błękitnej groty', 'błękitna grota', 'qrendi', 'ħaġar qim', 'mnajdra', 'filfl', 'marsaskal', 'żejtun', 'delimara', "st peter's pool", 'mqabb', 'gudja', 'kirkop', 'għaxaq']),
         ('goz', ['gozo', 'għawdex', 'comino', 'victoria', 'cittadell', 'ġgantij', 'xagħr', 'nadur', 'xewkij', 'dwejr', 'lazurowe okno', 'grzybow', 'morze wewnętrzne', 'ramla', 'kalipso', "ta' pinu", 'marsalforn', 'xlendi', 'xwejni', 'chambray', 'ġbejn', "ta' ċenċ", 'għasri', 'ġordan', 'karwela', 'błękitnej laguny', 'błękitna laguna']),
     ],
+    'li': [
+        ('rug', ['ruggell']),
+        ('she', ['schellenberg', 'biedermann', 'rosjan', 'holmston']),
+        ('mau', ['mauren', 'schaanwald']),
+        ('gam', ['gamprin', 'bendern', 'liechtenstein-institut']),
+        ('esc', ['eschen', 'nendeln', 'rofenberg', 'thyssenkrupp', 'eschnerberg']),
+        ('tbg', ['triesenberg', 'malbun', 'steg', 'walser', 'masescha', 'gaflei', 'sareis', 'fürstensteig', 'gnalp', 'grauspitz', 'augstenberg', 'samin']),
+        ('trs', ['triesen', 'mamert', 'przędzalni']),
+        ('sch', ['schaan', 'hilti', 'ivoclar', 'neutrik', 'teatr tak', 'tak theater', 'dux', 'trzy siostry', 'trzech sióstr', 'buchs', 'forst']),
+        ('pla', ['planken']),
+        ('bal', ['balzers', 'gutenberg', 'mäls', 'luziensteig', 'maienfeld', 'mariahilf', 'heidi']),
+        ('vad', ['vaduz', 'herawingert', 'engländerbau', 'städtle', 'kunstmuseum', 'hilti art', 'rheinberger', 'sevelen', 'ebenholz', 'czerwony dom', 'muzeum pocztow', 'landesmuseum', 'hofkellerei', 'peter-kaiser']),
+    ],
+    'lt': [
+        ('vil', ['wiln', 'wileń', 'ostra bram', 'ostrobram', 'giedymin', 'antokol', 'užupis', 'zarzecz', 'troki', 'trok', 'galwe', 'kiernów', 'kiernow', 'rossa', 'rossie', 'ponar', 'purnusz', 'karaim', 'kibin', 'łukiszk', 'trzy krzyże', 'trzech krzyży', 'soleczni', 'aukštojas', 'śnipiszk', 'mo museum', 'gaon', 'heifetz', 'romain gary', 'ąžuoliukas', 'kaziuk', 'rytas']),
+        ('kau', ['kown', 'kowień', 'žalgiris', 'žalgirio', 'pożajś', 'perkun', 'ix fort', 'sugihar', 'rumszyszk', 'kiejdan', 'szetejn', 'miłosz', 'birsztan', 'maironis']),
+        ('pan', ['poniewie', 'miltinis', 'birż', 'rakiszk', 'szyrwen', 'niewiaż']),
+        ('ute', ['ucian', 'ignalin', 'wisagin', 'drświat', 'tauragnas', 'onikszt', 'puntuk', 'auksztock', 'baranauskas']),
+        ('kla', ['kłajped', 'połąg', 'nida', 'nidzie', 'neringa', 'mierzej', 'zalew kuroń', 'juodkrant', 'parnidis', 'meridianas', 'švyturys', 'tyszkiewicz', 'biruta', 'biruty', 'kretyng', 'orwidas', 'ännchen', 'windenburg', 'delta niemna', 'delcie niemna', 'mała litwa', 'małej litwy', 'independence', 'sutkus']),
+        ('tel', ['telsz', 'płotel', 'płokszt', 'żmudzk', 'džiugas']),
+        ('sia', ['szawl', 'góra krzyży', 'górze krzyży', 'góry krzyży']),
+        ('tau', ['taurog', 'jurbark', 'raudonė', 'rombinus']),
+        ('aly', ['olicie', 'olity', 'olita', 'olicki', 'druskien', 'grūtas', 'liszkow', 'zerwin', 'merecz', 'orany', 'łoździej', 'dusia', 'dzukijsk', 'dzukii', 'ūła', 'snow arena']),
+        ('mar', ['mariampol', 'wyłkowysz', 'kalwari', 'szeszup', 'suwalszczyzn', 'suvalkij', 'kartacze', 'matulewicz']),
+    ],
 }
 
 
